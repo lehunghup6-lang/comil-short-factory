@@ -1,0 +1,132 @@
+name: Comil Short 10s Factory (Render -> QC -> Google Drive & Sheet Comil Short)
+
+on:
+  # Tự động chạy mỗi sáng 08:30 giờ Việt Nam (01:30 UTC, sau mốc reset quota 00:00 UTC) — mặc định 2 video/ngày
+  schedule:
+    - cron: '30 1 * * *'
+
+  # Bấm tay trên GitHub Actions hoặc kích hoạt đúng giây qua cron-job.org
+  workflow_dispatch:
+    inputs:
+      count:
+        description: 'Số lượng video sản xuất lượt này (1..10, mặc định 2)'
+        required: false
+        default: '2'
+      idea_id:
+        description: 'Để trống để tự lấy video kế tiếp chưa làm, hoặc nhập mã (VD: CS-001)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Chạy thử chỉ Render + QC (true = không upload Drive/Sheet)'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+      skip_telegram:
+        description: 'Tắt gửi thông báo Telegram lượt này?'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comil-short-state-sync
+  cancel-in-progress: false
+
+jobs:
+  produce-comil-shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository & sync state
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Ensure latest origin/main state
+        run: git pull --ff-only origin main
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install FFmpeg & fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Pre-Flight Compliance & Platform-Length Lint (100 Ideas)
+        run: python -m pipeline.lint_ideas
+
+      - name: Run Comil Short 10s Production Pipeline (Render -> QC -> Drive -> Sheet Comil Short -> Telegram)
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          GDRIVE_TOKENS_B64: ${{ secrets.GDRIVE_TOKENS_B64 }}
+          GSHEETS_SERVICE_ACCOUNT_B64: ${{ secrets.GSHEETS_SERVICE_ACCOUNT_B64 }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          COMIL_SPREADSHEET_ID: ${{ vars.COMIL_SPREADSHEET_ID || '14tqKftTqlesnb0NqJZU-_f1EsWWywYqO36NiuDdmaTo' }}
+          COMIL_WORKSHEET_NAME: ${{ vars.COMIL_WORKSHEET_NAME || 'Comil Short' }}
+          COMIL_DRIVE_FOLDER_NAME: ${{ vars.COMIL_DRIVE_FOLDER_NAME || 'Comil Short' }}
+        run: |
+          COUNT="${{ github.event.inputs.count || '3' }}"
+          IDEA_ID="${{ github.event.inputs.idea_id }}"
+          DRY_RUN="${{ github.event.inputs.dry_run || 'false' }}"
+          SKIP_TG="${{ github.event.inputs.skip_telegram || 'false' }}"
+
+          ARGS=(--count "$COUNT")
+          if [ -n "$IDEA_ID" ]; then
+            ARGS+=(--idea-id "$IDEA_ID")
+          fi
+          if [ "$DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          if [ "$SKIP_TG" = "true" ]; then
+            ARGS+=(--skip-telegram)
+          fi
+
+          echo "Running: python -m pipeline.run_factory ${ARGS[*]}"
+          python -u -m pipeline.run_factory "${ARGS[@]}"
+
+      - name: Upload Rendered Videos, 0:00 Covers & 3x3 QC Sheets as GitHub Artifacts (7 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: comil-shorts-run-${{ github.run_id }}
+          path: |
+            jobs/*/*.mp4
+            jobs/*/*_cover.png
+            jobs/*/qc_sheet_*.png
+            jobs/*/qc_report.json
+            jobs/*/caption_fb_reels.txt
+            jobs/*/title_hashtag.txt
+          retention-days: 7
+
+      - name: Commit updated produced_state.json back to GitHub
+        if: always()
+        run: |
+          git config user.name "Comil Short Factory Bot"
+          git config user.email "bot@comilshort.local"
+          git add state/produced_state.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(state): sync produced Comil Shorts state [skip ci]"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 3
+            done
+          fi

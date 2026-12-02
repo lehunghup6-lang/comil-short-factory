@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets & local credentials (NEVER commit!)
+*.session
+credentials.json
+token.json
+token_drive*.json
+cloudflare_credentials.json
+.env
+*.b64
+secrets/
+
+# Generated runtime jobs & media cache
+jobs/
+output/
+tmp/
+*.mp4
+*.mp3
+*.log
+!assets/audio/warm_acoustic_piano_bgm.wav

@@ -1,0 +1,155 @@
+# -*- coding: utf-8 -*-
+"""Main Orchestrator for Comil Short Factory (GitHub Actions 24/7 + Local CLI).
+
+Examples:
+    python -m pipeline.run_factory --count 3
+    python -m pipeline.run_factory --idea-id CS-001 --dry-run
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+from .config import IDEAS_JSON, JOBS_DIR, STATE_FILE, WORKSHEET_NAME
+from .lint_ideas import lint_idea
+from .publish_drive_sheet import (
+    record_row_to_comil_short_sheet,
+    send_telegram_report,
+    upload_video_to_drive_pool,
+)
+from .qc_check import run_qc
+from .render_short import render_idea_to_video
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+
+VN_TZ = timezone(timedelta(hours=7))
+
+
+def load_state() -> dict[str, Any]:
+    if STATE_FILE.exists():
+        try:
+            return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return {"produced": {}, "total_produced": 0, "last_run_vn": ""}
+
+
+def save_state(state: dict[str, Any]) -> None:
+    state["total_produced"] = len(state.get("produced", {}))
+    state["last_run_vn"] = datetime.now(VN_TZ).strftime("%Y-%m-%d %H:%M:%S GMT+7")
+    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def pick_ideas(ideas: list[dict[str, Any]], state: dict[str, Any], count: int, idea_id: str = "") -> list[dict[str, Any]]:
+    if idea_id:
+        match = [x for x in ideas if x["id"].upper() == idea_id.upper() or x["slug"] == idea_id]
+        if not match:
+            raise ValueError(f"Không tìm thấy idea '{idea_id}' trong {IDEAS_JSON.name}")
+        return match
+
+    produced = state.get("produced", {})
+    pending = [x for x in ideas if x["id"] not in produced]
+    return pending[:count]
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Comil Short 10s Autonomous Cloud Factory")
+    parser.add_argument("--count", type=int, default=2, help="Số video sản xuất mỗi lượt (mặc định 2)")
+    parser.add_argument("--idea-id", type=str, default="", help="Chạy đích danh 1 mã idea (VD: CS-001)")
+    parser.add_argument("--dry-run", action="store_true", help="Chỉ render + QC, KHÔNG upload Drive/Sheet")
+    parser.add_argument("--skip-telegram", action="store_true", help="Không gửi thông báo Telegram")
+    args = parser.parse_args()
+
+    ideas = json.loads(IDEAS_JSON.read_text(encoding="utf-8"))
+    state = load_state()
+    selected = pick_ideas(ideas, state, count=max(1, args.count), idea_id=args.idea_id.strip())
+
+    if not selected:
+        print("[factory] Tất cả 100/100 video trong kế hoạch đã được sản xuất hoàn tất!")
+        return
+
+    print(f"[factory] Starting batch: {len(selected)} video(s) | dry_run={args.dry_run} | done_so_far={len(state.get('produced', {}))}/{len(ideas)}")
+    summary_lines: list[str] = []
+    failures = 0
+
+    for idea in selected:
+        iid = idea["id"]
+        print(f"\n==================== {iid} ({idea['pillar']} | Comil={idea['include_comil']}) ====================")
+        l_errs = lint_idea(idea)
+        if l_errs:
+            print(f"[factory] BLOCKED by Compliance Linter: {l_errs}")
+            failures += 1
+            continue
+
+        job_dir = JOBS_DIR / f"{iid}_{idea['slug']}"
+        try:
+            res = render_idea_to_video(idea, job_dir)
+            mp4_path: Path = res["mp4_path"]
+            cover_path: Path = res["cover_path"]
+            qc_sheet = job_dir / f"qc_sheet_{iid}.png"
+            qc = run_qc(mp4_path, qc_sheet)
+            (job_dir / "qc_report.json").write_text(json.dumps(qc, ensure_ascii=False, indent=2), encoding="utf-8")
+
+            if not qc["passed"]:
+                print(f"[factory] BLOCKED by QC Gate: {qc['issues']}")
+                failures += 1
+                continue
+
+            if args.dry_run:
+                print(f"[factory] DRY-RUN OK: {mp4_path} | K='{idea['title_hashtag']}'")
+                summary_lines.append(f"• {iid} [DRY-RUN]: {idea['title_hashtag']}")
+                continue
+
+            drive_res = upload_video_to_drive_pool(mp4_path)
+            sheet_row = record_row_to_comil_short_sheet(
+                idea=idea,
+                drive_res=drive_res,
+                duration_s=qc["duration_s"],
+                size_mb=qc["size_mb"],
+            )
+
+            state.setdefault("produced", {})[iid] = {
+                "slug": idea["slug"],
+                "pillar": idea["pillar"],
+                "include_comil": idea["include_comil"],
+                "duration_s": qc["duration_s"],
+                "size_mb": qc["size_mb"],
+                "lufs": qc["lufs"],
+                "drive_file_id": drive_res["file_id"],
+                "drive_view_link": drive_res["view_link"],
+                "sheet_row": sheet_row,
+                "title_hashtag": idea["title_hashtag"],
+                "produced_at_vn": datetime.now(VN_TZ).strftime("%Y-%m-%d %H:%M:%S GMT+7"),
+            }
+            save_state(state)
+
+            msg = (
+                f"✅ COMIL SHORT [{iid}] ({len(state['produced'])}/{len(ideas)})\n"
+                f"📌 Cột K (Tiêu đề + Hashtag):\n{idea['title_hashtag']}\n\n"
+                f"⏱ {qc['duration_s']}s | {qc['size_mb']} MB | {qc['lufs']} LUFS\n"
+                f"📊 Sheet '{WORKSHEET_NAME}' dòng #{sheet_row}\n"
+                f"📁 Drive: {drive_res['view_link']}"
+            )
+            summary_lines.append(f"• {iid} (Row #{sheet_row}): {idea['title_hashtag']}")
+            if not args.skip_telegram:
+                send_telegram_report(msg, files=[cover_path, mp4_path])
+
+        except Exception as exc:
+            print(f"[factory] ERROR processing {iid}: {exc}")
+            failures += 1
+
+    print("\n=== FACTORY RUN SUMMARY ===")
+    for ln in summary_lines:
+        print(ln)
+    if failures > 0:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
