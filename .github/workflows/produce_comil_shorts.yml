@@ -1,11 +1,11 @@
 name: Comil Short 10s Factory (Render -> QC -> Google Drive & Sheet Comil Short)
 
 on:
-  # Tự động chạy mỗi sáng 08:30 giờ Việt Nam (01:30 UTC, sau mốc reset quota 00:00 UTC) — mặc định 2 video/ngày
-  schedule:
-    - cron: '30 1 * * *'
+  # TẠM TẮT lịch chạy tự động cho đến khi duyệt xong bộ hình ảnh & tỷ lệ mới!
+  # schedule:
+  #   - cron: '30 1 * * *'
 
-  # Bấm tay trên GitHub Actions hoặc kích hoạt đúng giây qua cron-job.org
+  # Chỉ chạy khi bấm tay trên GitHub Actions hoặc kích hoạt thủ công
   workflow_dispatch:
     inputs:
       count:
