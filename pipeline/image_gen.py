@@ -25,17 +25,28 @@ LOCAL_CF_CREDS = Path.home() / ".gemini" / "config" / "cloudflare" / "credential
 SCENES_DIR = ASSETS_DIR / "scenes"
 
 SCENE_KEYWORDS: list[tuple[str, list[tuple[str, int]]]] = [
-    ("scene_evening_colic.jpg", [("evening", 5), ("lamp", 5), ("night", 5), ("dim", 4), ("bedside", 4), ("late-afternoon", 4), ("18h", 4)]),
-    ("scene_dad_bottle_feed.jpg", [("father", 4), ("dad", 4), ("husband", 4), ("bottle", 4), ("45-degree", 5), ("armchair", 3)]),
-    ("scene_dad_cradle.jpg", [("father", 5), ("dad", 5), ("husband", 5), ("upright", 2), ("cradling", 2)]),
-    ("scene_mom_bottle_prep.jpg", [("bottle", 5), ("formula", 5), ("kitchen", 5), ("counter", 4), ("swirl", 4), ("scoop", 4), ("drying", 4), ("nipple", 4), ("spoon", 4), ("breakfast", 4), ("meal", 4)]),
-    ("scene_tummy_massage.jpg", [("massage", 5), ("tummy", 4), ("bicycle", 5), ("legs", 4), ("kicking", 4), ("diaper", 4), ("changing", 4), ("bath", 4), ("towel", 3), ("quilt", 2)]),
-    ("scene_mom_grandma.jpg", [("grandmother", 6), ("mother-in-law", 6), ("family", 4), ("harmonious", 4)]),
-    ("scene_baby_tummy_time.jpg", [("tummy time", 6), ("playmat", 5), ("lifting head", 5), ("high chair", 5), ("puree", 5), ("clapping", 4), ("7-month", 4), ("6-month", 3)]),
-    ("scene_baby_crib_sleep.jpg", [("crib", 5), ("bassinet", 5), ("sleeping", 4), ("sleep sack", 5), ("swaddle", 5), ("mattress", 4), ("stirring", 4), ("yawn", 4), ("eyes closed", 4)]),
-    ("scene_mom_burp_shoulder.jpg", [("burp", 5), ("shoulder", 5), ("patting", 4), ("muslin", 4), ("gauze", 4), ("back", 2), ("wiping", 4)]),
-    ("scene_mom_cradle_morning.jpg", [("cradling", 1), ("nursing", 2), ("hugging", 2), ("sofa", 1)]),
+    ("scene_evening_colic.jpg", [("evening", 8), ("lamp", 7), ("night", 7), ("dim", 5), ("bedside", 5), ("late-afternoon", 5), ("18h", 5)]),
+    ("scene_dad_bottle_feed.jpg", [("father", 6), ("dad", 6), ("husband", 6), ("bottle", 5), ("45-degree", 6), ("armchair", 4)]),
+    ("scene_dad_cradle.jpg", [("father", 8), ("dad", 8), ("husband", 8), ("burp", 2), ("upright", 2)]),
+    ("scene_mom_bottle_prep.jpg", [("bottle", 7), ("formula", 7), ("kitchen", 7), ("counter", 6), ("swirl", 6), ("scoop", 6), ("drying", 6), ("nipple", 6), ("spoon", 5), ("breakfast", 5), ("meal", 5), ("unboxing", 5), ("desk", 4), ("shelf", 4), ("notepad", 4)]),
+    ("scene_tummy_massage.jpg", [("massage", 8), ("tummy", 6), ("bicycle", 8), ("legs", 6), ("kicking", 6), ("diaper", 6), ("changing", 6), ("bath", 6), ("towel", 4), ("quilt", 3)]),
+    ("scene_mom_grandma.jpg", [("grandmother", 10), ("mother-in-law", 10), ("harmonious", 5)]),
+    ("scene_baby_tummy_time.jpg", [("tummy time", 9), ("playmat", 8), ("lifting head", 8), ("high chair", 8), ("puree", 8), ("clapping", 6), ("7-month", 5), ("6-month", 4)]),
+    ("scene_baby_crib_sleep.jpg", [("crib", 8), ("bassinet", 8), ("sleeping", 6), ("sleep sack", 8), ("swaddle", 7), ("mattress", 6), ("stirring", 6), ("yawn", 5), ("eyes closed", 6)]),
+    ("scene_mom_burp_shoulder.jpg", [("burp", 7), ("shoulder", 7), ("patting", 6), ("muslin", 5), ("gauze", 5), ("wiping", 6), ("upright", 4), ("chest", 3)]),
+    ("scene_mom_cradle_morning.jpg", [("mother", 3), ("cradling", 5), ("nursing", 6), ("hugging", 6), ("sofa", 4), ("bed", 3), ("morning", 2), ("window", 2)]),
 ]
+
+DAD_SCENES = {"scene_dad_cradle.jpg", "scene_dad_bottle_feed.jpg"}
+GRANDMA_SCENES = {"scene_mom_grandma.jpg"}
+SOLO_BABY_SCENES = {"scene_baby_crib_sleep.jpg", "scene_baby_tummy_time.jpg"}
+MOM_SCENES = {
+    "scene_mom_cradle_morning.jpg",
+    "scene_mom_burp_shoulder.jpg",
+    "scene_evening_colic.jpg",
+    "scene_mom_bottle_prep.jpg",
+    "scene_tummy_massage.jpg",
+}
 
 
 def _load_cloudflare_creds() -> tuple[str, str]:
@@ -79,6 +90,33 @@ def _validate_and_save(raw_bytes: bytes, out_path: Path, width: int, height: int
         return None
 
 
+def _filter_allowed_scenes(prompt_low: str, all_files: list[Path]) -> list[Path]:
+    """Hard Role Gate: NEVER assign a father photo to a mother/breastfeeding prompt or vice versa!"""
+    has_dad = any(k in prompt_low for k in ("father", "dad", "husband"))
+    has_mom = any(k in prompt_low for k in ("mother", "mom", "wife"))
+    has_grandma = any(k in prompt_low for k in ("grandmother", "mother-in-law"))
+
+    if has_grandma:
+        allowed = [p for p in all_files if p.name in GRANDMA_SCENES]
+        if allowed:
+            return allowed
+    if has_dad and not has_mom:
+        allowed = [p for p in all_files if p.name in DAD_SCENES]
+        if allowed:
+            return allowed
+    if has_mom and not has_dad:
+        # Strict: forbid dad & grandma photos for mother-only prompts!
+        allowed = [p for p in all_files if p.name not in DAD_SCENES and p.name not in GRANDMA_SCENES]
+        if allowed:
+            return allowed
+    if not has_dad:
+        # Solo baby / nursery object prompts must NEVER randomly fall back to dad or grandma!
+        allowed = [p for p in all_files if p.name not in DAD_SCENES and p.name not in GRANDMA_SCENES]
+        if allowed:
+            return allowed
+    return all_files
+
+
 def _select_curated_fallback(
     prompt: str,
     out_path: Path,
@@ -86,17 +124,18 @@ def _select_curated_fallback(
     height: int,
     exclude_names: set[str] | None = None,
 ) -> tuple[Path, str] | None:
-    """Pick the best topic-matched verified candid Vietnamese 35mm photo from assets/scenes/ (zero watermark!)."""
+    """Pick the best topic-matched & role-verified candid Vietnamese 35mm photo from assets/scenes/."""
     if not SCENES_DIR.exists():
         return None
     excl = exclude_names or set()
-    available = sorted(p for p in SCENES_DIR.glob("*.jpg") if p.stat().st_size > 15_000 and p.name not in excl)
-    if not available:
-        available = sorted(p for p in SCENES_DIR.glob("*.jpg") if p.stat().st_size > 15_000)
-    if not available:
+    all_files = sorted(p for p in SCENES_DIR.glob("*.jpg") if p.stat().st_size > 15_000)
+    if not all_files:
         return None
 
     low = (prompt or "").lower()
+    role_ok = _filter_allowed_scenes(low, all_files)
+    available = [p for p in role_ok if p.name not in excl] or role_ok
+
     h_int = int(hashlib.md5(low.encode("utf-8")).hexdigest()[:8], 16)
     avail_map = {p.name: p for p in available}
 
