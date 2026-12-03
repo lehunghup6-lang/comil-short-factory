@@ -9,8 +9,8 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 ASSETS_DIR = ROOT_DIR / "assets"
 FONTS_DIR = ASSETS_DIR / "fonts"
 AUDIO_DIR = ASSETS_DIR / "audio"
-PRODUCT_DIR = ASSETS_DIR / "product"
-SURFACES_DIR = ASSETS_DIR / "surfaces"
+SCENES_DIR = ASSETS_DIR / "scenes"
+COMIL_REAL_DIR = ASSETS_DIR / "comil_real"
 DATA_DIR = ROOT_DIR / "data"
 STATE_DIR = ROOT_DIR / "state"
 JOBS_DIR = ROOT_DIR / "jobs"
@@ -21,11 +21,14 @@ for _d in (DATA_DIR, STATE_DIR, JOBS_DIR):
 IDEAS_JSON = DATA_DIR / "comil_100_ideas.json"
 IDEAS_CSV = DATA_DIR / "comil_100_ideas.csv"
 IDEAS_MD = DATA_DIR / "COMIL_100_VIDEO_PLAN.md"
+PEXELS_CATALOG_JSON = DATA_DIR / "pexels_verified_catalog.json"
 STATE_FILE = STATE_DIR / "produced_state.json"
-SURFACE_CALIBRATION_JSON = SURFACES_DIR / "surface_calibration.json"
 
 PIANO_BGM_PATH = AUDIO_DIR / "warm_acoustic_piano_bgm.wav"
-PRODUCT_REF_PATH = PRODUCT_DIR / "real_comil_trio_ref.png"
+COMIL_STUDIO_PHOTOS = [
+    COMIL_REAL_DIR / "comil_studio_clean_white.jpg",
+    COMIL_REAL_DIR / "comil_studio_pink_blue.jpg",
+]
 
 # Google Drive & Google Sheet ("Comil Short") settings
 SPREADSHEET_ID = os.environ.get("COMIL_SPREADSHEET_ID", "14tqKftTqlesnb0NqJZU-_f1EsWWywYqO36NiuDdmaTo")

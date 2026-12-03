@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Batch 5 (20 ideas): Trụ cột 5 — Giải đáp thực tế về Comil, Simethicone & Men nấm S. boulardii (12 Comil + 8 Pure Value)."""
+"""Batch 5 (20 ideas): Trụ cột 5 — Giải đáp thực tế về Comil, Simethicone & Men nấm S. boulardii (13 Comil + 7 Pure TOFU)."""
 
 IDEAS_P5_COMIL_GIAI_PHAP = [
     {
@@ -229,7 +229,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
     {
         "slug": "vi-sao-bot-khi-trong-sua-dai-hon-bot-nuoc-loc-gap-10-lan",
         "pillar": "comil_giai_phap",
-        "include_comil": True,
+        "include_comil": False,
         "surface_id": 3,
         "cover_l1": "Bọt Khí Trong Sữa",
         "cover_l2": "SAO DAI KHÓ VỠ THẾ?",
@@ -242,17 +242,17 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
             ["Lớp màng đạm béo tạo ", "sức căng bề mặt cực dai", "", "pink"],
             ["Khiến bọt khí ", "kẹt lâu trong dạ dày", " dễ đẩy sữa lên", "amber"],
         ],
-        "s2_comment_meta": "Cơ chế làm xẹp bọt vật lý",
-        "s2_comment_text": "Simethicone trong Comil xử lý lớp màng bọt dai này ra sao?",
+        "s2_comment_meta": "Mẹo giảm bọt ngay lúc pha",
+        "s2_comment_text": "3 mẹo pha và cho bú giúp sữa ít tạo bọt khí nhất?",
         "s2_answers": [
-            ["1. Làm ", "giảm sức căng bề mặt", " lớp màng bọc bọt khí", "mint"],
-            ["2. Gom các bóng nhỏ ", "vỡ nhanh thành hơi tự do", " dễ thoát", "pink"],
-            ["3. Giúp ", "hạ áp lực dạ dày", ", con nhẹ bụng đỡ trớ hơn", "cyan"],
+            ["1. Xoay tròn cổ bình ", "thay vì lắc lên xuống", " mạnh tay", "mint"],
+            ["2. Chờ ", "1–2 phút cho bọt xẹp bớt", " rồi mới cho bú", "cyan"],
+            ["3. Giữ ", "núm ti luôn ngập sữa", " & vỗ ợ kỹ giữa cữ", "amber"],
         ],
-        "s1_photo_prompt": "Candid 35mm bright sunlit macro lifestyle photograph of a clean glass baby bottle filled with warm white milk showing tiny fine milk foam bubbles near a sunny wooden kitchen table, clean uncluttered cream background occupying upper 38 percent of frame",
-        "s2_photo_prompt": "",
-        "title_hashtag": "Vì sao bọt khí trong sữa bám dai khó vỡ hơn bọt nước lọc? #botkhi #ocsua #comil #shorts",
-        "fb_reels_caption": "VÌ SAO BỌT KHÍ TRONG SỮA BÁM DAI KHÓ VỠ HƠN BỌT NƯỚC LỌC? 🥛🫧\n\n💬 Thử lắc một chai nước lọc mẹ sẽ thấy bọt tan ngay sau vài giây, nhưng lắc một bình sữa thì lớp bọt mịn lại bám cực lâu.\n\n💡 Lý do là đạm và chất béo trong sữa tạo thành lớp màng dẻo dai bọc quanh từng bóng khí nhỏ, làm chúng khó tự vỡ khi nằm trong dạ dày bé và tích tụ thành lực đẩy ngược gây ọc sữa.\n\n💧 Thành phần Simethicone trong sản phẩm Comil hoạt động như chiếc kim vật lý làm giảm sức căng bề mặt để phá vỡ lớp màng bọt dai đó, kết hợp men Saccharomyces boulardii giúp bụng con êm dịu hơn nhé.\n\n#comil #botkhi #simethicone #ocsua #mevabe #reels",
+        "s1_photo_prompt": "Candid 35mm crisp white kitchen daylight photograph of a clear baby milk bottle on a bright sunlit white countertop showing tiny fine milk foam bubbles gently settling, clean bright white tiled wall occupying upper 40 percent of frame",
+        "s2_photo_prompt": "Candid 35mm overhead flatlay daylight photograph of clean baby bottle, folded sage-green muslin cloths and gentle baby essentials on crisp pale linen, clean minimal upper 40 percent of vertical frame",
+        "title_hashtag": "Vì sao bọt khí trong sữa bám dai khó vỡ hơn bọt nước lọc? #botkhi #ocsua #mevabe #shorts",
+        "fb_reels_caption": "VÌ SAO BỌT KHÍ TRONG SỮA BÁM DAI KHÓ VỠ HƠN BỌT NƯỚC LỌC? 🥛🫧\n\n💬 Thử lắc một chai nước lọc mẹ sẽ thấy bọt tan ngay sau vài giây, nhưng lắc một bình sữa thì lớp bọt mịn lại bám cực lâu.\n\n💡 Lý do là đạm và chất béo trong sữa tạo thành lớp màng dẻo dai bọc quanh từng bóng khí nhỏ, làm chúng khó tự vỡ khi nằm trong dạ dày bé và tích tụ thành lực đẩy ngược gây đầy hơi ọc sữa.\n\n🌿 Khi pha sữa hoặc hâm sữa mẹ, mẹ nhớ chỉ xoay tròn cổ bình thật nhẹ, chờ 1 đến 2 phút cho bọt lắng rồi hãy cho con bú nhé.\n\n#botkhi #phasua #ocsua #dayhoi #mevabe #reels",
     },
     {
         "slug": "be-sinh-non-thieu-thang-co-dung-comil-duoc-khong",
@@ -362,7 +362,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
             ["3. Dán tờ giấy nhớ ", "ngay cạnh bàn pha sữa", " cho cả bố nhớ", "amber"],
         ],
         "s1_photo_prompt": "Candid 35mm morning daylight photograph of a warm young Vietnamese mother placing a tiny sticky reminder note neatly on a clean sunlit nursery shelf beside folded baby clothes, uncluttered warm cream wall occupying upper 38 percent of frame",
-        "s2_photo_prompt": "Candid 35mm daylight photograph of a smiling Vietnamese father checking his phone reminder casually while holding his cheerful baby in a sunlit home living room, clean bright beige wall filling upper 38 percent of vertical frame",
+        "s2_photo_prompt": "Candid 35mm bright modern daylight photograph of a smiling Vietnamese mother checking her phone schedule calmly beside her happy baby on a clean cool-gray living room sofa, uncluttered white wall filling upper 40 percent of vertical frame",
         "title_hashtag": "Lỡ quên 1 cữ uống của bé có nên bù gấp đôi liều sau? #chamsocbe #kynangmevabe #mevabe #shorts",
         "fb_reels_caption": "LỠ QUÊN 1 CỮ BỔ SUNG CỦA BÉ CÓ NÊN UỐNG BÙ GẤP ĐÔI KHÔNG? 🗓️💡\n\n💬 Chăm con nhỏ bận trăm việc nên chuyện mẹ não cá vàng lỡ quên một cữ Vitamin hay men vi sinh cho con là cực kỳ bình thường.\n\n✨ Nguyên tắc an toàn chung cho mọi sản phẩm chăm sóc trẻ nhỏ là tuyệt đối không tự ý gộp gấp đôi liều vào cữ tiếp theo. Nếu mới qua giờ một chút mẹ cho bé dùng bình thường; nếu đã gần sát cữ sau thì cứ bỏ qua cữ quên.\n\n🌿 Mẹ nhớ gắn lịch uống vào một cữ bú cố định trong ngày và đặt báo thức nhẹ trên điện thoại để đỡ phải căng đầu ghi nhớ nhé.\n\n#chamsocbesosinh #mevabe #kynangchambesosinh #menvisinh #d3k2 #reels",
     },
@@ -502,7 +502,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
             ["3. Giai đoạn này rồi sẽ qua, ", "mẹ luôn có người đồng hành", "", "pink"],
         ],
         "s1_photo_prompt": "Candid 35mm warm golden morning daylight photograph of a gentle smiling young Vietnamese mother lovingly hugging her peaceful newborn baby close by a bright sunlit window with sheer white curtains, clean uncluttered cream wall occupying upper 38 percent of frame",
-        "s2_photo_prompt": "Candid 35mm warm daylight photograph of a happy Vietnamese family mother and father smiling warmly together while gazing down at their peaceful newborn baby in a bright cozy home, clean ivory wall in upper 38 percent of vertical frame",
+        "s2_photo_prompt": "Candid 35mm refreshing outdoor morning daylight photograph of a joyful smiling young Vietnamese mother holding her peaceful newborn baby gently along a sunny tree-lined park path, airy soft greenery and sky in upper 40 percent of vertical frame",
         "title_hashtag": "Con hay ọc sữa không phải lỗi của mẹ! Mẹ đang làm rất tốt rồi #tamlymebim #ocsua #mevabe #shorts",
         "fb_reels_caption": "CON HAY ỌC SỮA KHÔNG PHẢI LỖI CỦA MẸ: MẸ ĐANG LÀM RẤT TỐT RỒI! 💛🤱\n\n💬 Có những đêm giặt đến chiếc áo thứ tư vì con trớ sữa, nghe vài lời góp ý vô tình của người xung quanh mà mẹ chỉ muốn ngồi khóc vì tủi thân.\n\n✨ Mẹ ơi, hơn một nửa trẻ sơ sinh khỏe mạnh đều trải qua giai đoạn hay trớ sữa và đầy hơi do dạ dày còn nhỏ và nằm ngang. Điều đó hoàn toàn không phải vì mẹ chăm con vụng hay sữa mẹ không tốt.\n\n🌿 Miễn con vẫn tươi tỉnh, lên cân đều là mẹ đã làm xuất sắc rồi. Hãy thả lỏng vai, san sẻ cùng bố và nhớ yêu thương chính mình nữa mẹ nhé!\n\n#tamlymebim #mesausinh #ocsua #chamsocbesosinh #mevabe #reels",
     },
@@ -529,7 +529,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
             ["2. Tiệt trùng & ", "sấy thật khô ráo", " trước khi lắp lại", "cyan"],
             ["3. Thay mới ", "núm ti silicon mỗi 2–3 tháng", " định kỳ", "amber"],
         ],
-        "s1_photo_prompt": "Candid 35mm bright sunlit morning photograph of neatly air-drying clear baby milk bottles and silicone nipples arranged tidily on a clean wooden drying rack by a bright sunlit Vietnamese kitchen window, uncluttered cream wall occupying upper 38 percent of frame",
+        "s1_photo_prompt": "Candid 35mm crisp daylight photograph of spotless air-drying clear baby milk bottles and silicone nipples neatly arranged on a bright modern white-tile kitchen counter, uncluttered clean white upper 40 percent of frame",
         "s2_photo_prompt": "Candid 35mm natural daylight photograph of a tidy Vietnamese mother's hands gently inspecting a spotless dry silicone baby nipple by morning window sunlight, clean soft beige wall in upper 38 percent of vertical frame",
         "title_hashtag": "3 lỗi rửa bình sữa dễ làm bé đau bụng, rối loạn tiêu hóa! #vesinhbinhsua #tieuhoa #mevabe #shorts",
         "fb_reels_caption": "3 LỖI RỬA BÌNH SỮA & ỐNG NHỎ GIỌT DỄ LÀM BÉ RỐI LOẠN TIÊU HÓA! 🍼✨\n\n💬 Rất nhiều mẹ rửa bình rất chăm nhưng quên tháo rời phần gioăng cao su, khe van thông khí hoặc đậy kín nắp khi bình còn ẩm nước, tạo môi trường cho cặn sữa và vi khuẩn phát triển.\n\n💡 Với hệ tiêu hóa còn cực kỳ nhạy cảm của trẻ sơ sinh, chỉ một chút cặn sữa cũ ẩn trong khe núm cũng có thể khiến bé sôi bụng, đi ngoài xì xoẹt.\n\n🌿 Mẹ nhớ dùng cọ riêng rửa sạch từng chi tiết nhỏ ngay sau bú, tiệt trùng sấy thật khô ráo và định kỳ thay mới núm ti mỗi 2 đến 3 tháng nhé.\n\n#vesinhbinhsua #tiettrungbinhsua #tieuhoa #chamsocbesosinh #mevabe #reels",

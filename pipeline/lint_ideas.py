@@ -34,6 +34,7 @@ BANNED_PHRASES = [
 ]
 
 PLASTIC_AI_TERMS = ["pixar", "blender", "3d render", "cyberpunk", "neon glow", "hyperrealistic 8k"]
+BANNED_MEN_RE = re.compile(r"\b(father|dad|husband|man|male|grandpa|grandfather)\b", re.IGNORECASE)
 
 
 def strip_accents(s: str) -> str:
@@ -107,7 +108,7 @@ def lint_idea(idea: dict) -> list[str]:
                     errs.append(f"{sc_k}_answers[{ai}] dài ({len(full_line)} > 56): '{full_line}'")
                 check_text_compliance(full_line, f"{sc_k}_answers[{ai}]", errs)
 
-    # 4. Photo prompts Anti-AI check
+    # 4. Photo prompts Anti-AI & Zero-Men check
     for pk in ("s1_photo_prompt", "s2_photo_prompt"):
         p_val = (idea.get(pk) or "").strip()
         if pk == "s2_photo_prompt" and idea.get("include_comil"):
@@ -118,6 +119,17 @@ def lint_idea(idea: dict) -> list[str]:
         for bad_ai in PLASTIC_AI_TERMS:
             if bad_ai in low_p:
                 errs.append(f"{pk} chứa từ khóa AI nhựa '{bad_ai}'")
+        men_hits = BANNED_MEN_RE.findall(p_val)
+        if men_hits:
+            errs.append(f"{pk} chứa nhân vật nam/bố bị cấm ({men_hits})")
+
+    # 4b. Pure TOFU purity check (no Comil sales lines when include_comil=False)
+    if not idea.get("include_comil"):
+        if "comil" in idea.get("title_hashtag", "").lower():
+            errs.append("include_comil=False nhưng title_hashtag vẫn chứa 'comil'")
+        for ai, tup in enumerate(idea.get("s2_answers", []), 1):
+            if "comil" in "".join(tup[:3]).lower():
+                errs.append(f"include_comil=False nhưng s2_answers[{ai}] vẫn nhắc 'comil'")
 
     # 5. Column A: fb_reels_caption (legacy Make.com format)
     cap = idea["fb_reels_caption"].strip()
@@ -170,6 +182,16 @@ def lint_all(ideas_path: Path = IDEAS_JSON) -> tuple[bool, list[str]]:
             if SequenceMatcher(None, norm_q, prev_q).ratio() >= 0.84:
                 errors.append(f"[{iid}] Câu hỏi quá giống [{prev_id}]: '{idea.get('q1_audio')}'")
         seen_titles.append((iid, norm_q))
+
+    # 7. Global cadence check: Comil ratio <= 30% & ZERO consecutive Comil videos!
+    comil_indices = [idx for idx, it in enumerate(ideas) if it.get("include_comil")]
+    if len(comil_indices) > 30:
+        errors.append(f"[GLOBAL] Tỷ lệ video Comil quá dày ({len(comil_indices)}/{len(ideas)}, tối đa 30%)")
+    for a, b in zip(comil_indices, comil_indices[1:]):
+        if (b - a) < 3:
+            errors.append(
+                f"[GLOBAL] Video Comil đứng quá sát nhau ({ideas[a]['id']} và {ideas[b]['id']}, cần cách nhau ít nhất 2 video TOFU)"
+            )
 
     return (len(errors) == 0), errors
 

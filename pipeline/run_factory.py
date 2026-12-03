@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from collections import deque
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -77,6 +78,9 @@ def main() -> None:
     print(f"[factory] Starting batch: {len(selected)} video(s) | dry_run={args.dry_run} | done_so_far={len(state.get('produced', {}))}/{len(ideas)}")
     summary_lines: list[str] = []
     failures = 0
+    # Track up to 240 globally-used Pexels IDs (zero repeats across all 100 videos!) + rolling 8 local fallback scenes
+    used_pexels: list[str] = list(state.get("used_pexels_ids", [])[-240:])
+    recent_local: deque[str] = deque(state.get("last_used_scenes", [])[-8:], maxlen=8)
 
     for idea in selected:
         iid = idea["id"]
@@ -89,7 +93,14 @@ def main() -> None:
 
         job_dir = JOBS_DIR / f"{iid}_{idea['slug']}"
         try:
-            res = render_idea_to_video(idea, job_dir)
+            excl_set = set(used_pexels) | set(recent_local)
+            res = render_idea_to_video(idea, job_dir, exclude_scenes=excl_set)
+            for sc_name in res.get("used_scenes", []):
+                if sc_name.startswith("pexels:"):
+                    if sc_name not in used_pexels:
+                        used_pexels.append(sc_name)
+                elif sc_name:
+                    recent_local.append(sc_name)
             mp4_path: Path = res["mp4_path"]
             cover_path: Path = res["cover_path"]
             qc_sheet = job_dir / f"qc_sheet_{iid}.png"
@@ -127,6 +138,8 @@ def main() -> None:
                 "title_hashtag": idea["title_hashtag"],
                 "produced_at_vn": datetime.now(VN_TZ).strftime("%Y-%m-%d %H:%M:%S GMT+7"),
             }
+            state["used_pexels_ids"] = used_pexels[-260:]
+            state["last_used_scenes"] = list(recent_local)
             save_state(state)
 
             msg = (

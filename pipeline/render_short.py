@@ -27,6 +27,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 from .config import (
+    COMIL_STUDIO_PHOTOS,
     COVER_DURATION_S,
     COVER_FRAMES,
     COVER_THEMES,
@@ -35,15 +36,12 @@ from .config import (
     H,
     PIANO_BGM_PATH,
     PILLAR_META,
-    PRODUCT_REF_PATH,
     SAFE_CX,
     SAMPLE_RATE,
     SUB_H,
     SUB_W,
     SUB_X,
     SUB_Y,
-    SURFACE_CALIBRATION_JSON,
-    SURFACES_DIR,
     TTS_VOICE,
     W,
 )
@@ -394,7 +392,7 @@ def build_natural_editorial_cover(s1_photo_path: Path, idea: dict[str, Any]) -> 
     theme = COVER_THEMES[int(idea.get("cover_theme_idx", 0)) % len(COVER_THEMES)]
     raw = Image.open(s1_photo_path).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
 
-    shift = 90
+    shift = 68
     base = Image.new("RGB", (W, H))
     base.paste(raw.crop((0, 0, W, shift)).filter(ImageFilter.GaussianBlur(radius=10)), (0, 0))
     base.paste(raw.crop((0, 0, W, H - shift)), (0, shift))
@@ -464,56 +462,15 @@ def build_natural_editorial_cover(s1_photo_path: Path, idea: dict[str, Any]) -> 
     return canvas.convert("RGB")
 
 
-def build_calibrated_comil_stage(surface_id: int) -> Image.Image:
-    """Place authentic Comil Trio onto one of the 6 calibrated sunlit home tabletops with 2-layer Contact Shadow."""
-    calibs = json.loads(SURFACE_CALIBRATION_JSON.read_text(encoding="utf-8"))
-    cal = calibs[int(surface_id) % len(calibs)]
-    bg_path = SURFACES_DIR / cal["file"]
-    bg = Image.open(bg_path).convert("RGB").resize((W, H), Image.Resampling.LANCZOS).convert("RGBA")
-
-    prod_rgb = Image.open(PRODUCT_REF_PATH).convert("RGB")
-    pw, ph = prod_rgb.size
-    work = prod_rgb.copy()
-    for sx, sy in [(2, 2), (pw - 3, 2), (2, ph - 3), (pw - 3, ph - 3), (pw // 2, 2), (2, ph // 2), (pw - 3, ph // 2)]:
-        ImageDraw.floodfill(work, (sx, sy), (255, 0, 255), thresh=16)
-    w_arr = np.array(work)
-    is_bg = (w_arr[:, :, 0] == 255) & (w_arr[:, :, 1] == 0) & (w_arr[:, :, 2] == 255)
-    alpha_im = Image.fromarray((~is_bg).astype(np.uint8) * 255).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.7))
-
-    tr, tg, tb = cal.get("tint", [1.02, 1.008, 0.965])
-    p_arr = np.array(prod_rgb, dtype=np.float32)
-    p_arr[:, :, 0] = np.clip(p_arr[:, :, 0] * tr, 0, 255)
-    p_arr[:, :, 1] = np.clip(p_arr[:, :, 1] * tg, 0, 255)
-    p_arr[:, :, 2] = np.clip(p_arr[:, :, 2] * tb, 0, 255)
-    prod_rgba = Image.fromarray(p_arr.astype(np.uint8)).convert("RGBA")
-    prod_rgba.putalpha(alpha_im)
-    bb = prod_rgba.getbbox()
-    if bb:
-        prod_rgba = prod_rgba.crop(bb)
-
-    target_w = int(cal.get("target_w", 590))
-    target_h = int(round(prod_rgba.height * (target_w / float(prod_rgba.width))))
-    prod_res = prod_rgba.resize((target_w, target_h), Image.Resampling.LANCZOS)
-
-    px = SAFE_CX - target_w // 2
-    py = int(cal.get("py", 940))
-    base_y = py + target_h
-    sh_dx = int(cal.get("shadow_shift_x", 14))
-    sh_alpha = int(cal.get("shadow_alpha", 115))
-
-    # 2-Layer Grounded Contact Shadow (wide ambient cast + tight dark occlusion directly under box edges)
-    sh_ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(sh_ov).ellipse([px - 20 + sh_dx, base_y - 26, px + target_w + 36 + sh_dx, base_y + 38], fill=(38, 24, 14, sh_alpha))
-    sh_wide = sh_ov.filter(ImageFilter.GaussianBlur(radius=22))
-
-    ao_ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(ao_ov).ellipse([px + 12, base_y - 16, px + target_w - 8, base_y + 12], fill=(24, 15, 8, min(185, sh_alpha + 50)))
-    sh_tight = ao_ov.filter(ImageFilter.GaussianBlur(radius=7))
-
-    bg.alpha_composite(sh_wide)
-    bg.alpha_composite(sh_tight)
-    bg.alpha_composite(prod_res, (px, py))
-    return bg.convert("RGB")
+def load_real_comil_studio_stage(surface_id: int) -> tuple[Image.Image, str]:
+    """Load official high-resolution Vietnamese-box Comil studio photography (ZERO floodfill cutout!)."""
+    existing = [p for p in COMIL_STUDIO_PHOTOS if p.exists()]
+    if not existing:
+        raise FileNotFoundError(f"Thiếu ảnh studio Comil chính hãng trong {COMIL_STUDIO_PHOTOS}")
+    chosen = existing[int(surface_id) % len(existing)]
+    im = Image.open(chosen).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
+    print(f"[render] Using official Comil studio photo (ZERO cutout): {chosen.name}")
+    return im, chosen.name
 
 
 # ==============================================================================
@@ -756,7 +713,11 @@ def handheld_camera_crop(over_im: Image.Image, prog: float, global_t: float, zoo
 # ==============================================================================
 # 5. MAIN ENTRYPOINT FOR RENDERING 1 IDEA TO MP4 + 0:00 COVER
 # ==============================================================================
-def render_idea_to_video(idea: dict[str, Any], job_dir: Path) -> dict[str, Any]:
+def render_idea_to_video(
+    idea: dict[str, Any],
+    job_dir: Path,
+    exclude_scenes: set[str] | None = None,
+) -> dict[str, Any]:
     job_dir.mkdir(parents=True, exist_ok=True)
     audio_dir = job_dir / "audio"
     visuals_dir = job_dir / "visuals"
@@ -773,16 +734,30 @@ def render_idea_to_video(idea: dict[str, Any], job_dir: Path) -> dict[str, Any]:
     total_s, scenes_meta, norm_wav = build_organic_master_audio(q1_res, audio_dir, seed_int=seed_int)
 
     # 2. Generate bespoke candid 35mm daylight photo for Screen 1 (and Screen 2 if Pure TOFU)
-    s1_photo_path, s1_used_scene = generate_candid_photo(idea["s1_photo_prompt"], visuals_dir / "s1_daylight.jpg")
+    excl_s1 = set(exclude_scenes or set())
+    s1_photo_path, s1_used_scene, s1_bucket = generate_candid_photo(
+        idea["s1_photo_prompt"], visuals_dir / "s1_daylight.jpg", exclude_names=excl_s1
+    )
     cover_rgb = build_natural_editorial_cover(s1_photo_path, idea)
     cover_rgb.save(cover_path)
 
     over_s1 = prepare_oversized_rgb(Image.open(s1_photo_path).convert("RGB"), margin=1.06)
+    used_scenes: list[str] = [s for s in (s1_used_scene,) if s]
     if idea.get("include_comil"):
-        s2_rgb = build_calibrated_comil_stage(int(idea.get("surface_id", 0)))
+        s2_rgb, _ = load_real_comil_studio_stage(int(idea.get("surface_id", 0)))
     else:
-        excl = {s1_used_scene} if s1_used_scene else None
-        s2_photo_path, _ = generate_candid_photo(idea["s2_photo_prompt"], visuals_dir / "s2_daylight.jpg", exclude_names=excl)
+        excl_s2 = set(excl_s1)
+        if s1_used_scene:
+            excl_s2.add(s1_used_scene)
+        excl_b = {s1_bucket} if s1_bucket else None
+        s2_photo_path, s2_used_scene, _ = generate_candid_photo(
+            idea["s2_photo_prompt"],
+            visuals_dir / "s2_daylight.jpg",
+            exclude_names=excl_s2,
+            exclude_buckets=excl_b,
+        )
+        if s2_used_scene:
+            used_scenes.append(s2_used_scene)
         s2_rgb = Image.open(s2_photo_path).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
     over_s2 = prepare_oversized_rgb(s2_rgb, margin=1.06)
 
@@ -906,4 +881,5 @@ def render_idea_to_video(idea: dict[str, Any], job_dir: Path) -> dict[str, Any]:
         "mp4_path": mp4_path,
         "cover_path": cover_path,
         "duration_s": round(total_s, 1),
+        "used_scenes": used_scenes,
     }
