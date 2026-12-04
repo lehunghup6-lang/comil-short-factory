@@ -181,10 +181,23 @@
       "sheet_row": 15,
       "title_hashtag": "Bé nằm xuống cứ nhai tóp tép, nuốt ực là bị sao? #traonguoc #ocsua #mevabe #shorts",
       "produced_at_vn": "2026-12-04 12:20:29 GMT+7"
+    },
+    "CS-015": {
+      "slug": "phan-biet-khoc-doi-va-khoc-day-hoi",
+      "pillar": "khoc_da_de",
+      "include_comil": false,
+      "duration_s": 10.28,
+      "size_mb": 8.14,
+      "lufs": -14.2,
+      "drive_file_id": "1p8kSRihjXVi-I-HRAVhK9kw1yPsjN-sn",
+      "drive_view_link": "https://drive.google.com/file/d/1p8kSRihjXVi-I-HRAVhK9kw1yPsjN-sn/view?usp=drivesdk",
+      "sheet_row": 16,
+      "title_hashtag": "Phân biệt bé khóc đói hay khóc đầy hơi để tránh ép bú nhầm #dayhoi #khocdade #mevabe #shorts",
+      "produced_at_vn": "2026-12-04 12:34:09 GMT+7"
     }
   },
-  "total_produced": 14,
-  "last_run_vn": "2026-12-04 12:20:29 GMT+7",
+  "total_produced": 15,
+  "last_run_vn": "2026-12-04 12:34:09 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -210,15 +223,17 @@
     "pexels:4964350",
     "vn:scene_mom_gray_sofa.jpg",
     "ai:vn_baby_lying_crib.jpg",
-    "ai:vn_mom_burp_window.jpg"
+    "ai:vn_mom_burp_window.jpg",
+    "vn:scene_mom_balcony_blue.jpg",
+    "ai:vn_mom_night_soothe.jpg"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "pastel_mint",
-    "cool_white"
+    "cool_white",
+    "evening_lamp"
   ],
   "last_shot_types": [
-    "overhead_flatlay",
-    "over_shoulder"
+    "wide_room",
+    "portrait_lower"
   ]
 }
