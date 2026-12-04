@@ -515,17 +515,17 @@ def load_real_comil_studio_stage(surface_id: int) -> tuple[Image.Image, str]:
 # ==============================================================================
 # 3. BIG MOBILE TIKTOK COMMENT STICKER + BIG AUTO-WRAP ANSWERS + COMPACT PRO CORNER LOCKUPS
 # ==============================================================================
-def build_native_comment_sticker(meta_txt: str, comment_txt: str, avatar_col: tuple[int, int, int], tilt: float = -0.5) -> Image.Image:
-    """Large mobile-first TikTok Q&A Sticker (820px wide, 40px Bold body) guaranteed inside X=62..882 Safe Zone."""
-    card_w = 820
-    f_meta = load_font("BeVietnamPro_SemiBold.ttf", 24)
+def build_native_comment_sticker(meta_txt: str, comment_txt: str, avatar_col: tuple[int, int, int], tilt: float = -0.4) -> Image.Image:
+    """EXTRA-LARGE mobile-first TikTok Q&A Sticker (842px wide, 45-46px Bold body) inside X=51..893 Safe Zone."""
+    card_w = 842
+    f_meta = load_font("BeVietnamPro_SemiBold.ttf", 26)
     dummy = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
 
-    # Pick largest clean body font (40px -> 36px) so question wraps neatly in <= 3 crisp lines
-    chosen_body_sz = 40
+    # Pick largest crisp body font (46px -> 42px) so question wraps neatly in <= 3 clean lines
+    chosen_body_sz = 46
     lines: list[str] = []
-    max_tw = card_w - 134
-    for sz in (40, 38, 36):
+    max_tw = card_w - 140
+    for sz in (46, 44, 42):
         f_try = load_font("BeVietnamPro_Bold.ttf", sz)
         words = comment_txt.split()
         cand_lines, cur = [], ""
@@ -540,33 +540,33 @@ def build_native_comment_sticker(meta_txt: str, comment_txt: str, avatar_col: tu
             cand_lines.append(cur)
         chosen_body_sz = sz
         lines = cand_lines
-        if len(cand_lines) <= 3:
+        if len(cand_lines) <= 2:
             break
     lines = lines[:3]
     f_body = load_font("BeVietnamPro_Bold.ttf", chosen_body_sz)
 
-    line_h = int(round(chosen_body_sz * 1.32))
+    line_h = int(round(chosen_body_sz * 1.28))
     card_h = 62 + len(lines) * line_h + 22
-    pad = 24
+    pad = 22
     im = Image.new("RGBA", (card_w + pad * 2, card_h + pad * 2), (0, 0, 0, 0))
 
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 8, pad + card_w, pad + card_h + 8], radius=28, fill=(24, 20, 18, 96))
+    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 8, pad + card_w, pad + card_h + 8], radius=28, fill=(24, 20, 18, 98))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=12)))
 
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([pad, pad, pad + card_w, pad + card_h], radius=28, fill=(255, 253, 250, 250))
+    d.rounded_rectangle([pad, pad, pad + card_w, pad + card_h], radius=28, fill=(255, 253, 250, 252))
 
-    ax, ay, ar = pad + 52, pad + 50, 29
+    ax, ay, ar = pad + 54, pad + 52, 31
     d.ellipse([ax - ar, ay - ar, ax + ar, ay + ar], fill=avatar_col + (255,))
-    f_av = load_font("BeVietnamPro_Bold.ttf", 28)
+    f_av = load_font("BeVietnamPro_Bold.ttf", 30)
     abb = d.textbbox((0, 0), "M", font=f_av)
     d.text((ax - (abb[2] - abb[0]) // 2 - abb[0], ay - (abb[3] - abb[1]) // 2 - abb[1]), "M", font=f_av, fill=(255, 255, 255, 255))
 
-    d.text((pad + 98, pad + 20), meta_txt, font=f_meta, fill=(116, 112, 108, 255))
+    d.text((pad + 102, pad + 18), meta_txt, font=f_meta, fill=(112, 108, 104, 255))
     ty = pad + 56
     for ln in lines:
-        d.text((pad + 98, ty), ln, font=f_body, fill=(24, 22, 28, 255))
+        d.text((pad + 102, ty), ln, font=f_body, fill=(20, 18, 24, 255))
         ty += line_h
 
     if abs(tilt) > 0.05:
@@ -575,16 +575,16 @@ def build_native_comment_sticker(meta_txt: str, comment_txt: str, avatar_col: tu
 
 
 def build_capcut_answer_line(pre: str, hi: str, post: str, color_name: str) -> Image.Image:
-    """BIG mobile-first CapCut pastel-highlighted answer pill (38-40px Bold, auto-wraps cleanly onto 2 lines if needed).
-    Strictly <= 824px wide so centered at SAFE_CX=472 it stays 100% inside X=60..884 (clear of TikTok right icons!).
+    """EXTRA-LARGE mobile-first CapCut pastel-highlighted answer pill (37-47px Bold on 1 clean line — never stacks into a tall 6-line wall!).
+    Strictly <= 848px wide so centered at SAFE_CX=472 it stays 100% inside X=48..896 (clear of TikTok right icons!).
     """
     hi_rgb = PASTEL_HIGHLIGHTS.get(color_name, PASTEL_HIGHLIGHTS["cyan"])
     dummy = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
-    max_inner = 772  # +48px horizontal padding = 820px max pill width!
+    max_inner = 804  # +44px horizontal padding = 848px max pill width!
 
-    # Try single-line BIG font first (39px down to 33px)
+    # Prefer 1 BIG crisp line (47px down to 36px) so 3 answer pills NEVER cover baby's face or Comil studio box!
     chosen_sz = 0
-    for sz in range(39, 32, -1):
+    for sz in range(47, 35, -1):
         f_r = load_font("BeVietnamPro_SemiBold.ttf", sz)
         f_h = load_font("BeVietnamPro_Bold.ttf", sz + 1)
         tot = (
@@ -603,37 +603,36 @@ def build_capcut_answer_line(pre: str, hi: str, post: str, color_name: str) -> I
         w_hi = int(round(dummy.textlength(hi, font=f_hi))) if hi else 0
         w_post = int(round(dummy.textlength(post, font=f_reg))) if post else 0
         tot_w = w_pre + w_hi + w_post
-        box_w = min(822, tot_w + 48)
-        box_h = max(64, int(round(chosen_sz * 1.72)))
-        pad = 14
+        box_w = min(848, tot_w + 44)
+        box_h = max(68, int(round(chosen_sz * 1.66)))
+        pad = 13
         im = Image.new("RGBA", (box_w + pad * 2, box_h + pad * 2), (0, 0, 0, 0))
 
         sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-        ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + box_w, pad + box_h + 5], radius=16, fill=(28, 22, 18, 66))
+        ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + box_w, pad + box_h + 5], radius=18, fill=(24, 20, 18, 72))
         im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=7)))
 
         d = ImageDraw.Draw(im)
-        d.rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=16, fill=(255, 252, 248, 238))
+        d.rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=18, fill=(255, 253, 250, 244))
 
         cur_x = pad + (box_w - tot_w) // 2
         text_y = pad + (box_h - chosen_sz) // 2 - 4
         if pre:
-            d.text((cur_x, text_y), pre, font=f_reg, fill=(40, 36, 42, 255))
+            d.text((cur_x, text_y), pre, font=f_reg, fill=(34, 30, 36, 255))
             cur_x += w_pre
         if hi:
-            d.rounded_rectangle([cur_x - 6, pad + 8, cur_x + w_hi + 6, pad + box_h - 8], radius=10, fill=hi_rgb + (242,))
-            d.text((cur_x, text_y - 1), hi, font=f_hi, fill=(20, 18, 24, 255))
+            d.rounded_rectangle([cur_x - 6, pad + 8, cur_x + w_hi + 6, pad + box_h - 8], radius=11, fill=hi_rgb + (246,))
+            d.text((cur_x, text_y - 1), hi, font=f_hi, fill=(18, 16, 22, 255))
             cur_x += w_hi
         if post:
-            d.text((cur_x, text_y), post, font=f_reg, fill=(40, 36, 42, 255))
+            d.text((cur_x, text_y), post, font=f_reg, fill=(34, 30, 36, 255))
         return im
 
-    # Fallback: clean 2-line auto-wrap at BIG 36px (never shrinks tiny, preserves pastel highlight on highlighted tokens!)
-    wrap_sz = 36
+    # Clean balanced 2-line auto-wrap at BIG 42px (so text stays HUGE & effortless on phone screens!)
+    wrap_sz = 42
     f_reg = load_font("BeVietnamPro_SemiBold.ttf", wrap_sz)
     f_hi = load_font("BeVietnamPro_Bold.ttf", wrap_sz + 1)
 
-    # Tokenize preserving whether each token belongs to pre/hi/post
     tokens: list[tuple[str, bool]] = []
     for seg_txt, is_h in ((pre, False), (hi, True), (post, False)):
         if not seg_txt:
@@ -642,42 +641,58 @@ def build_capcut_answer_line(pre: str, hi: str, post: str, color_name: str) -> I
             tokens.append((tok, is_h))
 
     sp_w = int(round(dummy.textlength(" ", font=f_reg)))
-    wrapped_lines: list[list[tuple[str, bool, int]]] = []
-    cur_line: list[tuple[str, bool, int]] = []
-    cur_w = 0
-    for tok, is_h in tokens:
-        tw = int(round(dummy.textlength(tok, font=f_hi if is_h else f_reg)))
-        add_w = tw + (sp_w if cur_line else 0)
-        if cur_line and (cur_w + add_w) > max_inner:
+    tok_widths = [int(round(dummy.textlength(t, font=f_hi if h else f_reg))) for t, h in tokens]
+
+    # Pick balanced 2-line split so line 1 & line 2 look visually harmonious (no orphan 1-word line 2!)
+    best_split = None
+    best_diff = 10**9
+    for k in range(1, len(tokens)):
+        w1 = sum(tok_widths[:k]) + sp_w * max(0, k - 1)
+        w2 = sum(tok_widths[k:]) + sp_w * max(0, len(tokens) - k - 1)
+        if w1 <= max_inner and w2 <= max_inner:
+            diff = abs(w1 - w2) + (220 if (len(tokens) - k) == 1 else 0)
+            if diff < best_diff:
+                best_diff = diff
+                best_split = k
+
+    if best_split is not None:
+        wrapped_lines = [
+            [(tokens[i][0], tokens[i][1], tok_widths[i]) for i in range(best_split)],
+            [(tokens[i][0], tokens[i][1], tok_widths[i]) for i in range(best_split, len(tokens))],
+        ]
+    else:
+        wrapped_lines = []
+        cur_line, cur_w = [], 0
+        for (tok, is_h), tw in zip(tokens, tok_widths):
+            add_w = tw + (sp_w if cur_line else 0)
+            if cur_line and (cur_w + add_w) > max_inner:
+                wrapped_lines.append(cur_line)
+                cur_line, cur_w = [(tok, is_h, tw)], tw
+            else:
+                cur_line.append((tok, is_h, tw))
+                cur_w += add_w
+        if cur_line:
             wrapped_lines.append(cur_line)
-            cur_line = [(tok, is_h, tw)]
-            cur_w = tw
-        else:
-            cur_line.append((tok, is_h, tw))
-            cur_w += add_w
-    if cur_line:
-        wrapped_lines.append(cur_line)
-    wrapped_lines = wrapped_lines[:2]
+        wrapped_lines = wrapped_lines[:2]
 
     line_widths = [sum(it[2] for it in ln) + sp_w * max(0, len(ln) - 1) for ln in wrapped_lines]
-    box_w = min(822, max(line_widths) + 52)
-    row_h = int(round(wrap_sz * 1.44))
-    box_h = 22 + len(wrapped_lines) * row_h + 12
-    pad = 14
+    box_w = min(840, max(line_widths) + 52)
+    row_h = int(round(wrap_sz * 1.38))
+    box_h = 20 + len(wrapped_lines) * row_h + 10
+    pad = 13
     im = Image.new("RGBA", (box_w + pad * 2, box_h + pad * 2), (0, 0, 0, 0))
 
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + box_w, pad + box_h + 5], radius=18, fill=(28, 22, 18, 66))
+    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + box_w, pad + box_h + 5], radius=18, fill=(24, 20, 18, 72))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=7)))
 
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=18, fill=(255, 252, 248, 238))
+    d.rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=18, fill=(255, 253, 250, 244))
 
     for li, ln in enumerate(wrapped_lines):
         lw = line_widths[li]
         cx = pad + (box_w - lw) // 2
-        ty = pad + 14 + li * row_h
-        # Group consecutive highlighted tokens into continuous pastel pill spans
+        ty = pad + 12 + li * row_h
         idx = 0
         while idx < len(ln):
             tok, is_h, tw = ln[idx]
@@ -689,15 +704,15 @@ def build_capcut_answer_line(pre: str, hi: str, post: str, color_name: str) -> I
                     span_toks.append(ln[j])
                     span_w += ln[j][2] + (sp_w if j > idx else 0)
                     j += 1
-                d.rounded_rectangle([cx - 5, ty - 2, cx + span_w + 5, ty + wrap_sz + 10], radius=9, fill=hi_rgb + (242,))
+                d.rounded_rectangle([cx - 5, ty - 2, cx + span_w + 5, ty + wrap_sz + 10], radius=10, fill=hi_rgb + (246,))
                 tx = cx
                 for st_tok, _, st_w in span_toks:
-                    d.text((tx, ty - 1), st_tok, font=f_hi, fill=(20, 18, 24, 255))
+                    d.text((tx, ty - 1), st_tok, font=f_hi, fill=(18, 16, 22, 255))
                     tx += st_w + sp_w
                 cx += span_w + sp_w
                 idx = j
             else:
-                d.text((cx, ty), tok, font=f_reg, fill=(40, 36, 42, 255))
+                d.text((cx, ty), tok, font=f_reg, fill=(34, 30, 36, 255))
                 cx += tw + sp_w
                 idx += 1
     return im
@@ -974,8 +989,8 @@ def render_capcut_natural_subtitle(words: list[dict[str, Any]], active_idx: int)
     layer = Image.new("RGBA", (SUB_W, SUB_H), (0, 0, 0, 0))
     if not words:
         return layer
-    font = load_font("BeVietnamPro_Bold.ttf", 43)
-    chunks = build_sub_chunks(words, font, max_w=SUB_W - 60)
+    font = load_font("BeVietnamPro_Bold.ttf", 48)
+    chunks = build_sub_chunks(words, font, max_w=SUB_W - 44)
     if not chunks:
         return layer
 
@@ -988,8 +1003,8 @@ def render_capcut_natural_subtitle(words: list[dict[str, Any]], active_idx: int)
         elif t_idx > ch[-1][-1][0]:
             active_ch = ch
 
-    sp_w = 13
-    line_h = 60
+    sp_w = 14
+    line_h = 64
     tot_h = len(active_ch) * line_h
     start_y = max(10, (SUB_H - tot_h) // 2)
 

@@ -805,21 +805,21 @@
     "s1_comment_text": "Con không trớ ra ngoài nhưng cứ nhai tóp tép, nuốt ực?",
     "s1_answers": [
       [
-        "Dễ là ",
+        "Đây dễ là ",
         "trào ngược thầm lặng",
-        " ở bé nhỏ",
+        "",
         "pink"
       ],
       [
-        "Khí tích ",
-        "đẩy sữa trào lên họng",
-        " rát cổ",
+        "Khí tích đẩy sữa ",
+        "trào nhẹ lên cổ họng",
+        "",
         "amber"
       ],
       [
-        "Phải ",
+        "Mẹ cần ",
         "xử lý khí tích trong bụng",
-        " & bế cao",
+        " bé",
         "mint"
       ]
     ],
@@ -866,20 +866,20 @@
     "s1_comment_text": "Làm sao phân biệt con khóc do đói hay do đau bụng đầy hơi?",
     "s1_answers": [
       [
-        "Khóc đói: ",
-        "quay tìm ti",
-        ", mút tay đều",
+        "Khóc đói thì bé ",
+        "quay tìm ti, mút tay",
+        "",
         "mint"
       ],
       [
-        "Khóc đầy hơi: ",
-        "co chân đạp bụng",
-        ", đẩy bình",
+        "Khóc đầy hơi bé ",
+        "co chân, đẩy bình ra",
+        "",
         "pink"
       ],
       [
-        "Ngưng ép bú, ",
-        "xử lý khí tích trong bụng",
+        "Đừng ép bú, hãy ",
+        "xử lý khí tích bụng",
         "",
         "cyan"
       ]
@@ -927,20 +927,20 @@
     "s1_comment_text": "Cứ 18h–21h là con khóc ngặt nghẽo, bụng cứng là bị sao?",
     "s1_answers": [
       [
-        "Điển hình ",
-        "khóc dạ đề Colic",
-        " chiều tối",
+        "Rất điển hình cơn ",
+        "khóc dạ đề chiều tối",
+        "",
         "pink"
       ],
       [
-        "Khí tích ",
-        "cộng dồn nhiều cữ",
-        " căng bụng bé",
+        "Khí tích dồn cả ngày ",
+        "làm căng bụng bé",
+        "",
         "amber"
       ],
       [
-        "Xử lý khí tích với ",
-        "massage & Comil",
+        "Mẹ massage kết hợp ",
+        "Comil xử lý khí tích",
         "",
         "mint"
       ]
@@ -988,20 +988,20 @@
     "s1_comment_text": "3 tư thế vỗ ợ hơi an toàn nhất cho trẻ sơ sinh là gì?",
     "s1_answers": [
       [
-        "1. Vác vai, 2. Ngồi đùi, ",
-        "3. Nằm sấp đùi",
+        "Mẹ chọn ",
+        "vác vai, ngồi đùi, nằm sấp",
         "",
         "mint"
       ],
       [
-        "Khum tay chữ C ",
-        "vỗ lưng trên",
-        " tránh sống lưng",
+        "Khum tay vỗ nhẹ ",
+        "vùng lưng trên của bé",
+        "",
         "cyan"
       ],
       [
-        "Vỗ đúng giúp ",
-        "xử lý khí tích trong bụng",
+        "Giúp ",
+        "xử lý phần khí tích trong bụng",
         "",
         "amber"
       ]
@@ -1049,20 +1049,20 @@
     "s1_comment_text": "Phân trẻ sơ sinh có nhiều bọt và mùi chua là bị gì ạ?",
     "s1_answers": [
       [
-        "Đường sữa ",
-        "lên men sinh nhiều khí",
-        " ruột",
+        "Đường sữa lên men ",
+        "tạo nhiều khí trong ruột",
+        "",
         "pink"
       ],
       [
-        "Thường do ",
+        "Thường do bé ",
         "bú nhiều sữa đầu",
-        " ít chất béo",
+        " ít béo",
         "amber"
       ],
       [
-        "Bú cạn 1 bên & ",
-        "xử lý khí tích trong bụng",
+        "Cho bú cạn một bên, ",
+        "xử lý khí tích bụng",
         "",
         "mint"
       ]
@@ -1110,14 +1110,14 @@
     "s1_comment_text": "Nấm men S. boulardii có ưu điểm gì so với men vi khuẩn?",
     "s1_answers": [
       [
-        "Là ",
-        "nấm men có lợi",
-        ", khác men vi khuẩn",
+        "Đây là ",
+        "chủng nấm men có lợi",
+        " riêng biệt",
         "cyan"
       ],
       [
-        "Bền trước ",
-        "dịch vị & kháng sinh",
+        "Bền vững trước ",
+        "dịch vị và kháng sinh",
         "",
         "mint"
       ],
@@ -1168,10 +1168,10 @@
     "cover_l3": "ƯU THẾ CỦA NẤM MEN!",
     "q1_audio": "Bé đang phải uống kháng sinh thì cho dùng sản phẩm Comil có cần canh cách ra hai tiếng không ạ?",
     "s1_comment_meta": "Câu hỏi thực tế ở nhà thuốc",
-    "s1_comment_text": "Uống Comil chung với đợt kháng sinh có sợ giảm tác dụng men?",
+    "s1_comment_text": "Uống Comil cùng đợt kháng sinh có sợ giảm tác dụng men không?",
     "s1_answers": [
       [
-        "Men vi khuẩn ",
+        "Men vi khuẩn thường ",
         "dễ bị kháng sinh làm yếu",
         "",
         "amber"
@@ -1183,9 +1183,9 @@
         "pink"
       ],
       [
-        "Dùng cùng lúc ",
-        "kháng sinh",
-        ", giảm chướng hơi",
+        "Mẹ cho bé ",
+        "dùng cùng lúc kháng sinh",
+        " được",
         "mint"
       ]
     ],
@@ -1232,20 +1232,20 @@
     "s1_comment_text": "Ọc sữa sinh lý và nôn vọt thành vòi khác nhau sao ạ?",
     "s1_answers": [
       [
-        "Trớ nhẹ: sữa ",
+        "Trớ nhẹ là sữa ",
         "chảy khóe miệng",
         ", bé vẫn tươi",
         "mint"
       ],
       [
-        "Nôn vọt: ",
+        "Nôn vọt là sữa ",
         "bắn thành vòi xa",
-        ", bé mệt lả",
+        ", bé mệt",
         "pink"
       ],
       [
-        "Nghiêng đầu tránh sặc & ",
-        "khám nhi ngay",
+        "Mẹ nghiêng đầu bé và ",
+        "đưa đi khám ngay",
         "",
         "amber"
       ]
@@ -1299,13 +1299,13 @@
         "cyan"
       ],
       [
-        "Khí tích căng bụng làm bé ",
-        "giật mình tỉnh",
+        "Khí tích căng bụng ",
+        "khiến bé dễ giật mình",
         "",
         "pink"
       ],
       [
-        "Phải ",
+        "Mẹ hãy ",
         "xử lý khí tích trong bụng",
         " trước ngủ",
         "mint"
@@ -1354,21 +1354,21 @@
     "s1_comment_text": "Vỗ ợ giữa cữ hay đợi bú xong hết rồi mới vỗ tốt hơn?",
     "s1_answers": [
       [
-        "Đợi hết bình ",
-        "khí bị sữa đè xuống đáy",
+        "Đợi bú hết bình thì ",
+        "khí bị sữa đè xuống",
         "",
         "pink"
       ],
       [
-        "Vỗ giữa cữ xả ",
-        "khí tích trong bụng",
+        "Vỗ giữa cữ giúp ",
+        "xả khí tích trong bụng",
         " sớm",
         "mint"
       ],
       [
-        "Bú bình mỗi ",
-        "30–60ml vỗ ợ",
-        " 1 lần mẹ nhé",
+        "Mỗi 30 đến 60ml mẹ ",
+        "vỗ ợ nhẹ một lần",
+        "",
         "cyan"
       ]
     ],
@@ -1416,20 +1416,20 @@
     "s1_answers": [
       [
         "Vỗ ợ chỉ đẩy được ",
-        "túi khí lớn",
-        " phía trên",
+        "túi khí lớn ở trên",
+        "",
         "cyan"
       ],
       [
-        "Bọt khí li ti ",
-        "vẫn kẹt sâu trong bụng",
-        "",
+        "Hàng ngàn ",
+        "bọt khí li ti",
+        " vẫn kẹt sâu bụng",
         "pink"
       ],
       [
         "Dùng ",
         "Comil phá bọt khí",
-        " xử lý tận bụng",
+        " xử lý tận bụng bé",
         "mint"
       ]
     ],
@@ -1476,19 +1476,19 @@
     "s1_comment_text": "Bụng bé sôi ọc ọc khi đang bú kèm xì hơi chua là sao?",
     "s1_answers": [
       [
-        "Tiếng sữa hòa với ",
-        "khí ứ trong ruột bé",
+        "Đó là tiếng sữa hòa ",
+        "khí đang ứ trong ruột",
         "",
         "cyan"
       ],
       [
         "Mùi chua báo ",
-        "sữa tiêu chậm sinh hơi",
+        "sữa tiêu chậm sinh nhiều hơi",
         "",
         "amber"
       ],
       [
-        "Phải ",
+        "Mẹ cần ",
         "xử lý phần khí tích trong bụng",
         " sớm",
         "mint"
@@ -1537,21 +1537,21 @@
     "s1_comment_text": "Dấu hiệu nào của nôn trớ, đầy bụng cần đưa bé đi khám ngay?",
     "s1_answers": [
       [
-        "Sốt >38°C (<3 tháng), ",
-        "lừ đừ bỏ bú",
+        "Bé dưới 3 tháng ",
+        "sốt từ 38 độ, lừ đừ",
         "",
         "pink"
       ],
       [
-        "Nôn vọt liên tục, ",
-        "dịch xanh vàng bất thường",
-        "",
+        "Bé ",
+        "nôn vọt liên tục",
+        ", dịch xanh vàng lạ",
         "amber"
       ],
       [
         "Bụng ",
-        "chướng cứng, ít tã ướt",
-        ": khám bác sĩ",
+        "căng cứng, ít tã ướt",
+        " cần khám ngay",
         "cyan"
       ]
     ],
@@ -1598,21 +1598,21 @@
     "s1_comment_text": "Cứ bú xong thay tã là con ọc luôn, do đâu vậy mẹ?",
     "s1_answers": [
       [
-        "Nhấc cao chân làm ",
-        "ép gập dạ dày đầy",
+        "Nhấc cao hai chân ",
+        "ép mạnh vào dạ dày đầy",
         "",
         "pink"
       ],
       [
-        "Khí tích trong bụng ",
-        "bật đẩy sữa trào ra",
+        "Khí tích bên trong ",
+        "đẩy sữa trào ngược lên",
         "",
         "amber"
       ],
       [
-        "Thay bỉm ",
-        "trước cữ bú",
-        " & xử lý khí bụng",
+        "Nên thay bỉm trước bú, ",
+        "xử lý khí tích bụng",
+        "",
         "mint"
       ]
     ],
@@ -1659,21 +1659,21 @@
     "s1_comment_text": "Nhỏ Comil vào bình sữa cho con ti luôn có sao không ạ?",
     "s1_answers": [
       [
-        "Không nhỏ Comil vào ",
+        "Mẹ không nhỏ Comil vào ",
         "bình sữa ấm nóng",
         "",
         "pink"
       ],
       [
-        "Nhiệt cao làm ",
+        "Nhiệt độ cao dễ làm ",
         "giảm hoạt lực men sống",
         "",
         "amber"
       ],
       [
-        "Lắc kỹ, ",
+        "Hãy lắc kỹ rồi ",
         "nhỏ trực tiếp ra thìa",
-        " đủ liều",
+        " cho bé",
         "mint"
       ]
     ],
@@ -1721,20 +1721,20 @@
     "s1_answers": [
       [
         "Lá trầu chỉ ấm da, ",
-        "không hết khí bụng",
+        "không hết khí trong bụng",
         "",
         "amber"
       ],
       [
-        "Da sơ sinh mỏng ",
-        "rất dễ bị kích ứng nóng",
+        "Da sơ sinh rất mỏng, ",
+        "dễ bị kích ứng nóng",
         "",
         "pink"
       ],
       [
-        "Hãy ",
-        "xử lý khí tích trong bụng",
-        " bằng xoa ấm",
+        "Mẹ xoa ấm tay để ",
+        "xử lý khí tích bụng",
+        " bé",
         "mint"
       ]
     ],
@@ -1781,19 +1781,19 @@
     "s1_comment_text": "Dấu hiệu bé ngậm bắt ti sai khớp làm nuốt nhiều khí?",
     "s1_answers": [
       [
-        "Mút kêu ",
+        "Bé mút kêu ",
         "chụt chụt, má hóp",
         " là sai khớp",
         "pink"
       ],
       [
-        "Hở khóe miệng làm ",
-        "nuốt nhiều khí bụng",
+        "Hở khóe miệng làm bé ",
+        "nuốt nhiều khí hơn",
         "",
         "amber"
       ],
       [
-        "Chỉnh khớp kín & ",
+        "Mẹ chỉnh khớp kín và ",
         "xử lý khí tích bụng",
         "",
         "mint"
@@ -1842,20 +1842,20 @@
     "s1_comment_text": "Bé bú mẹ 4–5 ngày chưa đi ị nhưng bụng mềm có sao không?",
     "s1_answers": [
       [
-        "Từ 6 tuần bé hay ",
+        "Từ 6 tuần bé dễ ",
         "giãn ruột sinh lý",
-        "",
+        " mẹ nhé",
         "mint"
       ],
       [
-        "Phân ra vẫn ",
+        "Lúc đi phân vẫn ",
         "mềm sệt",
         " là không táo bón",
         "cyan"
       ],
       [
-        "Massage bụng & ",
-        "không tự ý thụt đi ngoài",
+        "Mẹ massage bụng, ",
+        "không tự ý bơm ống thụt",
         "",
         "amber"
       ]
@@ -1903,21 +1903,21 @@
     "s1_comment_text": "Đến cữ đói nhưng ép mãi không hết 50ml, có phải biếng bú?",
     "s1_answers": [
       [
-        "Bé không biếng ăn mà bị ",
-        "\"no giả\"",
-        " đấy mẹ",
+        "Bé không biếng ăn mà ",
+        "đang bị no giả đấy mẹ",
+        "",
         "pink"
       ],
       [
-        "Khí tích ",
+        "Khí tích căng đầy ",
         "chiếm hết chỗ dạ dày",
-        " nhỏ xíu",
+        "",
         "cyan"
       ],
       [
         "Dùng ",
         "Comil xử lý khí tích",
-        " cho bé ăn êm",
+        " giúp bé ti ngon",
         "mint"
       ]
     ],
@@ -1964,21 +1964,21 @@
     "s1_comment_text": "Con hay ọc sữa, khóc đêm khiến mẹ hay tự trách mình vụng?",
     "s1_answers": [
       [
-        "Hơn 50% bé nhỏ hay trớ ",
+        "Hơn nửa trẻ sơ sinh hay trớ, ",
         "không do mẹ vụng",
         "",
         "mint"
       ],
       [
         "Con ",
-        "tăng cân đều, tươi tỉnh",
+        "tăng cân đều và tươi tỉnh",
         " là mẹ chăm tốt",
         "cyan"
       ],
       [
-        "Kiên trì ",
+        "Mẹ kiên trì ",
         "xử lý khí tích bụng",
-        " & giữ sức mẹ",
+        " cho con nhé",
         "pink"
       ]
     ],
@@ -2026,20 +2026,20 @@
     "s1_answers": [
       [
         "Đặt nằm ngang làm ",
-        "dạ dày nằm ngang đầy",
+        "dạ dày bé bị tràn đầy",
         "",
         "amber"
       ],
       [
-        "Khí tích dồn lên ",
-        "đẩy sữa trào qua cổ",
+        "Khí tích bên trong ",
+        "đẩy sữa trào lên cổ",
         "",
         "pink"
       ],
       [
-        "Xử lý ",
-        "khí tích trong bụng",
-        " & bế thẳng 20p",
+        "Mẹ ",
+        "xử lý khí tích trong bụng",
+        " rồi bế cao",
         "mint"
       ]
     ],
@@ -2092,15 +2092,15 @@
         "mint"
       ],
       [
-        "Nằm phẳng làm ",
-        "khí tích chèn căng bụng",
+        "Khi nằm phẳng, ",
+        "khí tích chèn làm bé khó chịu",
         "",
         "pink"
       ],
       [
-        "Xử lý ",
-        "khí tích trong bụng",
-        " trước khi đặt",
+        "Mẹ nhớ ",
+        "xử lý khí tích trong bụng",
+        " trước ngủ",
         "cyan"
       ]
     ],
@@ -2148,7 +2148,7 @@
     "s1_answers": [
       [
         "Lợi khuẩn sống rất ",
-        "nhạy với độ ẩm lâu",
+        "nhạy cảm với độ ẩm lâu",
         "",
         "cyan"
       ],
@@ -2159,8 +2159,8 @@
         "mint"
       ],
       [
-        "Mở hộp mới pha giữ ",
-        "trọn hoạt tính Comil",
+        "Khi dùng mới pha giữ ",
+        "trọn chất lượng Comil",
         "",
         "pink"
       ]
@@ -2208,19 +2208,19 @@
     "s1_comment_text": "Bình chống sặc đắt tiền sao con bú vẫn đầy hơi ọc sữa?",
     "s1_answers": [
       [
-        "Núm quá to hay nhỏ đều ",
-        "làm bé nuốt khí",
+        "Núm quá to hay quá nhỏ ",
+        "đều làm bé nuốt khí",
         "",
         "pink"
       ],
       [
-        "Khí tích căng bụng ",
-        "đẩy sữa trào ngược",
+        "Phần khí tích tụ ",
+        "dễ đẩy sữa trào ngược lên",
         "",
         "amber"
       ],
       [
-        "Chỉnh size núm & ",
+        "Mẹ đổi đúng size núm, ",
         "xử lý khí tích bụng",
         "",
         "mint"
@@ -2269,20 +2269,20 @@
     "s1_comment_text": "Thường xuyên bơm ống thụt hoặc chấm mật ong có hại không?",
     "s1_answers": [
       [
-        "Thụt nhiều dễ ",
+        "Thụt nhiều làm ",
         "tổn hại vùng nhạy cảm",
         " bé",
         "pink"
       ],
       [
-        "Làm bé ",
-        "lệ thuộc, mất phản xạ tự đi ngoài",
+        "Bé dễ lệ thuộc, ",
+        "mất phản xạ tự đi ngoài",
         "",
         "amber"
       ],
       [
-        "Cấm mật ong dưới 1 tuổi; ",
-        "massage & đạp xe",
+        "Tránh mật ong dưới 1 tuổi, ",
+        "hãy massage bụng",
         "",
         "mint"
       ]
@@ -2332,19 +2332,19 @@
       [
         "Quên tháo ",
         "van cổ bình",
-        " dễ đọng cặn mốc",
+        " rất dễ đọng cặn sữa",
         "pink"
       ],
       [
-        "Đậy nắp khi ",
-        "bình còn ẩm",
-        " dễ sinh vi khuẩn",
+        "Đậy nắp khi bình ",
+        "còn đọng ẩm",
+        " dễ sinh khuẩn",
         "amber"
       ],
       [
-        "Rửa cọ riêng & ",
-        "sấy khô ráo",
-        " ngay sau bú",
+        "Mẹ rửa cọ riêng và ",
+        "sấy thật khô",
+        " sau mỗi cữ",
         "mint"
       ]
     ],
@@ -2392,18 +2392,18 @@
     "s1_answers": [
       [
         "Đổi sữa liên tục làm ",
-        "ruột bé thêm rối loạn",
+        "ruột bé càng rối loạn",
         "",
         "pink"
       ],
       [
-        "Thủ phạm chính là ",
+        "Thủ phạm hay gặp là ",
         "khí tích trong bụng",
-        "",
+        " bé",
         "cyan"
       ],
       [
-        "Giữ ổn sữa & dùng ",
+        "Giữ ổn sữa và dùng ",
         "Comil xử lý khí tích",
         "",
         "mint"
@@ -2453,20 +2453,20 @@
     "s1_answers": [
       [
         "Nằm sấp làm ",
-        "thân người đè ép dạ dày",
+        "thân bé đè ép lên dạ dày",
         "",
         "amber"
       ],
       [
         "Khí tích còn sót ",
-        "bật đẩy sữa trào lên",
+        "sẽ bật đẩy sữa trào ra",
         "",
         "pink"
       ],
       [
-        "Xử lý khí bụng & ",
-        "tập sau bú 45–60 phút",
-        "",
+        "Hãy ",
+        "xử lý khí tích bụng",
+        ", tập sau bú 1 tiếng",
         "mint"
       ]
     ],
@@ -2513,21 +2513,21 @@
     "s1_comment_text": "Phương pháp 5S dỗ trẻ sơ sinh khóc đêm làm thế nào ạ?",
     "s1_answers": [
       [
-        "5S: ",
-        "Quấn kén, nằm nghiêng",
-        " trên tay mẹ",
+        "Quấn kén nhẹ nhàng, ",
+        "bế nghiêng trên tay mẹ",
+        "",
         "cyan"
       ],
       [
-        "Kết hợp ",
-        "tiếng suỵt <50dB",
-        " & đung đưa êm",
+        "Bật ",
+        "tiếng ồn trắng thật nhỏ",
+        " rồi đung đưa êm",
         "mint"
       ],
       [
-        "Nhớ ",
-        "xử lý khí tích bụng",
-        " trước khi ru",
+        "Đừng quên ",
+        "xử lý khí tích trong bụng",
+        " trước",
         "amber"
       ]
     ],
@@ -2574,19 +2574,19 @@
     "s1_comment_text": "Cầm bình sữa nghiêng thế nào để con không nuốt phải hơi?",
     "s1_answers": [
       [
-        "Cầm ngang quá làm ",
-        "núm hở hút đầy khí",
+        "Cầm bình ngang quá làm ",
+        "bé hút đầy không khí",
         "",
         "pink"
       ],
       [
-        "Nghiêng vừa đủ ",
-        "ngập kín sữa đầu núm",
+        "Mẹ nghiêng bình để ",
+        "sữa ngập kín đầu núm",
         "",
         "mint"
       ],
       [
-        "Bế đầu cao 45° & ",
+        "Bế đầu bé cao 45 độ, ",
         "xử lý khí tích bụng",
         "",
         "cyan"
@@ -2635,21 +2635,21 @@
     "s1_comment_text": "Cho bé uống Comil trước khi ăn hay ngay sau cữ bú tốt hơn?",
     "s1_answers": [
       [
-        "Dùng Comil ",
+        "Mẹ cho bé dùng Comil ",
         "ngay sau cữ bú",
-        " theo HDSD",
+        " nhé",
         "mint"
       ],
       [
-        "Phá ",
+        "Giúp phá ",
         "khí tích trong bụng",
-        " ngay khi vừa bú",
+        " ngay sau ăn",
         "cyan"
       ],
       [
         "Nhớ ",
         "lắc kỹ lọ",
-        " & hút chuẩn ống nhỏ giọt",
+        " và hút chuẩn bằng ống nhỏ giọt",
         "pink"
       ]
     ],
@@ -2696,20 +2696,20 @@
     "s1_comment_text": "Mới dặm thêm 1–2 cữ sữa ngoài sao bụng bé căng hơi hẳn?",
     "s1_answers": [
       [
-        "Sữa ngoài tiêu lâu, ",
-        "ruột dễ lên men khí",
+        "Sữa công thức tiêu lâu, ",
+        "dễ lên men sinh khí",
         "",
         "amber"
       ],
       [
-        "Mới tập bình bé cũng ",
-        "dễ nuốt thêm hơi",
+        "Bé mới tập bình cũng ",
+        "rất dễ nuốt thêm hơi",
         "",
         "pink"
       ],
       [
-        "Tăng từ từ & ",
-        "xử lý khí tích trong bụng",
+        "Mẹ tăng sữa từ từ và ",
+        "xử lý khí tích bụng",
         "",
         "mint"
       ]
@@ -2757,21 +2757,21 @@
     "s1_comment_text": "Bé đang ăn ngoan tự nhiên đình công bỏ bú, đẩy bình ra?",
     "s1_answers": [
       [
-        "1. Bụng đang ",
+        "Bé có thể đang ",
         "tích khí no giả",
-        " hay rát cổ",
+        " khó chịu",
         "pink"
       ],
       [
-        "2. Ngạt mũi, mọc răng, ",
-        "tuần Wonder Week",
-        "",
+        "Hoặc bé ",
+        "ngạt mũi, mọc răng",
+        ", khó chịu miệng",
         "cyan"
       ],
       [
-        "Không ép bú, ",
-        "xử lý khí bụng",
-        " & kiểm tra",
+        "Đừng ép bú mà hãy ",
+        "xử lý khí tích trong bụng",
+        "",
         "mint"
       ]
     ],
@@ -2818,20 +2818,20 @@
     "s1_comment_text": "Con ọc sữa trào cả ra mũi, mẹ xử trí ngay sao cho đúng?",
     "s1_answers": [
       [
-        "Tuyệt đối ",
-        "không bế xốc đứng",
-        " ngay lập tức",
+        "Mẹ tuyệt đối ",
+        "không bế xốc đứng bé",
+        " ngay",
         "pink"
       ],
       [
         "Nghiêng ngay ",
-        "đầu & thân bé sang 1 bên",
+        "đầu và thân bé sang một bên",
         "",
         "mint"
       ],
       [
         "Lau miệng, hút nhẹ mũi, ",
-        "nghỉ 30p mới bú",
+        "nghỉ nửa tiếng mới bú",
         "",
         "cyan"
       ]
@@ -2879,20 +2879,20 @@
     "s1_comment_text": "Đang ngủ say bỗng khóc ré, co chân đạp bụng là bị gì?",
     "s1_answers": [
       [
-        "Bóng khí di chuyển gây ",
-        "quặn căng bụng",
+        "Bóng khí di chuyển làm ",
+        "bụng bé căng quặn lên",
         "",
         "pink"
       ],
       [
         "Bé co chân là phản xạ ",
-        "ép bụng xả hơi",
+        "tự ép bụng xả hơi",
         "",
         "cyan"
       ],
       [
-        "Gập gối đạp xe & ",
-        "dùng Comil xử lý khí",
+        "Mẹ tập đạp xe kết hợp ",
+        "Comil xử lý khí tích",
         "",
         "mint"
       ]
@@ -2940,20 +2940,20 @@
     "s1_comment_text": "Mẹ ăn đồ lạnh hay uống cà phê có làm con đau bụng khóc đêm?",
     "s1_answers": [
       [
-        "Đồ lạnh ",
+        "Mẹ uống đồ lạnh ",
         "không làm lạnh sữa mẹ",
-        " đâu nhé",
+        " đâu",
         "mint"
       ],
       [
-        "Nhưng ",
-        "caffeine (cà phê, trà)",
-        " làm bé khó ngủ",
+        "Nhưng cà phê, trà đậm ",
+        "dễ khiến bé khó ngủ",
+        "",
         "amber"
       ],
       [
-        "Hạn chế <=1 ly sáng, ",
-        "ăn đa dạng đủ chất",
+        "Mẹ ăn đủ chất, ",
+        "uống tối đa một ly sáng thôi",
         "",
         "cyan"
       ]
@@ -3001,21 +3001,21 @@
     "s1_comment_text": "Xuống sữa mạnh quá con toàn sặc, nuốt hơi rồi trớ?",
     "s1_answers": [
       [
-        "Sữa phun mạnh khiến bé ",
+        "Sữa xuống mạnh khiến bé ",
         "nuốt gấp đầy khí",
         "",
         "pink"
       ],
       [
-        "Ngả lưng sau & ",
-        "kẹp tay chữ V",
-        " hãm dòng",
+        "Mẹ ngả người ra sau, ",
+        "kẹp tay chữ V hãm tia",
+        "",
         "cyan"
       ],
       [
-        "Nhớ ",
+        "Sau cữ nhớ ",
         "xử lý phần khí tích trong bụng",
-        " sau bú",
+        "",
         "mint"
       ]
     ],
@@ -3064,18 +3064,18 @@
       [
         "Mới ăn dặm bé ",
         "chưa nhai kỹ",
-        " là hay gặp",
+        " nên dễ gặp",
         "mint"
       ],
       [
-        "Nếu kèm ",
-        "đầy hơi, phân chua",
+        "Nếu kèm đầy hơi, ",
+        "phân chua",
         " là loạn khuẩn",
         "pink"
       ],
       [
-        "Nấu mềm mịn, tăng thô chậm & ",
-        "xử lý khí",
+        "Nấu mềm mịn, tăng thô chậm, ",
+        "xử lý khí bụng",
         "",
         "cyan"
       ]
@@ -3123,19 +3123,19 @@
     "s1_comment_text": "Dùng Comil mấy ngày thì thấy bé đỡ đầy bụng, bớt trớ ạ?",
     "s1_answers": [
       [
-        "Simethicone ",
-        "phá khí tích bụng nhanh",
+        "Simethicone giúp ",
+        "xử lý khí tích bụng nhanh",
         "",
         "cyan"
       ],
       [
         "Men S. boulardii cần ",
-        "vài ngày–tuần",
-        " êm ruột",
+        "vài ngày đến vài tuần",
+        "",
         "mint"
       ],
       [
-        "Dùng ",
+        "Mẹ dùng ",
         "đều Comil đúng liều",
         " kết hợp vỗ ợ",
         "pink"
@@ -3184,21 +3184,21 @@
     "s1_comment_text": "Vắt sữa mẹ ra bình cho ti sao con hay đầy hơi hơn ti mẹ?",
     "s1_answers": [
       [
-        "Hút & lắc bình tạo ",
-        "nhiều bọt khí mịn",
+        "Hút sữa và lắc bình ",
+        "tạo nhiều bọt khí mịn",
         "",
         "pink"
       ],
       [
-        "Chỉ ",
-        "xoay tròn nhẹ",
-        ", đợi 2 phút lắng bọt",
+        "Mẹ chỉ xoay tròn nhẹ, ",
+        "đợi hai phút lắng bọt",
+        "",
         "cyan"
       ],
       [
-        "Phải ",
+        "Vẫn cần ",
         "xử lý phần khí tích trong bụng",
-        " sau bú",
+        " bé",
         "mint"
       ]
     ],
@@ -3245,19 +3245,19 @@
     "s1_comment_text": "Bế rung lắc, nhún mạnh để dỗ con khóc có nguy hiểm không?",
     "s1_answers": [
       [
-        "Vùng đầu cổ sơ sinh ",
-        "cực kỳ non yếu",
+        "Vùng đầu cổ trẻ sơ sinh ",
+        "còn cực kỳ non yếu",
         "",
         "pink"
       ],
       [
         "Rung lắc mạnh ",
-        "rất nguy hiểm đầu cổ",
-        " & dễ ọc",
+        "rất nguy hiểm cho đầu cổ bé",
+        "",
         "amber"
       ],
       [
-        "Luôn đỡ chắc gáy, ",
+        "Luôn đỡ chắc gáy và ",
         "chỉ đung đưa thật êm",
         "",
         "mint"
@@ -3306,19 +3306,19 @@
     "s1_comment_text": "Núm ti bình sữa cứ mút là bị bẹp lại làm con nuốt hơi?",
     "s1_answers": [
       [
-        "Vặn nắp quá chặt ",
-        "bít van thoát khí bình",
+        "Vặn cổ bình quá chặt ",
+        "làm bít van thoát khí",
         "",
         "pink"
       ],
       [
-        "Núm bị bẹp làm bé ",
+        "Núm bị bẹp khiến bé ",
         "nhả thở nuốt thêm hơi",
         "",
         "amber"
       ],
       [
-        "Vặn vừa tay & ",
+        "Mẹ vặn vừa tay và ",
         "xử lý khí tích trong bụng",
         "",
         "mint"
@@ -3367,19 +3367,19 @@
     "s1_comment_text": "Chỉ ti mẹ trực tiếp không dùng bình sao con vẫn đầy hơi?",
     "s1_answers": [
       [
-        "Bú nhiều sữa đầu hoặc ",
-        "sai khớp dễ tích khí",
+        "Bé bú nhiều sữa đầu ",
+        "hoặc sai khớp dễ tích khí",
         "",
         "amber"
       ],
       [
         "Khí tích không tự hết, ",
-        "làm căng tức dạ dày",
+        "làm căng tức bụng bé",
         "",
         "pink"
       ],
       [
-        "Cho bú cạn 1 bên & ",
+        "Cho bú cạn một bên, ",
         "dùng Comil xử lý khí",
         "",
         "mint"
@@ -3429,19 +3429,19 @@
     "s1_answers": [
       [
         "WHO khuyên ",
-        "không uống nước dưới 6 tháng",
+        "không cho uống nước dưới 6 tháng",
         "",
         "pink"
       ],
       [
         "Trong sữa đã có ",
-        "hơn 85% là nước",
-        " rồi mẹ",
+        "hơn 85 phần trăm là nước",
+        "",
         "mint"
       ],
       [
-        "Uống nước dễ ",
-        "đầy bụng, loãng điện giải",
+        "Uống thêm nước dễ ",
+        "đầy bụng và làm bé bú ít",
         "",
         "amber"
       ]
@@ -3489,21 +3489,21 @@
     "s1_comment_text": "Quấn chũn ngủ ngon hơn nhưng sao hay làm con trớ sữa?",
     "s1_answers": [
       [
-        "Quấn chặt ngang bụng ",
-        "ép dạ dày trào sữa",
+        "Quấn chũn chặt ngang bụng ",
+        "dễ ép trào sữa",
         "",
         "pink"
       ],
       [
-        "Phải ",
+        "Hãy ",
         "xử lý khí tích trong bụng",
-        " đợi 15–20p",
+        " rồi đợi 20 phút",
         "mint"
       ],
       [
-        "Quấn lỏng vừa ",
-        "2–3 ngón tay",
-        " vùng ngực bụng",
+        "Khi quấn nhớ chừa ",
+        "độ thoáng vùng ngực bụng",
+        "",
         "cyan"
       ]
     ],
@@ -3550,19 +3550,19 @@
     "s1_comment_text": "Sáng bụng con mềm êm, chiều tối lại căng tròn gõ bộp bộp?",
     "s1_answers": [
       [
-        "Bú 8–10 cữ/ngày, ",
-        "khí sót cộng dồn tới tối",
+        "Mỗi cữ bú sót ít hơi, ",
+        "dồn lại đến tối căng nhất",
         "",
         "amber"
       ],
       [
-        "Khí không tự hết mà ",
-        "tích đỉnh gây quấy",
+        "Phần khí tích không tự hết ",
+        "nên làm bé quấy đêm",
         "",
         "pink"
       ],
       [
-        "Phải ",
+        "Mẹ phải ",
         "xử lý khí tích trong bụng",
         " từng cữ",
         "mint"
@@ -3611,21 +3611,21 @@
     "s1_comment_text": "Comil pha gói men xong để tủ lạnh hay nhiệt độ phòng?",
     "s1_answers": [
       [
-        "Ghi rõ ",
-        "ngày pha mở nắp",
-        " ngay trên hộp",
+        "Mẹ ghi rõ ",
+        "ngày mở nắp pha",
+        " ngay trên vỏ hộp",
         "amber"
       ],
       [
-        "Để nơi ",
-        "khô mát dưới 25°C",
-        " (hoặc ngăn mát)",
+        "Bảo quản nơi ",
+        "khô mát dưới 25 độ",
+        " cho tốt",
         "cyan"
       ],
       [
-        "Dùng hết trong ",
-        "14 ngày sau khi pha",
-        " Comil",
+        "Dùng hết lọ Comil ",
+        "trong 14 ngày sau khi pha",
+        "",
         "pink"
       ]
     ],
@@ -3673,18 +3673,18 @@
     "s1_answers": [
       [
         "Khóc to làm bé ",
-        "hít sẵn 1 bụng đầy khí",
+        "hít sẵn một bụng đầy khí",
         "",
         "pink"
       ],
       [
-        "Cho bú sớm lúc bé ",
-        "mút tay, quay tìm ti",
+        "Mẹ cho bú sớm ngay lúc ",
+        "bé mút tay tìm ti",
         "",
         "cyan"
       ],
       [
-        "Lỡ khóc phải dỗ dịu & ",
+        "Lỡ khóc hãy dỗ dịu rồi ",
         "xử lý khí tích bụng",
         "",
         "mint"
@@ -3734,18 +3734,18 @@
     "s1_answers": [
       [
         "Mật ong ",
-        "không an toàn tiêu hóa",
-        " dưới 1 tuổi",
+        "không an toàn cho trẻ dưới 1 tuổi",
+        "",
         "pink"
       ],
       [
         "Nước chanh chua gắt dễ ",
-        "rát miệng & dạ dày",
+        "làm rát miệng và bụng",
         "",
         "amber"
       ],
       [
-        "Rơ lưỡi bằng ",
+        "Mẹ rơ lưỡi bằng ",
         "nước muối sinh lý 0,9%",
         "",
         "mint"
@@ -3794,20 +3794,20 @@
     "s1_comment_text": "Ban ngày không sao, cứ cữ bú đêm là con lại ọc sữa?",
     "s1_answers": [
       [
-        "Đêm hay bú nằm, ",
-        "khí cả ngày tích dồn lại",
+        "Đêm mẹ hay cho bú nằm, ",
+        "khí cả ngày dồn lại",
         "",
         "pink"
       ],
       [
-        "Nhu động ruột đêm chậm, ",
+        "Ban đêm ruột hoạt động chậm, ",
         "khí khó thoát",
         "",
         "amber"
       ],
       [
-        "Nâng đầu 30–45° & ",
-        "xử lý khí tích bụng",
+        "Nâng đầu bé cao và ",
+        "xử lý khí tích trong bụng",
         "",
         "mint"
       ]
@@ -3855,20 +3855,20 @@
     "s1_comment_text": "Bé sinh mổ sao hay đầy hơi, ọc sữa và rối loạn tiêu hóa hơn?",
     "s1_answers": [
       [
-        "Bé sinh mổ ",
-        "thiếu lợi khuẩn tự nhiên",
-        " ban đầu",
+        "Bé sinh mổ thường ",
+        "ít lợi khuẩn tự nhiên hơn",
+        "",
         "cyan"
       ],
       [
         "Sữa dễ lên men ",
-        "sinh khí tích căng bụng",
+        "tạo nhiều khí tích căng bụng",
         "",
         "amber"
       ],
       [
-        "Dùng ",
-        "Comil cân bằng ruột & xử lý khí",
+        "Mẹ dùng ",
+        "Comil hỗ trợ cân bằng ruột và khí",
         "",
         "pink"
       ]
@@ -3916,20 +3916,20 @@
     "s1_comment_text": "Bé khóc chiều tối do gắt ngủ hay do đầy hơi khó chịu ạ?",
     "s1_answers": [
       [
-        "Gắt ngủ: ",
+        "Gắt ngủ là bé ",
         "ngáp, dụi mắt",
-        " quá giờ thức",
+        " vì quá giờ thức",
         "cyan"
       ],
       [
-        "Đầy hơi: ",
-        "bụng căng, co chân",
-        " ưỡn lưng",
+        "Đầy hơi là bé ",
+        "bụng căng, co chân, ưỡn lưng",
+        "",
         "pink"
       ],
       [
-        "Canh giờ ngủ sớm & ",
-        "xử lý khí tích bụng",
+        "Canh giờ ngủ sớm và ",
+        "xử lý khí tích trong bụng",
         "",
         "mint"
       ]
@@ -3977,21 +3977,21 @@
     "s1_comment_text": "Nên cho bé nằm nghiêng trái hay nằm ngửa sau khi bú?",
     "s1_answers": [
       [
-        "Nghiêng trái chỉ dùng ",
-        "lúc thức có mẹ trông",
+        "Chỉ đặt nghiêng trái ",
+        "lúc bé thức có mẹ trông",
         "",
         "cyan"
       ],
       [
-        "Khi ngủ luôn ",
-        "nằm ngửa nệm phẳng",
-        " an toàn",
+        "Khi ngủ luôn để bé ",
+        "nằm ngửa trên nệm phẳng",
+        "",
         "mint"
       ],
       [
         "Nhớ ",
         "xử lý khí tích trong bụng",
-        " 15–20p trước",
+        " trước khi đặt",
         "amber"
       ]
     ],
@@ -4038,20 +4038,20 @@
     "s1_comment_text": "Sôi bụng xì hơi có phải bất dung nạp Lactose không ạ?",
     "s1_answers": [
       [
-        "Đầy hơi thường: ",
+        "Đầy hơi thường thì ",
         "phân đẹp",
         ", cần xử lý khí",
         "mint"
       ],
       [
-        "Bất dung nạp: ",
-        "đi ngoài lỏng nước, bọt chua",
+        "Bất dung nạp thì bé ",
+        "đi ngoài lỏng có bọt chua",
         "",
         "pink"
       ],
       [
-        "Hăm rát vùng bỉm, chậm cân: ",
-        "khám bác sĩ",
+        "Nếu hăm vùng bỉm, chậm cân ",
+        "hãy đi khám nhi",
         "",
         "amber"
       ]
@@ -4100,19 +4100,19 @@
     "s1_answers": [
       [
         "Bé sinh non có ",
-        "van dạ dày & ruột non yếu",
+        "hệ tiêu hóa còn rất non yếu",
         "",
         "amber"
       ],
       [
         "Simethicone ",
-        "không hấp thu cơ thể",
-        ", êm dịu",
+        "không hấp thu vào cơ thể",
+        " bé",
         "mint"
       ],
       [
-        "Hỏi bác sĩ dùng ",
-        "Comil đúng liều cân nặng",
+        "Mẹ hỏi bác sĩ dùng ",
+        "Comil theo đúng cân nặng",
         "",
         "pink"
       ]
@@ -4160,20 +4160,20 @@
     "s1_comment_text": "Đêm cho con bú nằm có dễ bị trớ và ảnh hưởng vùng tai không?",
     "s1_answers": [
       [
-        "Bú bình nằm ngang ",
-        "sữa dễ tràn vòi nhĩ tai",
+        "Bú bình nằm ngang khiến ",
+        "sữa dễ tràn sang tai",
         "",
         "pink"
       ],
       [
-        "Cũng dễ ",
-        "trào ngược lên mũi",
-        " & sặc sữa",
+        "Tư thế này cũng dễ làm ",
+        "sữa trào lên mũi bé",
+        "",
         "amber"
       ],
       [
-        "Bú bình luôn ",
-        "nâng đầu bé cao 30–45 độ",
+        "Khi bú bình mẹ luôn ",
+        "nâng đầu bé cao 45 độ",
         "",
         "mint"
       ]
@@ -4222,18 +4222,18 @@
     "s1_answers": [
       [
         "Dưới 2 tháng bé ",
-        "chưa rõ ngày – đêm",
+        "chưa phân biệt ngày và đêm",
         "",
         "cyan"
       ],
       [
         "Khí tích căng bụng đêm ",
-        "làm bé trằn trọc",
+        "làm con trằn trọc hơn",
         "",
         "pink"
       ],
       [
-        "Sáng đón nắng, tối ",
+        "Sáng đón nắng sớm, tối ",
         "xử lý khí tích bụng",
         "",
         "mint"
@@ -4282,21 +4282,21 @@
     "s1_comment_text": "Massage I-L-U cho trẻ sơ sinh vuốt chiều nào và lúc nào?",
     "s1_answers": [
       [
-        "Vuốt theo ",
+        "Mẹ vuốt bụng theo ",
         "chiều kim đồng hồ",
-        " (I → L → U)",
+        " thật êm",
         "mint"
       ],
       [
         "Làm ",
-        "sau bú >45p",
-        " hoặc sau tắm ấm 3–5p",
+        "sau bú hơn 45 phút",
+        " hoặc sau khi tắm ấm",
         "cyan"
       ],
       [
-        "Giúp ",
+        "Cách này giúp ",
         "xử lý phần khí tích trong bụng",
-        " êm",
+        "",
         "amber"
       ]
     ],
@@ -4343,21 +4343,21 @@
     "s1_comment_text": "Đang đói mút vội vài phút lại đẩy bình, ưỡn lưng khóc?",
     "s1_answers": [
       [
-        "Không phải chê sữa: ",
-        "khí tích kẹt căng bụng",
+        "Không phải con chê sữa, ",
+        "do khí tích căng bụng",
         "",
         "pink"
       ],
       [
-        "Dừng ngay, ",
+        "Mẹ dừng bú ngay, ",
         "bế vác vỗ ợ giữa cữ",
-        " không ép",
+        " cho bé",
         "cyan"
       ],
       [
-        "Dùng ",
+        "Kết hợp ",
         "Comil xử lý khí tích",
-        " cho bé ti êm",
+        " để bé ti êm",
         "mint"
       ]
     ],
@@ -4410,8 +4410,8 @@
         "pink"
       ],
       [
-        "Lạm dụng Enzyme làm ",
-        "ruột bé lười tiết men",
+        "Dùng dài ngày làm ",
+        "ruột bé lười tự tiết men",
         "",
         "amber"
       ],
@@ -4465,21 +4465,21 @@
     "s1_comment_text": "Con vừa ọc hết sữa, cho bú bù ngay có được không ạ?",
     "s1_answers": [
       [
-        "Tuyệt đối ",
-        "không cho bú bù ngay lập tức",
-        "",
+        "Mẹ tuyệt đối ",
+        "không cho bé bú bù ngay",
+        " nhé",
         "pink"
       ],
       [
-        "Bú liền vào dễ ",
-        "kích nôn trớ lần 2",
-        " nặng hơn",
+        "Bú liền vào rất dễ ",
+        "làm bé nôn trớ thêm lần nữa",
+        "",
         "amber"
       ],
       [
-        "Cho dạ dày ",
-        "nghỉ 20–30p",
-        " & xử lý khí bụng",
+        "Để bụng nghỉ nửa tiếng, ",
+        "xử lý khí tích bụng",
+        "",
         "mint"
       ]
     ],
@@ -4526,21 +4526,21 @@
     "s1_comment_text": "Tuần đầu ngủ tít, sang tuần 2–3 con bỗng quấy nhiều hơn?",
     "s1_answers": [
       [
-        "Từ tuần 2 bé ",
-        "tỉnh hơn & bú tăng mạnh",
+        "Từ tuần thứ 2 bé ",
+        "tỉnh táo và bú nhiều hơn",
         "",
         "cyan"
       ],
       [
-        "Bú nhiều dễ ",
-        "tích khí bụng & gắt giấc",
+        "Lượng sữa tăng khiến bé ",
+        "dễ tích khí và gắt ngủ",
         "",
         "amber"
       ],
       [
-        "Tăng ",
+        "Mẹ nhớ ",
         "xử lý khí tích trong bụng",
-        " mỗi cữ",
+        " sau mỗi cữ",
         "mint"
       ]
     ],
@@ -4588,20 +4588,20 @@
     "s1_answers": [
       [
         "D3K2 và Comil ",
-        "hoàn toàn không xung đột",
+        "hoàn toàn không xung đột nhau",
         "",
         "mint"
       ],
       [
-        "Buổi sáng uống ",
+        "Sáng mẹ cho uống ",
         "D3K2",
-        "; trưa tối dùng Comil",
+        ", trưa tối dùng Comil",
         "cyan"
       ],
       [
-        "Không nhỏ ",
-        "trộn chung 2 lọ",
-        " vào cùng 1 thìa",
+        "Chỉ cần ",
+        "không nhỏ trộn chung",
+        " vào cùng một thìa",
         "pink"
       ]
     ],
@@ -4648,19 +4648,19 @@
     "s1_comment_text": "Tập đạp xe xả hơi cho trẻ sơ sinh lúc nào thì chuẩn nhất?",
     "s1_answers": [
       [
-        "Cấm tập ngay sau bú ",
-        "vì ép bụng ọc sữa",
+        "Tránh tập ngay sau bú ",
+        "vì dễ ép bụng ọc sữa",
         "",
         "pink"
       ],
       [
-        "Tập ",
-        "trước bú hoặc cách bú >45 phút",
+        "Nên tập ",
+        "trước cữ bú hoặc sau 45 phút",
         "",
         "mint"
       ],
       [
-        "Đạp 10–15 nhịp giúp ",
+        "Đạp chậm 10 đến 15 nhịp giúp ",
         "xử lý khí tích bụng",
         "",
         "cyan"
@@ -4709,21 +4709,21 @@
     "s1_comment_text": "Con xì hơi rất nhiều mà bụng vẫn đầy căng và ọc sữa?",
     "s1_answers": [
       [
-        "Xì hơi chỉ thoát ",
-        "khí đoạn ruột dưới",
+        "Xì hơi chỉ đẩy được ",
+        "khí ở đoạn ruột bên dưới",
         "",
         "cyan"
       ],
       [
         "Khí tích dạ dày trên ",
-        "vẫn đang đè đẩy sữa",
+        "vẫn đang đè đẩy sữa lên",
         "",
         "pink"
       ],
       [
-        "Phải ",
+        "Mẹ phải ",
         "xử lý khí tích bụng trên",
-        " giữa & sau bú",
+        " giữa và sau bú",
         "mint"
       ]
     ],
@@ -4776,13 +4776,13 @@
         "pink"
       ],
       [
-        "Giãn cữ đều ",
-        "2–3 giờ/lần",
-        " cho dạ dày rỗng",
+        "Mẹ giãn cữ đều ",
+        "2 đến 3 tiếng",
+        " cho nhẹ dạ dày",
         "cyan"
       ],
       [
-        "Bú trọn 1 cữ & ",
+        "Cho bú trọn một cữ và ",
         "xử lý khí tích trong bụng",
         "",
         "mint"
@@ -4832,20 +4832,20 @@
     "s1_answers": [
       [
         "Gõ bộp bộp báo ",
-        "khí tích căng đầy bụng",
+        "khí tích căng đầy trong bụng",
         "",
         "pink"
       ],
       [
-        "Không tự hết mà làm ",
-        "bé khó ngủ, khóc đêm",
+        "Khí này không tự hết, ",
+        "làm bé khó ngủ khóc đêm",
         "",
         "amber"
       ],
       [
-        "Massage I-L-U & ",
-        "dùng Comil phá bọt khí",
-        "",
+        "Massage kết hợp ",
+        "Comil phá bọt khí",
+        " cho êm bụng",
         "mint"
       ]
     ],
@@ -4892,20 +4892,20 @@
     "s1_comment_text": "Mặc nhộng chũn rồi sao con vẫn khó chịu giật mình?",
     "s1_answers": [
       [
-        "Nhộng rộng dễ ",
-        "giật mình",
-        "; nóng gây bí gáy",
+        "Nhộng rộng dễ giật mình, ",
+        "mặc nóng làm bí gáy",
+        "",
         "amber"
       ],
       [
-        "Hoặc bé đang ",
-        "tích khí bụng",
-        " chưa xả hết",
+        "Hoặc bụng bé đang ",
+        "còn tích khí chưa xả hết",
+        "",
         "pink"
       ],
       [
-        "Xử lý ",
-        "khí tích trong bụng",
+        "Mẹ nhớ ",
+        "xử lý khí tích trong bụng",
         " trước khi mặc",
         "mint"
       ]
@@ -4953,20 +4953,20 @@
     "s1_comment_text": "Dấu hiệu nào cho thấy bé đã no, không nên ép bú cố?",
     "s1_answers": [
       [
-        "Bé ",
+        "Bé tự ",
         "nhả ti, quay mặt",
-        ", bàn tay xòe thả lỏng",
+        ", bàn tay mở thả lỏng",
         "mint"
       ],
       [
-        "Ép cố 20ml cuối dễ ",
-        "tràn dạ dày ọc cả cữ",
+        "Ép cố chút sữa cuối dễ ",
+        "làm tràn dạ dày ọc cữ",
         "",
         "pink"
       ],
       [
-        "Tã ướt >=6 cái/ngày, ",
-        "tăng cân đều là đủ",
+        "Bé tè từ 6 tã mỗi ngày, ",
+        "lên cân đều là đủ",
         "",
         "cyan"
       ]
@@ -5016,18 +5016,18 @@
       [
         "Chất xơ rau ",
         "không đi thẳng qua sữa mẹ",
-        "",
+        " đâu",
         "mint"
       ],
       [
-        "Phần lớn đầy hơi do ",
+        "Phần lớn đầy hơi vẫn do ",
         "bé nuốt khí lúc bú",
         "",
         "cyan"
       ],
       [
-        "Không kiêng cực đoan, hãy ",
-        "xử lý khí bụng",
+        "Mẹ đừng kiêng quá kỹ, hãy ",
+        "xử lý khí tích bụng",
         "",
         "amber"
       ]
@@ -5081,15 +5081,15 @@
         "cyan"
       ],
       [
-        "Nhưng hệ vi sinh cần ",
-        "thời gian bám vững",
+        "Nhưng hệ vi sinh ruột ",
+        "cần thời gian để ổn định",
         "",
         "amber"
       ],
       [
-        "Duy trì ",
+        "Mẹ duy trì ",
         "trọn đợt mở nắp Comil",
-        " cho êm hẳn",
+        " cho bụng êm",
         "pink"
       ]
     ],
@@ -5136,21 +5136,21 @@
     "s1_comment_text": "Pha sữa đặc thêm nửa muỗng để con mau lớn được không?",
     "s1_answers": [
       [
-        "Cấm pha ",
-        "đặc hơn hướng dẫn",
-        " vỏ lon",
+        "Mẹ không pha sữa ",
+        "đặc hơn hướng dẫn vỏ lon",
+        "",
         "pink"
       ],
       [
-        "Đạm vón khó tiêu, ",
-        "tích khí & quá tải bé",
+        "Sữa quá đặc làm ",
+        "bụng tích khí và quá tải bé",
         "",
         "amber"
       ],
       [
-        "Đong gạt ngang, ",
-        "xoay tròn bình",
-        " tránh bọt",
+        "Đong muỗng gạt ngang, ",
+        "xoay tròn bình cho ít bọt",
+        "",
         "mint"
       ]
     ],
@@ -5198,18 +5198,18 @@
     "s1_answers": [
       [
         "Khóc nhiều làm bé ",
-        "mất ngủ sâu & mệt mỏi",
+        "mất giấc ngủ sâu và mệt",
         "",
         "amber"
       ],
       [
-        "Càng khóc càng ",
-        "nuốt thêm khí tích bụng",
+        "Càng khóc lớn bé càng ",
+        "nuốt thêm khí vào bụng",
         "",
         "pink"
       ],
       [
-        "Phải ",
+        "Mẹ phải ",
         "chủ động xử lý khí tích trong bụng",
         "",
         "mint"
@@ -5258,19 +5258,19 @@
     "s1_comment_text": "Tư thế bế nào sau ăn dễ làm trẻ sơ sinh ọc sữa ngay?",
     "s1_answers": [
       [
-        "Tránh ",
-        "bế cắp nách, tì vai đè dạ dày",
+        "Tránh bế cắp nách hoặc ",
+        "tì vai đè lên bụng bé",
         "",
         "pink"
       ],
       [
         "Nâng ngực bé ",
-        "tựa vai mẹ, bụng thoáng",
-        "",
+        "tựa gọn vai mẹ",
+        " cho thoáng bụng",
         "mint"
       ],
       [
-        "Giữ thẳng lưng 15–20p ",
+        "Giữ thẳng lưng 15 phút để ",
         "xử lý khí tích bụng",
         "",
         "cyan"
@@ -5319,15 +5319,15 @@
     "s1_comment_text": "Bé cứ mút vài phút lại dừng vặn người, ợ xong mới ti tiếp?",
     "s1_answers": [
       [
-        "Bé ",
-        "nuốt khí nhanh",
-        " hoặc còn khí tồn cữ cũ",
+        "Bé nuốt khí quá nhanh ",
+        "hoặc còn khí tồn cữ cũ",
+        "",
         "pink"
       ],
       [
-        "Rà lại ",
-        "size núm ti & khớp ngậm",
-        " kín hơi",
+        "Mẹ kiểm tra lại ",
+        "size núm ti và khớp ngậm",
+        "",
         "cyan"
       ],
       [
@@ -5382,18 +5382,18 @@
       [
         "Sau ốm ",
         "hệ vi sinh ruột suy giảm",
-        " chậm tiêu",
+        " tiêu hóa chậm",
         "pink"
       ],
       [
-        "Khí tích căng bụng làm bé ",
-        "no giả kém đói",
+        "Khí tích căng bụng khiến bé ",
+        "no giả, kém đói",
         "",
         "amber"
       ],
       [
-        "Chia nhỏ bữa ấm & ",
-        "xử lý khí tích bụng",
+        "Chia nhỏ bữa ấm và ",
+        "xử lý khí tích trong bụng",
         "",
         "mint"
       ]
@@ -5441,20 +5441,20 @@
     "s1_comment_text": "Nôn trớ sinh lý ở trẻ sơ sinh mấy tháng thì đỡ dần ạ?",
     "s1_answers": [
       [
-        "Hay gặp nhất ở giai đoạn ",
+        "Nôn trớ hay gặp nhất từ ",
         "1 đến 4 tháng tuổi",
         "",
         "amber"
       ],
       [
-        "Đừng chờ đợi vì ",
-        "khí tích làm sữa dễ trào",
+        "Mẹ đừng chờ đợi vì ",
+        "khí tích đẩy sữa trào lên",
         "",
         "pink"
       ],
       [
         "Phải ",
-        "chủ động xử lý khí tích trong bụng",
+        "chủ động xử lý phần khí tích trong bụng",
         "",
         "mint"
       ]
@@ -5502,20 +5502,20 @@
     "s1_comment_text": "Thức đêm chăm con mệt stress có làm sữa mẹ tụt nhanh?",
     "s1_answers": [
       [
-        "Stress tăng Cortisol ",
-        "ức chế xuống sữa",
+        "Căng thẳng mệt mỏi ",
+        "làm chậm phản xạ xuống sữa",
         "",
         "pink"
       ],
       [
-        "Thiếu ngủ làm ",
-        "giảm lượng sữa",
-        " nhưng vẫn quý",
+        "Thiếu ngủ kéo dài dễ ",
+        "giảm lượng sữa mỗi ngày",
+        "",
         "amber"
       ],
       [
-        "Uống đủ nước ấm & ",
-        "tranh thủ ngủ cùng bé",
+        "Mẹ uống đủ nước ấm và ",
+        "nhờ người thân phụ chăm",
         "",
         "mint"
       ]
@@ -5563,20 +5563,20 @@
     "s1_comment_text": "Cách kiểm tra sản phẩm Comil chính hãng an toàn cho bé?",
     "s1_answers": [
       [
-        "Check ",
+        "Kiểm tra ",
         "tem phụ tiếng Việt",
-        ", số lô & hạn dùng",
+        ", số lô, hạn dùng",
         "mint"
       ],
       [
-        "Đủ ",
-        "1 chai dung dịch + 1 gói men",
-        " tách riêng",
+        "Bên trong đủ ",
+        "chai dung dịch và gói bột men",
+        "",
         "cyan"
       ],
       [
         "Mua Comil tại ",
-        "hệ thống uy tín & chính hãng",
+        "hệ thống uy tín và chính hãng",
         "",
         "pink"
       ]
@@ -5624,21 +5624,21 @@
     "s1_comment_text": "Cho bé bú đổi bên sớm quá có làm con đầy hơi sôi bụng?",
     "s1_answers": [
       [
-        "Sữa đầu giàu Lactose ",
-        "dễ lên men tích khí",
+        "Sữa đầu nhiều Lactose ",
+        "dễ lên men sinh khí",
         "",
         "cyan"
       ],
       [
         "Cho bé ",
-        "bú cạn 1 bên ngực",
+        "bú cạn một bên ngực",
         " đủ sữa sau béo",
         "mint"
       ],
       [
-        "Nhớ ",
+        "Sau cữ nhớ ",
         "xử lý phần khí tích trong bụng",
-        " sau bú",
+        "",
         "amber"
       ]
     ],
@@ -5686,19 +5686,19 @@
     "s1_answers": [
       [
         "Khoảng ",
-        "70% miễn dịch",
-        " nằm ở đường ruột",
+        "70 phần trăm miễn dịch",
+        " ở đường ruột",
         "mint"
       ],
       [
         "Lợi khuẩn tạo ",
         "hàng rào chắn",
-        " ngăn hại khuẩn",
+        " bảo vệ bụng bé",
         "cyan"
       ],
       [
-        "Duy trì sữa mẹ & ",
-        "không lạm dụng kháng sinh",
+        "Duy trì sữa mẹ, ",
+        "không tự ý dùng kháng sinh",
         "",
         "amber"
       ]
@@ -5746,19 +5746,19 @@
     "s1_comment_text": "Lắc mạnh bình sữa mẹ rã đông cho tan béo có gây đầy hơi?",
     "s1_answers": [
       [
-        "Lắc mạnh tạo ",
-        "hàng ngàn bọt khí dai",
+        "Lắc mạnh bình sữa tạo ",
+        "nhiều bọt khí rất dai",
         "",
         "pink"
       ],
       [
-        "Rã ngăn mát, hâm 37°C & ",
+        "Hãy rã ngăn mát, hâm ấm rồi ",
         "xoay tròn nhẹ",
         "",
         "cyan"
       ],
       [
-        "Vẫn cần ",
+        "Sau bú vẫn cần ",
         "xử lý phần khí tích trong bụng",
         "",
         "mint"
@@ -5809,7 +5809,7 @@
       [
         "Kháng sinh ",
         "làm yếu lợi khuẩn",
-        " gây tích khí",
+        ", dễ sinh khí",
         "pink"
       ],
       [
@@ -5820,8 +5820,8 @@
       ],
       [
         "Cộng ",
-        "Simethicone xử lý khí tích bụng",
-        " êm",
+        "Simethicone xử lý khí tích trong bụng",
+        "",
         "cyan"
       ]
     ],
@@ -5869,19 +5869,19 @@
     "s1_answers": [
       [
         "Ngủ động kêu è è là ",
-        "bình thường",
-        " khi ngủ",
+        "rất bình thường",
+        " mẹ nhé",
         "cyan"
       ],
       [
-        "Nếu ",
-        "bụng căng, khó xì hơi",
-        " là đang tích khí",
+        "Nếu bụng căng, khó xì hơi ",
+        "mới là đang tích khí",
+        "",
         "pink"
       ],
       [
-        "Quan sát 1–2p; căng bụng thì ",
-        "xử lý khí tích",
+        "Thấy bụng căng mẹ hãy ",
+        "xử lý khí tích trong bụng",
         "",
         "mint"
       ]
@@ -5929,20 +5929,20 @@
     "s1_comment_text": "Không cảm sốt mà sau bú cứ ho nhẹ, khò khè ở cổ?",
     "s1_answers": [
       [
-        "Dễ do ",
-        "khí tích đẩy sữa dội lên họng",
+        "Rất dễ do ",
+        "khí tích đẩy sữa dội lên cổ họng",
         "",
         "pink"
       ],
       [
-        "Vỗ ợ kỹ, ",
+        "Mẹ vỗ ợ kỹ, ",
         "xử lý khí tích trong bụng",
-        " & bế 20p",
+        " bé",
         "mint"
       ],
       [
-        "Vệ sinh mũi 0,9%, ",
-        "khám nếu sốt hay thở mệt",
+        "Rửa mũi 0,9% và ",
+        "đi khám nếu bé sốt, thở mệt",
         "",
         "cyan"
       ]
@@ -5996,15 +5996,15 @@
         "mint"
       ],
       [
-        "Phân xanh hay do ",
-        "sữa giàu sắt / sữa đầu",
+        "Phân xanh hay gặp khi ",
+        "bú sữa giàu sắt, sữa đầu",
         "",
         "cyan"
       ],
       [
-        "Phân ",
-        "bạc màu, đen lạ, bất thường",
-        ": khám ngay",
+        "Nếu phân ",
+        "bạc màu hoặc đen lạ",
+        " hãy đi khám",
         "pink"
       ]
     ],
@@ -6051,20 +6051,20 @@
     "s1_comment_text": "Bé sợ mùi siro, hay ọe khi uống thì có hợp tác với Comil?",
     "s1_answers": [
       [
-        "Comil ",
+        "Comil có ",
         "hương dâu dịu nhẹ",
-        ", liều ống giọt gọn",
+        ", dễ hợp tác",
         "pink"
       ],
       [
-        "Bế đầu cao 45°, ",
-        "nhỏ chậm vào khóe má trong",
+        "Liều mỗi lần rất gọn, ",
+        "nhỏ chậm vào khóe má",
         "",
         "mint"
       ],
       [
-        "Không bóp mũi ép bé, ",
-        "giữ giọng nói dịu vui",
+        "Mẹ bế đầu cao 45 độ, ",
+        "giữ giọng nói thật vui",
         "",
         "cyan"
       ]
