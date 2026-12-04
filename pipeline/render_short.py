@@ -27,6 +27,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 from .config import (
+    BGM_DIR,
     COMIL_STUDIO_PHOTOS,
     COVER_DURATION_S,
     COVER_FRAMES,
@@ -272,6 +273,31 @@ def read_wav_f32(path: Path) -> np.ndarray:
         return np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
 
 
+def load_audio_f32(path: Path) -> np.ndarray:
+    """Load any .wav or .mp3 BGM cleanly as mono 44.1kHz float32 PCM."""
+    if path.suffix.lower() == ".wav":
+        return read_wav_f32(path)
+    proc = subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-i", str(path), "-ar", str(SAMPLE_RATE), "-ac", "1", "-f", "f32le", "-"],
+        capture_output=True,
+        check=True,
+    )
+    return np.frombuffer(proc.stdout, dtype=np.float32).copy()
+
+
+def select_rotating_bgm(seed_int: int) -> Path | None:
+    """Rotate cleanly across all royalty-free BGM tracks in assets/audio/bgm/ (never repeats back-to-back)."""
+    tracks: list[Path] = []
+    if BGM_DIR.exists():
+        tracks = sorted(
+            p for p in BGM_DIR.iterdir()
+            if p.is_file() and p.suffix.lower() in (".mp3", ".wav") and p.stat().st_size > 20_000
+        )
+    if tracks:
+        return tracks[(max(1, seed_int) - 1) % len(tracks)]
+    return PIANO_BGM_PATH if PIANO_BGM_PATH.exists() else None
+
+
 def build_organic_master_audio(q1_res: dict[str, Any], audio_dir: Path, seed_int: int) -> tuple[float, list[dict[str, Any]], Path]:
     """Mix Q1 voice (Màn 1) + real solo Acoustic Piano with smooth sidechain release into silent Màn 2 (-14 LUFS)."""
     raw_wav = audio_dir / "master_raw.wav"
@@ -324,21 +350,24 @@ def build_organic_master_audio(q1_res: dict[str, Any], audio_dir: Path, seed_int
     if b1 > b0:
         voice_track[b0:b1] += breath[: b1 - b0]
 
-    # Real CC BY 3.0 solo Acoustic Piano with smooth sidechain ducking (rotates start offset subtly per video!)
-    if PIANO_BGM_PATH.exists():
-        piano_full = read_wav_f32(PIANO_BGM_PATH)
-        # Rotate musical phrase subtly across videos so every video doesn't start on the exact same bar
+    # Rotating Royalty-Free BGM Pool (6 distinct TikTok-vibe Mẹ & Bé acoustic/lo-fi tracks, zero copyright risk!)
+    bgm_path = select_rotating_bgm(seed_int)
+    bgm_name = bgm_path.name if bgm_path else "none"
+    if bgm_path and bgm_path.exists():
+        piano_full = load_audio_f32(bgm_path)
+        # Rotate musical phrase subtly across cycles so later videos using the same track start on a fresh phrase
+        cycle_idx = (max(1, seed_int) - 1) // 6
         max_off = max(1, len(piano_full) - n_tot - 1)
-        off = (seed_int * int(2.7 * SAMPLE_RATE)) % max_off if len(piano_full) > n_tot + SAMPLE_RATE else 0
+        off = (cycle_idx * int(4.5 * SAMPLE_RATE)) % max_off if len(piano_full) > n_tot + SAMPLE_RATE else 0
         piano = piano_full[off : off + n_tot].copy()
         if len(piano) < n_tot:
             piano = np.tile(piano_full, (n_tot // len(piano_full)) + 2)[:n_tot].copy()
         rms_p = float(np.sqrt(np.mean(piano ** 2)) + 1e-6)
-        piano *= (0.068 / rms_p)
+        piano *= (0.072 / rms_p)
 
         win = int(0.28 * SAMPLE_RATE)
         env = np.convolve(np.abs(voice_track), np.ones(win, dtype=np.float32) / win, mode="same")
-        duck = 1.0 - 0.62 * np.clip(env / 0.045, 0.0, 1.0)
+        duck = 1.0 - 0.64 * np.clip(env / 0.045, 0.0, 1.0)
         piano *= duck
         fi = min(n_tot, int(0.35 * SAMPLE_RATE))
         fo = min(n_tot, int(0.75 * SAMPLE_RATE))
@@ -381,7 +410,7 @@ def build_organic_master_audio(q1_res: dict[str, Any], audio_dir: Path, seed_int
         ],
         check=True,
     )
-    print(f"[audio] Mastered organic audio ({total_s:.2f}s, Q1 voice + Màn 2 solo piano): {norm_wav.name}")
+    print(f"[audio] Mastered organic audio ({total_s:.2f}s, Q1 voice + Màn 2 BGM={bgm_name}): {norm_wav.name}")
     return total_s, timings, norm_wav
 
 

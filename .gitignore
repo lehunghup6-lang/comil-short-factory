@@ -24,3 +24,4 @@ tmp/
 *.mp3
 *.log
 !assets/audio/warm_acoustic_piano_bgm.wav
+!assets/audio/bgm/*.mp3

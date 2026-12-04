@@ -25,6 +25,7 @@ PEXELS_CATALOG_JSON = DATA_DIR / "pexels_verified_catalog.json"
 STATE_FILE = STATE_DIR / "produced_state.json"
 
 PIANO_BGM_PATH = AUDIO_DIR / "warm_acoustic_piano_bgm.wav"
+BGM_DIR = AUDIO_DIR / "bgm"
 COMIL_STUDIO_PHOTOS = [
     COMIL_REAL_DIR / "comil_studio_clean_white.jpg",
     COMIL_REAL_DIR / "comil_studio_pink_blue.jpg",
