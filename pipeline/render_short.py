@@ -709,110 +709,110 @@ def build_compact_comil_corner_lockup(
     corner_idx: int,
     include_packshot: bool = True,
 ) -> tuple[Image.Image, int, int, str]:
-    """Build a SMALL, pro agency-grade Comil corner lockup rotating cleanly across 3 distinct styles & 2 Safe Corners!
+    """Build a SMALL, pro agency-grade Comil corner lockup rotating across 3 luxury styles & 2 Safe Corners!
 
-    Styles (randomized/rotated per video):
-      - style_idx 0 = Style A (Seamless Dark Velvet Mist — zero hard box, feathered shadow glow)
-      - style_idx 1 = Style B (True Frosted Apple Glassmorphism — live Gaussian-blurred backdrop crop + specular rim)
-      - style_idx 2 = Style C (Seamless Pearl-White Editorial Veil — zero hard box, soft luminous mist)
+    ZERO smudgy oval blobs! ZERO amateur opaque white boxes!
+    Styles (rotated cleanly per video):
+      - style_idx 0 = Style A (Seamless Full-Bottom Dark TVC Gradient + crisp floating compact corner lockup)
+      - style_idx 1 = Style B (True Frosted Apple Glassmorphism compact pill in safe corner — zero gradient)
+      - style_idx 2 = Style C (Seamless Full-Bottom Pearl Magazine Veil + crisp floating compact corner lockup)
 
     Safe Corners on Màn 2 (strictly above Y=1470 TikTok bottom bar & strictly left of X=910 TikTok right buttons!):
-      - corner_idx 0 = Safe Bottom-Left Corner  (X = 48 .. 568, Y = 1318 .. 1450)
-      - corner_idx 1 = Safe Bottom-Right-Inner  (X = 368 .. 888, Y = 1318 .. 1450)
+      - corner_idx 0 = Safe Bottom-Left Corner  (X = 48 .. 518, Y = 1326 .. 1446)
+      - corner_idx 1 = Safe Bottom-Right-Inner  (X = 418 .. 888, Y = 1326 .. 1446)
 
     Returns (rgba_overlay, paste_x, paste_y, label_desc).
     """
     style = int(style_idx) % 3
     corner = int(corner_idx) % 2
-    style_names = ["A_DarkVelvetMist", "B_AppleGlass", "C_PearlEditorialVeil"]
+    style_names = ["A_CinemaDarkFade", "B_AppleGlass", "C_MagazinePearlVeil"]
     corner_names = ["BottomLeft", "BottomRightSafe"]
 
-    # ── Case 1: Compact Text-Only Corner Badge (for 25% Comil Full-Studio videos so we NEVER duplicate product box!)
+    # ── Case 1: Compact Text-Only Corner Lockup (for 25% Comil Full-Studio videos so we NEVER duplicate product box!)
     if not include_packshot or not COMIL_TRIO_ALPHA_PNG.exists():
-        box_w, box_h = 418, 86
-        pad = 24
+        box_w, box_h = 408, 76
+        pad = 16
         cw, ch = box_w + pad * 2, box_h + pad * 2
         paste_x = (48 - pad) if corner == 0 else (888 - box_w - pad)
-        paste_y = 1448 - box_h - pad
+        paste_y = 1444 - box_h - pad
 
         im = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-        if style == 0:  # Dark Velvet Mist (soft Gaussian pill cloud, zero hard box, readable corner-to-corner!)
-            cloud = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-            ImageDraw.Draw(cloud).rounded_rectangle([pad + 2, pad + 2, pad + box_w - 2, pad + box_h - 2], radius=34, fill=(18, 14, 28, 224))
-            im.alpha_composite(cloud.filter(ImageFilter.GaussianBlur(radius=16)))
-            brand_col, line_col, sep_col = (255, 138, 178, 255), (255, 253, 250, 255), (144, 240, 232, 245)
-        elif style == 1:  # True Apple Glassmorphism
+        if style == 0:
+            # Sleek Dark Frosted Glass Text Pill (crisp dark glass, zero dirty smudge!)
             crop_x0 = max(0, min(W - cw, paste_x))
             crop_y0 = max(0, min(H - ch, paste_y))
             bg_crop = s2_bg_rgb.crop((crop_x0, crop_y0, crop_x0 + cw, crop_y0 + ch)).filter(ImageFilter.GaussianBlur(radius=16))
-            bg_crop = ImageEnhance.Brightness(bg_crop).enhance(1.08)
             glass_rgba = bg_crop.convert("RGBA")
-            glass_rgba.alpha_composite(Image.new("RGBA", (cw, ch), (255, 253, 252, 135)))
+            glass_rgba.alpha_composite(Image.new("RGBA", (cw, ch), (22, 24, 38, 196)))
             mask = Image.new("L", (cw, ch), 0)
-            ImageDraw.Draw(mask).rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=24, fill=255)
+            ImageDraw.Draw(mask).rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=22, fill=255)
             sh = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-            ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 6, pad + box_w, pad + box_h + 6], radius=24, fill=(18, 22, 32, 68))
-            im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=9)))
-            glass_masked = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-            glass_masked.paste(glass_rgba, (0, 0), mask)
-            im.alpha_composite(glass_masked)
-            d_rim = ImageDraw.Draw(im)
-            d_rim.rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=24, outline=(255, 255, 255, 220), width=2)
-            brand_col, line_col, sep_col = (204, 22, 86, 255), (24, 30, 42, 255), (0, 128, 140, 255)
-        else:  # Seamless Pearl-White Editorial Veil (soft Gaussian luminous cloud, zero hard box!)
-            cloud = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-            ImageDraw.Draw(cloud).rounded_rectangle([pad + 2, pad + 2, pad + box_w - 2, pad + box_h - 2], radius=34, fill=(255, 253, 250, 236))
-            im.alpha_composite(cloud.filter(ImageFilter.GaussianBlur(radius=15)))
-            brand_col, line_col, sep_col = (204, 22, 86, 255), (24, 28, 40, 255), (0, 120, 134, 255)
+            ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + box_w, pad + box_h + 5], radius=22, fill=(14, 16, 26, 75))
+            im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=8)))
+            gm = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+            gm.paste(glass_rgba, (0, 0), mask)
+            im.alpha_composite(gm)
+            ImageDraw.Draw(im).rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=22, outline=(255, 255, 255, 90), width=1)
+            brand_col, line_col = (255, 134, 176, 255), (252, 250, 248, 248)
+        elif style == 1:
+            # True Light Apple Glass Text Pill
+            crop_x0 = max(0, min(W - cw, paste_x))
+            crop_y0 = max(0, min(H - ch, paste_y))
+            bg_crop = s2_bg_rgb.crop((crop_x0, crop_y0, crop_x0 + cw, crop_y0 + ch)).filter(ImageFilter.GaussianBlur(radius=18))
+            bg_crop = ImageEnhance.Brightness(bg_crop).enhance(1.06)
+            glass_rgba = bg_crop.convert("RGBA")
+            glass_rgba.alpha_composite(Image.new("RGBA", (cw, ch), (255, 253, 252, 152)))
+            mask = Image.new("L", (cw, ch), 0)
+            ImageDraw.Draw(mask).rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=22, fill=255)
+            sh = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+            ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + box_w, pad + box_h + 5], radius=22, fill=(18, 22, 34, 62))
+            im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=8)))
+            gm = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+            gm.paste(glass_rgba, (0, 0), mask)
+            im.alpha_composite(gm)
+            ImageDraw.Draw(im).rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=22, outline=(255, 255, 255, 228), width=2)
+            brand_col, line_col = (204, 22, 86, 255), (28, 32, 44, 255)
+        else:
+            # Pure Floating Magazine Typography directly on clean studio surface (ZERO box, ZERO smudge!)
+            brand_col, line_col = (204, 22, 86, 255), (30, 34, 46, 255)
 
         d = ImageDraw.Draw(im)
-        f_br = load_font("BeVietnamPro_Black.ttf", 28)
-        f_tag = load_font("BeVietnamPro_Bold.ttf", 15)
-        f_ln = load_font("BeVietnamPro_Bold.ttf", 19)
-        tx = pad + 22
-        d.text((tx, pad + 12), "COMIL", font=f_br, fill=brand_col)
-        wb = int(round(d.textlength("COMIL", font=f_br)))
-        d.text((tx + wb + 10, pad + 21), "•  TỪ 0 THÁNG TUỔI", font=f_tag, fill=sep_col)
-        d.text((tx, pad + 48), "Giảm nôn trớ, đầy hơi & khóc dạ đề", font=f_ln, fill=line_col)
+        f_br = load_font("BeVietnamPro_Black.ttf", 27)
+        f_ln = load_font("BeVietnamPro_Bold.ttf", 18)
+        tx = pad + 20
+        d.text((tx, pad + 9), "COMIL", font=f_br, fill=brand_col)
+        d.text((tx, pad + 42), "Hỗ trợ giảm nôn trớ, đầy hơi & khóc dạ đề", font=f_ln, fill=line_col)
         return im, paste_x, paste_y, f"{style_names[style]}@{corner_names[corner]}(TextOnly)"
 
-    # ── Case 2: Compact Corner Packshot Lockup (~35% smaller than full-width footer: 516px wide, 118px packshot!)
-    box_w, box_h = 516, 108
-    top_pop = 24
-    pad = 26
-    cw, ch = box_w + pad * 2, box_h + top_pop + pad * 2
+    # Load compact official native-transparent Comil Trio PNG (refined ~114px tall — NEVER bulky!)
+    prod = Image.open(COMIL_TRIO_ALPHA_PNG).convert("RGBA")
+    target_h = 114
+    target_w = int(round(prod.width * (target_h / float(prod.height))))
+    prod_res = prod.resize((target_w, target_h), Image.Resampling.LANCZOS)
 
-    paste_x = (48 - pad) if corner == 0 else (888 - box_w - pad)
-    paste_y = 1448 - (box_h + top_pop) - pad
-    cy = pad + top_pop
+    # ── Case 2B: Style B = True Frosted Apple Glassmorphism Compact Corner Pill (ZERO full-bottom gradient!)
+    if style == 1:
+        box_w, box_h = 466, 98
+        top_pop = 20
+        pad = 22
+        cw, ch = box_w + pad * 2, box_h + top_pop + pad * 2
+        paste_x = (48 - pad) if corner == 0 else (888 - box_w - pad)
+        paste_y = 1446 - (box_h + top_pop) - pad
+        cy = pad + top_pop
 
-    im = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-
-    if style == 0:
-        # STYLE A: Seamless Dark Velvet Mist (ZERO hard box — soft feathered Gaussian pill cloud for 100% legibility!)
-        cloud = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-        ImageDraw.Draw(cloud).rounded_rectangle([pad - 2, cy - 2, pad + box_w + 2, cy + box_h + 2], radius=38, fill=(20, 14, 30, 224))
-        im.alpha_composite(cloud.filter(ImageFilter.GaussianBlur(radius=18)))
-        brand_col = (255, 136, 178, 255)
-        pill_bg = (0, 168, 181, 236)
-        pill_fg = (255, 255, 255, 255)
-        l1_col = (255, 253, 250, 255)
-        l2_col = (158, 244, 236, 255)
-        txt_shadow = (10, 8, 16, 210)
-    elif style == 1:
-        # STYLE B: True Frosted Apple Glassmorphism (real Gaussian-blurred live backdrop + specular border)
+        im = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
         crop_x0 = max(0, min(W - cw, paste_x))
         crop_y0 = max(0, min(H - ch, paste_y))
-        bg_crop = s2_bg_rgb.crop((crop_x0, crop_y0, crop_x0 + cw, crop_y0 + ch)).filter(ImageFilter.GaussianBlur(radius=18))
+        bg_crop = s2_bg_rgb.crop((crop_x0, crop_y0, crop_x0 + cw, crop_y0 + ch)).filter(ImageFilter.GaussianBlur(radius=20))
         bg_crop = ImageEnhance.Brightness(bg_crop).enhance(1.10)
         glass_rgba = bg_crop.convert("RGBA")
-        glass_rgba.alpha_composite(Image.new("RGBA", (cw, ch), (255, 253, 252, 138)))
+        glass_rgba.alpha_composite(Image.new("RGBA", (cw, ch), (255, 253, 252, 148)))
 
         mask = Image.new("L", (cw, ch), 0)
-        ImageDraw.Draw(mask).rounded_rectangle([pad, cy, pad + box_w, cy + box_h], radius=26, fill=255)
+        ImageDraw.Draw(mask).rounded_rectangle([pad, cy, pad + box_w, cy + box_h], radius=24, fill=255)
 
         sh = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-        ImageDraw.Draw(sh).rounded_rectangle([pad, cy + 7, pad + box_w, cy + box_h + 7], radius=26, fill=(18, 22, 34, 72))
+        ImageDraw.Draw(sh).rounded_rectangle([pad, cy + 7, pad + box_w, cy + box_h + 7], radius=24, fill=(18, 22, 34, 72))
         im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=10)))
 
         glass_masked = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
@@ -820,73 +820,95 @@ def build_compact_comil_corner_lockup(
         im.alpha_composite(glass_masked)
 
         d_rim = ImageDraw.Draw(im)
-        d_rim.rounded_rectangle([pad, cy, pad + box_w, cy + box_h], radius=26, outline=(255, 255, 255, 225), width=2)
-        d_rim.line([(pad + 28, cy + 2), (pad + box_w - 28, cy + 2)], fill=(255, 255, 255, 248), width=2)
+        d_rim.rounded_rectangle([pad, cy, pad + box_w, cy + box_h], radius=24, outline=(255, 255, 255, 232), width=2)
+        d_rim.line([(pad + 26, cy + 2), (pad + box_w - 26, cy + 2)], fill=(255, 255, 255, 250), width=2)
 
-        brand_col = (204, 22, 86, 255)
-        pill_bg = (0, 148, 164, 232)
-        pill_fg = (255, 255, 255, 255)
-        l1_col = (22, 26, 36, 255)
-        l2_col = (0, 114, 128, 255)
-        txt_shadow = None
+        px = pad + 10
+        py = cy + box_h - target_h - 4
+        psh = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+        ImageDraw.Draw(psh).ellipse([px + 10, py + target_h - 10, px + target_w - 8, py + target_h + 6], fill=(20, 16, 24, 78))
+        im.alpha_composite(psh.filter(ImageFilter.GaussianBlur(radius=6)))
+        im.alpha_composite(prod_res, (px, py))
+
+        d = ImageDraw.Draw(im)
+        tx = px + target_w + 14
+        f_br = load_font("BeVietnamPro_Black.ttf", 30)
+        f_ln = load_font("BeVietnamPro_Bold.ttf", 19)
+        d.text((tx, cy + 9), "COMIL", font=f_br, fill=(204, 22, 86, 255))
+        d.text((tx, cy + 45), "Hỗ trợ giảm nôn trớ,", font=f_ln, fill=(26, 30, 42, 255))
+        d.text((tx, cy + 69), "đầy hơi & khóc dạ đề", font=f_ln, fill=(0, 114, 128, 255))
+        return im, paste_x, paste_y, f"{style_names[style]}@{corner_names[corner]}"
+
+    # ── Case 2A / 2C: Seamless Full-Width Bottom Band (W=1080, Y=960..1920) — ZERO localized blotch/smudge!
+    # Smooth S-curve rises gently from 0% at Y=960 -> rich readable veil across Y=1320..1460 -> velvety bottom edge!
+    band_y0 = 960
+    band_h = H - band_y0  # 960px ultra-smooth edge-to-edge veil rising naturally from bottom of frame
+    im = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
+
+    y_pos = np.linspace(float(band_y0), float(H - 1), band_h, dtype=np.float32)[:, None]
+    # Smoothstep from Y=980 (0.0) to Y=1540 (1.0), staying smooth & solid below Y=1540
+    t_curve = np.clip((y_pos - 980.0) / 560.0, 0.0, 1.0)
+    smooth = t_curve * t_curve * (3.0 - 2.0 * t_curve)
+
+    if style == 0:
+        # STYLE A: Seamless Full-Bottom Cinema Dark Gradient (smooth velvety charcoal fade — 100% readable, ZERO stain!)
+        alpha_curve = np.clip(smooth * 198.0, 0.0, 198.0).astype(np.uint8)
+        grad = np.zeros((band_h, W, 4), dtype=np.uint8)
+        grad[:, :, 0], grad[:, :, 1], grad[:, :, 2] = 16, 14, 22
+        grad[:, :, 3] = np.broadcast_to(alpha_curve, (band_h, W))
+        im.alpha_composite(Image.fromarray(grad))
+        brand_col = (255, 255, 255, 255)
+        l1_col = (252, 250, 248, 252)
+        l2_col = (164, 244, 236, 255)
+        shadow_col = (8, 6, 12, 225)
     else:
-        # STYLE C: Seamless Pearl-White Editorial Veil (ZERO hard box — luminous feathered Gaussian pill veil!)
-        cloud = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-        ImageDraw.Draw(cloud).rounded_rectangle([pad - 2, cy - 2, pad + box_w + 2, cy + box_h + 2], radius=38, fill=(255, 253, 250, 238))
-        im.alpha_composite(cloud.filter(ImageFilter.GaussianBlur(radius=17)))
+        # STYLE C: Seamless Full-Bottom Pearl-White Magazine Veil (silky Vogue/Mustela fade — 100% readable over dark clothes!)
+        alpha_curve = np.clip(smooth * 234.0, 0.0, 234.0).astype(np.uint8)
+        grad = np.zeros((band_h, W, 4), dtype=np.uint8)
+        grad[:, :, 0], grad[:, :, 1], grad[:, :, 2] = 255, 253, 250
+        grad[:, :, 3] = np.broadcast_to(alpha_curve, (band_h, W))
+        im.alpha_composite(Image.fromarray(grad))
         brand_col = (204, 22, 86, 255)
-        pill_bg = (0, 148, 164, 236)
-        pill_fg = (255, 255, 255, 255)
-        l1_col = (24, 28, 40, 255)
-        l2_col = (0, 114, 128, 255)
-        txt_shadow = None
+        l1_col = (22, 26, 38, 255)
+        l2_col = (0, 110, 124, 255)
+        shadow_col = None
 
-    # Compact official native-transparent Comil Trio PNG (~118px tall — refined, never overpowering!)
-    prod = Image.open(COMIL_TRIO_ALPHA_PNG).convert("RGBA")
-    target_h = 122
-    target_w = int(round(prod.width * (target_h / float(prod.height))))
-    prod_res = prod.resize((target_w, target_h), Image.Resampling.LANCZOS)
+    # Compact floating corner lockup positioned cleanly inside Safe Bottom-Left or Safe Bottom-Right-Inner!
+    f_br = load_font("BeVietnamPro_Black.ttf", 32)
+    f_ln = load_font("BeVietnamPro_Bold.ttf", 20)
+    dummy_d = ImageDraw.Draw(im)
+    text_block_w = int(round(max(
+        dummy_d.textlength("COMIL", font=f_br),
+        dummy_d.textlength("Hỗ trợ giảm nôn trớ,", font=f_ln),
+        dummy_d.textlength("đầy hơi & khóc dạ đề", font=f_ln),
+    )))
+    total_lock_w = target_w + 16 + text_block_w
+    px = 52 if corner == 0 else (886 - total_lock_w)
+    py = (1444 - band_y0) - target_h  # Bottom of packshot sits cleanly at Y=1444 (strictly above Y=1470 TikTok UI!)
 
-    px = pad + 10
-    py = cy + box_h - target_h - 4
-
-    # Grounded soft shadow under packshot
-    psh = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-    ImageDraw.Draw(psh).ellipse([px + 10, py + target_h - 12, px + target_w - 8, py + target_h + 6], fill=(18, 14, 22, 86))
-    im.alpha_composite(psh.filter(ImageFilter.GaussianBlur(radius=6)))
+    # Realistic soft contact shadow ONLY underneath the packshot base
+    psh = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
+    sh_alpha = 110 if style == 0 else 68
+    ImageDraw.Draw(psh).ellipse([px + 10, py + target_h - 10, px + target_w - 8, py + target_h + 7], fill=(16, 14, 20, sh_alpha))
+    im.alpha_composite(psh.filter(ImageFilter.GaussianBlur(radius=7)))
     im.alpha_composite(prod_res, (px, py))
 
-    # Compact crisp typography column
+    # Ultra-clean editorial typography (NO cramped pill!)
+    tx = px + target_w + 16
+    ty = py + 12
+    if shadow_col:
+        sh_t = Image.new("RGBA", (W, band_h), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(sh_t)
+        sd.text((tx, ty + 2), "COMIL", font=f_br, fill=shadow_col)
+        sd.text((tx, ty + 40), "Hỗ trợ giảm nôn trớ,", font=f_ln, fill=shadow_col)
+        sd.text((tx, ty + 66), "đầy hơi & khóc dạ đề", font=f_ln, fill=shadow_col)
+        im.alpha_composite(sh_t.filter(ImageFilter.GaussianBlur(radius=4)))
+
     d = ImageDraw.Draw(im)
-    tx = px + target_w + 14
-    avail_w = (pad + box_w - 14) - tx
-
-    f_br = load_font("BeVietnamPro_Black.ttf", 30)
-    f_pill = load_font("BeVietnamPro_Bold.ttf", 14)
-    if txt_shadow:
-        d.text((tx + 1, cy + 12), "COMIL", font=f_br, fill=txt_shadow)
-    d.text((tx, cy + 11), "COMIL", font=f_br, fill=brand_col)
-    wb = int(round(d.textlength("COMIL", font=f_br)))
-
-    p_txt = "Từ 0 tháng"
-    pw = int(round(d.textlength(p_txt, font=f_pill))) + 18
-    if tx + wb + 10 + pw <= pad + box_w - 10:
-        d.rounded_rectangle([tx + wb + 10, cy + 17, tx + wb + 10 + pw, cy + 39], radius=11, fill=pill_bg)
-        d.text((tx + wb + 19, cy + 19), p_txt, font=f_pill, fill=pill_fg)
-
-    line1 = "Giảm nôn trớ, đầy hơi"
-    line2 = "& khóc dạ đề cho bé"
-    f_l = load_font("BeVietnamPro_Bold.ttf", 20)
-    for sz in range(21, 16, -1):
-        f_l = load_font("BeVietnamPro_Bold.ttf", sz)
-        if d.textlength(line1, font=f_l) <= avail_w and d.textlength(line2, font=f_l) <= avail_w:
-            break
-    if txt_shadow:
-        d.text((tx + 1, cy + 50), line1, font=f_l, fill=txt_shadow)
-        d.text((tx + 1, cy + 76), line2, font=f_l, fill=txt_shadow)
-    d.text((tx, cy + 49), line1, font=f_l, fill=l1_col)
-    d.text((tx, cy + 75), line2, font=f_l, fill=l2_col)
-    return im, paste_x, paste_y, f"{style_names[style]}@{corner_names[corner]}"
+    d.text((tx, ty), "COMIL", font=f_br, fill=brand_col)
+    d.text((tx, ty + 38), "Hỗ trợ giảm nôn trớ,", font=f_ln, fill=l1_col)
+    d.text((tx, ty + 64), "đầy hơi & khóc dạ đề", font=f_ln, fill=l2_col)
+    return im, 0, band_y0, f"{style_names[style]}@{corner_names[corner]}"
 
 
 def build_subtle_bottom_scrim() -> Image.Image:
@@ -1174,12 +1196,12 @@ def render_idea_to_video(
                 canvas.alpha_composite(faded, (ax, ay))
             else:
                 canvas.alpha_composite(al_im, (ax, ay))
-            cur_ay += al_im.height - 14
+            cur_ay += al_im.height - 18
 
-        # On Màn 2, glide in SMALL Compact Pro Agency Comil Corner Lockup inside Safe Corner!
-        if s_idx == 1 and lt >= 0.26:
-            p_ft = ease_out_cubic((lt - 0.26) / 0.34)
-            dy_ft = int(round(18 * (1.0 - p_ft)))
+        # On Màn 2, smoothly reveal SMALL Compact Pro Agency Comil Corner Lockup inside Safe Corner!
+        if s_idx == 1 and lt >= 0.24:
+            p_ft = ease_out_cubic((lt - 0.24) / 0.36)
+            dy_ft = 0 if comil_corner.width >= W else int(round(16 * (1.0 - p_ft)))
             if p_ft < 0.99:
                 ff = comil_corner.copy()
                 ff.putalpha(ff.split()[3].point(lambda v: int(v * p_ft)))
