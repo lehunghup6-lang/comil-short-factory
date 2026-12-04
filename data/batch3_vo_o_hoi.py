@@ -29,6 +29,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "",
         "title_hashtag": "Vỗ ợ hơi rất kỹ mà bụng bé vẫn ọc ạch: vì sao vậy mẹ? #voohoi #dayhoi #comil #shorts",
         "fb_reels_caption": "VỖ Ợ HƠI RẤT KỸ MÀ BỤNG CON VẪN ỌC ẠCH: THỦ PHẠM LÀ BỌT KHÍ LI TI! 🍼🫧\n\n💬 Nhiều mẹ thắc mắc rõ ràng đã bế vác vỗ cho con ợ hẳn 2 đến 3 tiếng thật to rồi, vậy mà đặt xuống bụng bé vẫn sôi ọc ạch và dễ trớ.\n\n💡 Vỗ ợ hơi rất tốt nhưng chủ yếu chỉ đẩy được túi khí lớn nổi ở phần trên dạ dày. Còn hàng ngàn bọt khí nhỏ li ti quánh chặt trong lớp sữa nằm sâu phía dưới thì rất khó tự vỡ.\n\n💧 Mẹ tiếp tục vỗ ợ đều kết hợp sản phẩm Comil chứa thành phần Simethicone phá bọt khí vật lý cùng men Saccharomyces boulardii giúp bụng con nhẹ êm hơn nhé.\n\n#comil #voohoi #dayhoi #ocsua #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Vỗ ợ hơi chỉ đẩy được túi khí lớn ở phần trên dạ dày, còn hàng ngàn bọt khí nhỏ li ti bám trong sữa vẫn kẹt sâu nên vỗ mãi không tan.", "hi": "hàng ngàn bọt khí nhỏ li ti", "color": "pink"},
+            {"tag": "Giải pháp:", "text": "Bên cạnh vỗ ợ và tập đạp xe đều đặn, mẹ kết hợp dùng Comil chứa Simethicone giúp phá vỡ bọt khí nhỏ, xử lý phần khí tích tận bụng bé.", "hi": "Comil chứa Simethicone giúp phá vỡ bọt khí", "color": "mint"},
+        ],
     },
     {
         "slug": "con-bu-xong-ngu-say-co-can-danh-thuc-vo-o",
@@ -113,6 +117,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm bright daylight photograph of a gentle Vietnamese mother cradling her calm newborn face-down across her lap with baby's head supported higher than chest while softly stroking baby's back, clean warm beige wall in upper 38 percent of frame",
         "title_hashtag": "3 tư thế vỗ ợ hơi an toàn, dễ ra hơi nhất cho trẻ sơ sinh #voohoi #tresosinh #mevabe #shorts",
         "fb_reels_caption": "3 TƯ THẾ VỖ Ợ HƠI AN TOÀN, DỄ RA HƠI NHẤT CHO TRẺ SƠ SINH! 👶✨\n\n💬 Mới đón bé đầu lòng, nhiều mẹ thấy cổ con mềm nên run tay không dám bế vỗ ợ hơi kỹ.\n\n💡 Mẹ lưu ngay 3 tư thế chuẩn nhi khoa dễ áp dụng nhất: bế vác vai lót khăn xô sao cho cằm bé tựa gọn lên vai; cho bé ngồi trên đùi một tay đỡ chắc cằm ngực hơi đổ nhẹ về trước; hoặc đặt bé nằm sấp ngang đùi đầu cao hơn thân.\n\n🌿 Nhớ khum lòng bàn tay hình chữ C vỗ nhẹ nhàng từ dưới lên, tránh vỗ thẳng bàn tay phẳng để bé thấy thật êm ái nhé.\n\n#voohoi #tuthevoohoi #tresosinh #mevabe #chamsocbe #reels",
+        "rich_answers": [
+            {"tag": "Ba tư thế chuẩn:", "text": "Mẹ có thể bế vác vai, cho bé ngồi tựa trên đùi hơi nghiêng trước, hoặc đặt nằm sấp ngang đùi sao cho đầu luôn cao hơn thân.", "hi": "vác vai, cho bé ngồi tựa trên đùi", "color": "cyan"},
+            {"tag": "Cách vỗ đúng:", "text": "Khum lòng bàn tay vỗ nhẹ vùng lưng trên (tránh cột sống) để xử lý phần khí tích trong bụng, giúp con dễ chịu và ít trớ sữa hơn.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "vo-o-giua-cu-hay-cuoi-cu-bu-tot-hon",
@@ -141,6 +149,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm crisp daylight photograph of a gentle Vietnamese mother cradling her peaceful newborn upright against her shoulder by a bright white apartment balcony, uncluttered pale wall in upper 40 percent of vertical frame",
         "title_hashtag": "Nên vỗ ợ hơi giữa cữ hay đợi bé bú xong hết mới vỗ? #voohoi #ocsua #mevabe #shorts",
         "fb_reels_caption": "VỖ Ợ HƠI GIỮA CỮ HAY ĐỢI BÚ XONG HẾT MỚI VỖ? MẸ CHỌN CÁCH NÀY! 🍼💡\n\n💬 Rất nhiều mẹ sợ ngắt cữ làm con khóc nên đợi bé tu hết sạch bình sữa rồi mới dựng lên vỗ ợ, nhưng vừa vỗ mấy cái là sữa trào luôn theo hơi.\n\n✨ Khi đợi đến cuối cữ, lượng khí nuốt vào ban đầu đã bị sữa đè kẹt dưới đáy dạ dày. Vỗ ợ giữa cữ khi đổi bên ti mẹ hoặc sau mỗi 30 đến 60ml sữa bình giúp xả khí sớm lúc bụng còn thoáng.\n\n🌿 Mẹ chỉ cần khum bàn tay chữ C vỗ nhẹ 2 đến 3 phút rồi mời con bú tiếp sẽ thấy bé bú đủ lượng mà đỡ trớ rõ rệt nhé.\n\n#voohoi #voogiuacu #ocsua #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Vì sao vỗ giữa cữ:", "text": "Đợi bé bú hết bình thì lượng khí đã bị sữa đè sâu xuống đáy dạ dày, lúc đó vỗ dễ đẩy cả sữa trào theo hơi ra ngoài.", "hi": "khí đã bị sữa đè sâu xuống đáy", "color": "pink"},
+            {"tag": "Cách làm chuẩn:", "text": "Vỗ ợ giữa cữ (khi đổi bên ngực hoặc mỗi 30 đến 60ml bình) giúp xử lý phần khí tích trong bụng sớm để bé bú đủ lượng và ít ọc sữa.", "hi": "xử lý phần khí tích trong bụng sớm", "color": "mint"},
+        ],
     },
     {
         "slug": "khop-ngam-sai-khien-be-nuot-khi-me-nut-co-ga",
@@ -169,6 +181,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a happy relaxed Vietnamese mother smiling down warmly at her content newborn baby nestled snugly against her chest in a sunlit Vietnamese home, uncluttered pastel ivory wall filling upper 38 percent of vertical frame",
         "title_hashtag": "3 dấu hiệu nhận biết khớp ngậm đúng tránh bé nuốt đầy hơi #khopngam #suame #mevabe #shorts",
         "fb_reels_caption": "KHỚP NGẬM CHƯA SÂU: THỦ PHẠM KHIẾN BÉ NUỐT HƠI VÀ MẸ ĐAU ĐẦU TI! 🤱💡\n\n💬 Nếu mỗi lần con bú mẹ nghe tiếng chụt chụt liên tục, thấy má con hóp lại và đầu ti mình đau rát thì rất có thể khớp ngậm của bé chưa đủ sâu.\n\n✨ Khi ngậm nông, không khí lọt qua khóe miệng đi thẳng xuống dạ dày gây đầy hơi ọc sữa, còn bé thì bú mãi không đủ no.\n\n🌿 Mẹ hãy để bụng con áp sát bụng mẹ, đợi bé há miệng thật rộng rồi đưa sâu cả quầng vú phía dưới vào miệng sao cho môi bé loe tròn, cằm chạm ngực và má phồng đều khi nuốt nhé.\n\n#khopngamdung #suame #dayhoi #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Dấu hiệu sai khớp:", "text": "Khi bé bú nghe tiếng chụt chụt, má hóp lại, môi dưới cụp vào và mẹ đau rát đầu ti nghĩa là bé đang hở khóe miệng nuốt nhiều khí.", "hi": "nghe tiếng chụt chụt, má hóp lại", "color": "pink"},
+            {"tag": "Cách chỉnh đúng:", "text": "Cho bé mở rộng miệng ngậm sâu quầng vú dưới, môi loe như môi cá, rồi chủ động xử lý phần khí tích trong bụng sau cữ bú nhé.", "hi": "ngậm sâu quầng vú dưới", "color": "mint"},
+        ],
     },
     {
         "slug": "size-num-binh-sua-qua-to-hoac-qua-nho",
@@ -197,6 +213,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm overhead minimalist flatlay photograph of clean clear baby bottle, spare silicone nipples and folded sage-green muslin burp cloth on a calm pale linen table, open clean space filling upper 40 percent of frame",
         "title_hashtag": "Bình chống sặc xịn mà bé vẫn đầy hơi? Check ngay size núm ti #bubuinh #dayhoi #mevabe #shorts",
         "fb_reels_caption": "BÌNH CHỐNG SẶC ĐẮT TIỀN MÀ BÉ VẪN ĐẦY HƠI: CHECK NGAY SIZE NÚM TI! 🍼🫧\n\n💬 Rất nhiều mẹ đổi đủ loại bình sữa chống sặc tiền triệu nhưng con bú xong bụng vẫn căng tròn và dễ trớ.\n\n💡 Thủ phạm hay bị bỏ qua nhất lại nằm ở tốc độ lỗ núm ti: lỗ quá to khiến sữa tràn nhanh làm bé nuốt vội kèm từng ngụm khí lớn; còn lỗ quá nhỏ hay van thông khí bị bít lại khiến bé phải gồng môi hút hơi vào bụng.\n\n🌿 Mẹ nhớ dốc ngược bình kiểm tra sữa nhỏ từng giọt đều tay, làm thông khe van silicon và đổi size núm phù hợp khi con bú quá lâu nhé.\n\n#bubuinh #numti #dayhoi #ocsua #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Lỗ núm quá to làm sữa chảy nhanh khiến bé nuốt vội kèm khí; lỗ quá nhỏ lại khiến bé gồng mút hở khóe miệng hút thêm hơi vào bụng.", "hi": "bé nuốt vội kèm khí", "color": "pink"},
+            {"tag": "Cách kiểm tra:", "text": "Dốc ngược bình thấy sữa nhỏ từng giọt đều là vừa size; mẹ nhớ vệ sinh khe van thông khí và chủ động xử lý khí tích trong bụng sau bú nhé.", "hi": "xử lý khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "goc-nghieng-binh-sua-chong-nuot-hoi-chuan",
@@ -225,6 +245,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm natural daylight photograph of a smiling Vietnamese mother cradling her relaxed baby upright comfortably on a modern light-gray sofa after a calm bottle feed beside a bright window, uncluttered white wall in upper 40 percent of frame",
         "title_hashtag": "Cầm bình sữa sai góc dễ bơm khí vào bụng bé: chỉnh ngay! #bubuinh #dayhoi #mevabe #shorts",
         "fb_reels_caption": "CẦM BÌNH SỮA ĐÚNG GÓC ĐỂ BÉ KHÔNG NUỐT KHÍ, KHÔNG SẶC SỮA! 🍼✨\n\n💬 Chỉ cần chỉnh lại góc cầm bình sữa một chút thôi là lượng hơi bé nuốt vào mỗi cữ bú đã giảm đi rất rõ rệt.\n\n💡 Nếu cầm bình quá thấp, nửa đầu núm sẽ đầy không khí; còn dốc thẳng đứng quá lại làm sữa chảy ồ ạt khiến bé phải nuốt vội kèm hơi. Mẹ hãy áp dụng kiểu bú theo nhịp: bế đầu bé cao khoảng 45 độ, nghiêng bình vừa đủ ngập sữa ở đầu núm và cứ vài nhịp mút lại cho bé nghỉ lấy hơi nhẹ.\n\n🌿 Áp dụng đều mỗi cữ, mẹ sẽ thấy bé bú bình nhẹ nhàng và đỡ đầy bụng hẳn đấy!\n\n#bubuinh #pacedfeeding #dayhoi #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Lỗi thường gặp:", "text": "Cầm bình quá ngang khiến núm ti hở nửa không khí làm bé hút đầy hơi, còn dốc thẳng đứng quá lại làm sữa chảy mạnh dễ sặc và nuốt khí.", "hi": "núm ti hở nửa không khí", "color": "pink"},
+            {"tag": "Cách cầm chuẩn:", "text": "Bế đầu bé tựa cao 45 độ, nghiêng bình vừa đủ ngập kín sữa đầu núm, nghỉ nhịp sau 5 đến 10 lần nuốt và xử lý khí tích trong bụng sau bú.", "hi": "ngập kín sữa đầu núm", "color": "mint"},
+        ],
     },
     {
         "slug": "tia-sua-me-qua-manh-lam-be-sac-nuot-khi",
@@ -253,6 +277,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm cool bright daylight photograph of a calm Vietnamese mother leaning comfortably back on a sunlit modern light-gray sofa holding her relaxed newborn baby safely against her chest, uncluttered clean off-white wall in upper 40 percent of frame",
         "title_hashtag": "Tia sữa mẹ xuống quá mạnh làm bé sặc, nuốt hơi: cách giảm êm #suame #dayhoi #mevabe #shorts",
         "fb_reels_caption": "TIA SỮA MẸ XUỐNG QUÁ MẠNH LÀM BÉ SẶC, NUỐT HƠI: MẸ XỬ LÝ SAO? 🤱💧\n\n💬 Nhiều mẹ có phản xạ xuống sữa mạnh thường thấy con vừa ngậm ti đã phải nuốt ừng ực, dễ ho sặc rồi đầy hơi ọc sữa ngay sau đó.\n\n💡 Dòng sữa phun nhanh buộc bé phải nuốt vội kéo theo nhiều không khí; thêm lượng sữa đầu giàu Lactose dễ lên men sinh bọt khí làm bụng con căng tức.\n\n🌿 Mẹ hãy vắt bớt nhẹ lớp sữa đầu khi ngực quá căng, chọn tư thế mẹ ngả lưng ra sau hoặc kẹp nhẹ hai ngón tay hình chữ V để hãm tia sữa chảy thật êm nhé.\n\n#tiasuamanh #suame #dayhoi #ocsua #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Tia sữa phun quá mạnh khiến bé phải nuốt vội vàng kèm nhiều không khí, dễ sặc và tạo hàng loạt bọt khí căng đầy trong dạ dày non nớt.", "hi": "nuốt vội vàng kèm nhiều không khí", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Mẹ vắt bớt chút sữa đầu, ngả lưng ra sau kết hợp kẹp hai ngón tay chữ V để hãm tia, rồi nhớ xử lý phần khí tích trong bụng sau cữ bú.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "van-nap-binh-sua-qua-chat-bit-van-thong-khi",
@@ -281,6 +309,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a smiling Vietnamese mother holding a properly prepared baby milk bottle gently by a sunny kitchen window, clean soft beige wall occupying upper 38 percent of vertical frame",
         "title_hashtag": "Núm ti bình sữa hay bị bẹp khi bé mút? Coi chừng vặn quá chặt #bubuinh #dayhoi #mevabe #shorts",
         "fb_reels_caption": "NÚM TI BÌNH SỮA BỊ BẸP KHI BÉ MÚT: COI CHỪNG VẶN NẮP QUÁ CHẶT! 🍼💡\n\n💬 Thấy núm ti cứ mút vài cái lại xẹp lép làm con phải nhả ra rồi ngậm lại liên tục, nhiều mẹ tưởng do bình kém chất lượng.\n\n✨ Nguyên nhân cực kỳ phổ biến là do bố mẹ siết cổ bình quá chặt hoặc cặn sữa bám làm bít khe van thông khí nhỏ xíu trên viền silicon, tạo lực hút chân không khiến bé càng dễ nuốt hơi.\n\n🌿 Mẹ nhớ bóp nhẹ làm thông khe van mỗi lần rửa, vặn nắp vừa khít tay và luôn xoay lỗ van hướng lên trên khi cho con bú nhé.\n\n#bubuinh #vanthongkhi #dayhoi #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Vặn cổ bình sữa quá chặt làm bít khe van thoát khí, tạo lực chân không hút bẹp núm ti khiến bé cứ phải nhả miệng thở rồi kéo thêm khí vào bụng.", "hi": "bít khe van thoát khí", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Mẹ chỉ vặn nắp vừa khít tay, rửa sạch khe van silicon không dính cặn, xoay lỗ van hướng lên trên khi bú và nhớ xử lý khí tích trong bụng bé.", "hi": "xử lý khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "bu-me-hoan-toan-sao-bung-van-day-hoi-oc-sua",
@@ -309,6 +341,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "",
         "title_hashtag": "Bé bú mẹ hoàn toàn sao bụng vẫn đầy hơi và hay ọc sữa? #suame #dayhoi #comil #shorts",
         "fb_reels_caption": "BÉ BÚ MẸ HOÀN TOÀN SAO BỤNG VẪN ĐẦY HƠI VÀ HAY ỌC SỮA? 🤱🫧\n\n💬 Nhiều mẹ nghĩ chỉ trẻ bú bình sữa công thức mới bị đầy hơi, nên thấy con ti mẹ 100% mà bụng vẫn sôi ọc ạch lại đâm lo.\n\n💡 Thực tế, bé bú mẹ trực tiếp vẫn dễ tích khí nếu khớp ngậm chưa kín, bé bú khi đang khóc hoặc bú nhiều lớp sữa đầu giàu Lactose nhưng chưa kịp tới lớp sữa sau giàu chất béo.\n\n💧 Mẹ hãy cho bé bú cạn từng bên ngực rồi mới đổi bên, vỗ ợ nhẹ nhàng và kết hợp sản phẩm Comil chứa thành phần Simethicone cùng men Saccharomyces boulardii giúp bụng bé nhẹ êm hơn nhé.\n\n#comil #suame #dayhoi #ocsua #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Dù chỉ ti mẹ trực tiếp, bé vẫn dễ tích khí nếu bú nhiều sữa đầu giàu Lactose hoặc khớp ngậm chưa kín; phần khí tích này không tự hết mà làm căng bụng.", "hi": "phần khí tích này không tự hết", "color": "pink"},
+            {"tag": "Giải pháp:", "text": "Cho bé bú cạn từng bên ngực để đủ sữa sau giàu béo, vỗ ợ nhẹ khi đổi bên và kết hợp dùng Comil hỗ trợ xử lý khí tích, giúp bụng bé êm hơn.", "hi": "dùng Comil hỗ trợ xử lý khí tích", "color": "mint"},
+        ],
     },
     {
         "slug": "doi-con-khoc-ngan-ngat-moi-pha-sua-de-oc",
@@ -337,6 +373,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a calm Vietnamese mother peacefully preparing a warm milk bottle early on a clean wooden counter while smiling softly toward her baby, uncluttered warm ivory wall filling upper 38 percent of frame",
         "title_hashtag": "Đừng đợi bé khóc to mới pha sữa: bắt ngay 3 dấu hiệu đói sớm #dauhhieudoi #ocsua #mevabe #shorts",
         "fb_reels_caption": "ĐỢI CON KHÓC NGẰN NGẶT MỚI PHA SỮA: THỦ PHẠM LÀM BÉ DỄ ỌC SỮA! 🍼💡\n\n💬 Rất nhiều mẹ cứ nghe tiếng khóc to mới tất tả đi pha sữa, đến lúc đưa bình vào bé vồ lấy mút lấy mút để rồi vừa rút bình là trớ ngay.\n\n✨ Khóc to thực ra là tín hiệu đói muộn nhất: trước khi chạm bình, bé đã khóc nuốt sẵn một bụng đầy không khí. Mẹ hãy quan sát 3 dấu hiệu đói sớm gồm chép miệng, quay tìm ti và mút tay để chuẩn bị sữa lúc con còn bình tĩnh.\n\n🌿 Nếu lỡ con đã khóc gắt, mẹ ôm dỗ bé lắng xuống 1 đến 2 phút rồi hãy cho bú chậm rãi nhé.\n\n#dauhieudoi #chobu #ocsua #dayhoi #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Khóc thực ra là tín hiệu đói muộn nhất; khi bé khóc to kéo dài sẽ hít sẵn một bụng đầy không khí, rồi vồ bình mút gấp càng nuốt thêm nhiều bọt khí.", "hi": "hít sẵn một bụng đầy không khí", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Mẹ cho bú sớm khi bé mới mút tay, chép miệng quay tìm ti; nếu bé lỡ khóc to hãy ôm dỗ dịu 1 đến 2 phút rồi mới bú và nhớ xử lý khí tích bụng.", "hi": "xử lý khí tích bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "tu-the-nam-nghieng-trai-hay-phai-sau-khi-bu",
@@ -365,6 +405,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a loving Vietnamese mother sitting right beside her awake newborn resting gently on its side on a safe quilted playmat during supervised daytime rest, clean warm beige wall in upper 38 percent of frame",
         "title_hashtag": "Sau bú nên cho bé nằm nghiêng trái hay nằm ngửa khi ngủ? #tuthengu #ocsua #mevabe #shorts",
         "fb_reels_caption": "SAU KHI BÚ NÊN CHO BÉ NẰM NGHIÊNG TRÁI HAY NẰM NGỬA KHI NGỦ? 🌙👶\n\n💬 Rất nhiều mẹ truyền tai nhau đặt con nằm nghiêng sang trái rồi chèn gối sau lưng để giảm trào ngược sữa.\n\n✨ Về mặt giải phẫu, nằm nghiêng trái có thể giúp dạ dày dễ chịu hơn khi bé thức và có mẹ ngồi cạnh quan sát trực tiếp. Tuy nhiên, theo khuyến cáo an toàn giấc ngủ nhi khoa, khi ngủ bé luôn cần nằm ngửa trên nệm phẳng thoáng, không chèn gối hay chăn quanh mặt.\n\n🌿 Mẹ chỉ cần giữ bé thẳng lưng 15 đến 20 phút sau bú để sữa lắng êm rồi đặt con nằm ngửa ngủ an toàn nhé.\n\n#tuthengu #antoangiacngu #ocsua #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên tắc an toàn:", "text": "Đặt nghiêng trái chỉ nên áp dụng lúc bé thức và có mẹ ngồi trông sát bên; còn khi đã vào giấc ngủ, tư thế nằm ngửa trên nệm phẳng là an toàn nhất.", "hi": "nằm ngửa trên nệm phẳng là an toàn nhất", "color": "mint"},
+            {"tag": "Lưu ý sau bú:", "text": "Mẹ tuyệt đối không chèn gối cho bé tự ngủ nghiêng; thay vào đó hãy xử lý phần khí tích trong bụng và bế thẳng lưng 15 đến 20 phút trước khi đặt.", "hi": "xử lý phần khí tích trong bụng", "color": "amber"},
+        ],
     },
     {
         "slug": "massage-bung-i-l-u-dung-chieu-xa-hoi",
@@ -393,6 +437,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm crisp daylight photograph of a joyful Vietnamese baby kicking chubby little feet happily on a pastel mint nursery playmat while mother smiles beside, clean airy pale mint-white wall occupying upper 40 percent of frame",
         "title_hashtag": "Cách massage bụng chữ I-L-U đúng chiều giúp bé xả hơi nhanh #massagebung #dayhoi #mevabe #shorts",
         "fb_reels_caption": "MASSAGE BỤNG CHỮ I-L-U ĐÚNG CHIỀU GIÚP BÉ XẢ HƠI NHANH! 👶💛\n\n💬 Massage bụng chữ I-L-U là bí kíp rất hay giúp đẩy khí thừa dọc theo khung đại tràng để bé xì hơi nhẹ bụng, nhưng mẹ nhớ vuốt đúng chiều nhé.\n\n✨ Mẹ xoa ấm hai tay, đặt nhẹ bên trái bụng bé vuốt chữ I xuống dưới, rồi vuốt chữ L ngược và chữ U ngược theo đúng chiều kim đồng hồ. Nhớ thực hiện khi bé vui vẻ, cách cữ bú ít nhất 45 phút.\n\n🌿 Kết hợp thêm vài nhịp đạp xe chân nhẹ nhàng mỗi ngày sau tắm sẽ giúp bụng con mềm êm và dễ chịu hơn rất nhiều đấy!\n\n#massagebung #massageilu #dayhoi #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Kỹ thuật chuẩn:", "text": "Mẹ xoa ấm hai bàn tay cùng chút dầu massage dịu nhẹ rồi vuốt bụng xuôi theo chiều kim đồng hồ theo thứ tự chữ I bên trái, chữ L ngược rồi chữ U ngược.", "hi": "vuốt bụng xuôi theo chiều kim đồng hồ", "color": "mint"},
+            {"tag": "Thời điểm vàng:", "text": "Thực hiện khoảng 3 đến 5 phút lúc bé vui vẻ sau tắm hoặc cách cữ bú hơn 45 phút, kết hợp đạp xe nhẹ giúp xử lý phần khí tích trong bụng cực êm.", "hi": "xử lý phần khí tích trong bụng", "color": "amber"},
+        ],
     },
     {
         "slug": "bai-tap-dap-xe-xa-hoi-cho-be-luc-nao-tot-nhat",
@@ -421,6 +469,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a happy Vietnamese mother holding her baby's little feet playfully as baby smiles brightly on a cozy floor mat near a sunny window, clean uncluttered ivory wall filling upper 38 percent of frame",
         "title_hashtag": "Tập đạp xe xả hơi cho bé lúc nào để không bị ọc sữa? #dapxe #dayhoi #mevabe #shorts",
         "fb_reels_caption": "BÀI TẬP ĐẠP XE XẢ HƠI CHO BÉ: TẬP LÚC NÀO ĐỂ KHÔNG BỊ ỌC SỮA? 🚲👶\n\n💬 Động tác đạp xe cực kỳ hữu ích giúp bé vừa vận động cơ chân vừa đẩy khí thừa ra ngoài nhanh, nhưng tập sai thời điểm lại khiến bé trớ ngược sữa.\n\n✨ Mẹ tuyệt đối tránh tập ngay sau khi con mới bú no; thời điểm lý tưởng nhất là trước cữ bú, lúc thay tã hoặc sau bú ít nhất 45 đến 60 phút.\n\n🌿 Mẹ cầm nhẹ cổ chân bé xoay tròn chậm rãi 10 đến 15 nhịp, gập nhẹ hai gối ép dịu về bụng vài giây kèm giọng nói vui vẻ để con vừa cười vừa xả hơi nhé.\n\n#baitapdapxe #xahoi #dayhoi #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Thời điểm tập chuẩn:", "text": "Tuyệt đối không tập đạp xe ngay sau khi bú vì sẽ ép bụng gây ọc sữa; thời điểm đẹp nhất là trước cữ bú hoặc cách cữ ăn hơn 45 phút lúc bé vui vẻ.", "hi": "trước cữ bú hoặc cách cữ ăn hơn 45 phút", "color": "mint"},
+            {"tag": "Cách thực hiện:", "text": "Nắm nhẹ cổ chân xoay chậm 10 đến 15 nhịp rồi gập nhẹ hai gối về bụng giúp xử lý phần khí tích trong bụng thật êm, dừng ngay nếu bé gồng cứng chân.", "hi": "xử lý phần khí tích trong bụng", "color": "cyan"},
+        ],
     },
     {
         "slug": "dau-hieu-be-da-bu-qua-no-me-khong-nen-ep-them",
@@ -449,6 +501,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a smiling relaxed Vietnamese mother gently burping her satisfied newborn by a bright nursery window, clean neutral warm beige wall occupying upper 38 percent of frame",
         "title_hashtag": "Đừng ép bé bú cố 20ml sữa cuối! 3 dấu hiệu con đã no #chobu #ocsua #mevabe #shorts",
         "fb_reels_caption": "ĐỪNG ÉP BÉ BÚ CỐ 20ML SỮA CUỐI: COI CHỪNG TRÀN DẠ DÀY ỌC CẢ CỮ! 🍼💛\n\n💬 Thấy bình sữa còn dư một chút mẹ nào cũng tiếc nên cố lắc bình dỗ con mút thêm vài ngụm, nhưng rất nhiều lần vừa bú cố xong là bé ọc sạch cả bình.\n\n✨ Trẻ sơ sinh biết tự điều chỉnh cảm giác no rất giỏi: khi con tự quay đầu, mím môi, chậm nhịp mút và hai bàn tay mở xòe thư giãn là bé đã đủ rồi.\n\n🌿 Chỉ cần bé có từ 6 tã ướt mỗi ngày và lên cân đều theo tháng là mẹ hoàn toàn yên tâm tôn trọng tín hiệu dừng của con nhé.\n\n#dauhieubeno #chobu #ocsua #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Dấu hiệu bé đã no:", "text": "Bé tự nhả ti, quay mặt đi, mím môi và hai bàn tay mở xòe thả lỏng; ép cố thêm 20ml sữa cuối rất dễ làm tràn dạ dày rồi ọc ngược ra cả cữ.", "hi": "ép cố thêm 20ml sữa cuối rất dễ làm tràn", "color": "pink"},
+            {"tag": "Cách biết con đủ sữa:", "text": "Chỉ cần bé đi từ 6 tã ướt nặng mỗi ngày, nước tiểu trong nhạt và tăng cân đều theo tháng tuổi là đã đủ; phần sữa dư mẹ hãy bỏ đi đừng tiếc nhé.", "hi": "từ 6 tã ướt nặng mỗi ngày", "color": "mint"},
+        ],
     },
     {
         "slug": "be-bu-chua-het-cu-da-doi-o-hoi-nhieu-lan",
@@ -477,6 +533,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "",
         "title_hashtag": "Bé cứ bú vài phút lại vặn người đòi vỗ ợ liên tục vì sao? #voohoi #dayhoi #comil #shorts",
         "fb_reels_caption": "BÉ CỨ BÚ VÀI PHÚT LẠI VẶN NGƯỜI ĐÒI VỖ Ợ LIÊN TỤC: DO ĐÂU MẸ NHỈ? 🍼🫧\n\n💬 Có mẹ chia sẻ mỗi cữ sữa của con phải dừng lên dựng xuống vỗ ợ đến 3, 4 lần mới bú hết nổi, vừa lâu vừa làm bé mệt.\n\n💡 Hiện tượng này báo hiệu bé đang nuốt không khí quá nhanh do khớp ngậm hở, size núm ti chưa chuẩn hoặc trong dạ dày vẫn còn tồn nhiều bọt khí từ cữ trước khiến bụng nhanh căng tức.\n\n💧 Mẹ hãy kiểm tra lại núm ti, cho bé bú sớm trước khi quá đói và kết hợp sản phẩm Comil chứa thành phần Simethicone cùng men Saccharomyces boulardii để làm xẹp bọt khí giúp cữ bú êm liền mạch hơn nhé.\n\n#comil #voohoi #dayhoi #chobu #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Bé cứ mút vài phút lại vặn mình đòi ợ là do đang nuốt khí rất nhanh ngay đầu cữ, hoặc lượng bọt khí từ cữ trước vẫn còn tồn đọng trong bụng.", "hi": "bọt khí từ cữ trước vẫn còn tồn đọng", "color": "pink"},
+            {"tag": "Giải pháp:", "text": "Mẹ kiểm tra lại size núm ti và khớp ngậm kín hơi, cho bú sớm trước khi bé quá đói mút gấp, kết hợp dùng Comil xử lý phần khí tích tồn dư trong bụng.", "hi": "dùng Comil xử lý phần khí tích tồn dư", "color": "mint"},
+        ],
     },
     {
         "slug": "cach-be-be-so-sinh-dung-khong-ep-bung-sau-bu",
@@ -505,6 +565,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a calm Vietnamese mother holding her newborn upright in a relaxed comfortable chest-to-chest hold near a bright window, uncluttered warm beige wall filling upper 38 percent of vertical frame",
         "title_hashtag": "Lỗi bế bé sau bú vô tình ép dạ dày gây ọc sữa: mẹ sửa ngay #becon #ocsua #mevabe #shorts",
         "fb_reels_caption": "LỖI BẾ BÉ SAU BÚ VÔ TÌNH ÉP DẠ DÀY GÂY ỌC SỮA: MẸ CHECK NGAY! 🤱💡\n\n💬 Rất nhiều bố mẹ cẩn thận bế vác con sau khi bú nhưng bé vẫn trớ ướt vai, hóa ra chỉ vì vị trí đặt người bé hơi thấp khiến xương vai đè đúng vào chiếc bụng đang căng.\n\n✨ Bế tay đỡ tì ngang bụng hoặc để người con gập cong hình chữ C ngay sau ăn đều làm tăng áp lực lên dạ dày non nớt.\n\n🌿 Chuẩn nhất là mẹ nâng cao hơn một chút để phần ngực và cằm bé tựa lên vai mình, một tay đỡ chắc phần mông giúp trục lưng thẳng và vùng bụng hoàn toàn thả lỏng trong 15 đến 20 phút nhé.\n\n#cachbecon #voohoi #ocsua #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Tư thế dễ làm trớ:", "text": "Bế cắp nách, đặt tay đỡ tì ngang bụng, để xương vai mẹ đè đúng dạ dày hoặc bế cong gập người chữ C ngay sau ăn đều ép sữa bật ngược lên cổ.", "hi": "đè đúng dạ dày hoặc bế cong gập người", "color": "pink"},
+            {"tag": "Cách bế đúng:", "text": "Nâng cao sao cho ngực bé tựa vai mẹ để bụng thoáng hoàn toàn, đỡ chắc mông lưng cổ và giữ thẳng trục lưng 15 đến 20 phút xử lý khí tích bụng.", "hi": "ngực bé tựa vai mẹ để bụng thoáng", "color": "mint"},
+        ],
     },
     {
         "slug": "sua-dau-nhieu-lactose-gay-soi-bung-be-bu-me",
@@ -533,6 +597,10 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm bright outdoor morning daylight photograph of a happy Vietnamese mother walking peacefully in a sunlit green park cuddling her content baby, soft green foliage bokeh filling upper 40 percent of vertical frame",
         "title_hashtag": "Đổi bên ti sớm làm bé bú toàn sữa đầu dễ sôi bụng đầy hơi #suame #dayhoi #mevabe #shorts",
         "fb_reels_caption": "ĐỔI BÊN TI SỚM LÀM BÉ BÚ TOÀN SỮA ĐẦU DỄ SÔI BỤNG ĐẦY HƠI! 🤱💧\n\n💬 Nhiều mẹ có thói quen cho bé ti mỗi bên 5 phút rồi vội chuyển bên kia cho đều, nhưng lại thấy con hay sôi bụng, xì hơi nhiều và đi phân lỏng hơi xanh.\n\n💡 Lớp sữa đầu trong hơn và chứa nhiều đường Lactose; nếu bé bú toàn sữa đầu mà chưa kịp xuống lớp sữa sau giàu chất béo, sữa di chuyển nhanh xuống ruột dễ lên men sinh nhiều bọt khí.\n\n🌿 Mẹ hãy cho con bú cạn mềm một bên ngực rồi mới đổi bên, nếu ngực quá căng có thể vắt bớt chút sữa đầu để bé nhận trọn sữa sau giàu béo và êm bụng nhé.\n\n#suadausuasau #suame #dayhoi #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Đổi bên ngực quá sớm khiến bé uống nhiều sữa đầu trong giàu đường Lactose ít chất béo; đường dư chảy xuống ruột nhanh dễ lên men sinh đầy hơi, phân bọt xanh.", "hi": "sữa đầu trong giàu đường Lactose", "color": "cyan"},
+            {"tag": "Cách cho bú chuẩn:", "text": "Cho bé bú trọn một bên đến khi mềm ngực rồi mới đổi bên để đủ sữa sau giàu béo, và nhớ chủ động xử lý phần khí tích trong bụng sau cữ bú nhé.", "hi": "bú trọn một bên đến khi mềm ngực", "color": "mint"},
+        ],
     },
     {
         "slug": "sau-bu-be-van-vua-nam-vua-ho-hung-hang",
@@ -561,5 +629,9 @@ IDEAS_P3_VO_O_HOI = [
         "s2_photo_prompt": "Candid 35mm overhead flatlay daylight photograph of clean folded sage-green baby muslin cloths, sterile tiny saline vials and soft baby bib on bright pale linen surface, open clean minimal upper 40 percent of frame",
         "title_hashtag": "Bé không sốt mà sau bú cứ ho húng hắng, khò khè là bị sao? #khokhe #ocsua #mevabe #shorts",
         "fb_reels_caption": "BÉ KHÔNG SỐT MÀ SAU BÚ CỨ HO HÚNG HẮNG, KHÒ KHÈ: DO ĐÂU MẸ NHỈ? 👶💬\n\n💬 Thấy con không sổ mũi, không sốt nhưng cứ bú xong nằm xuống là húng hắng ho nhẹ và nghe khò khè ở cổ, nhiều mẹ vội lo con có vấn đề đường hô hấp.\n\n💡 Một nguyên nhân rất hay bị bỏ qua là phần khí tích trong bụng đẩy nhẹ dịch sữa trào ngược lên chạm vùng hầu họng, gây kích ứng phản xạ ho và tạo tiếng khò khè vướng sữa.\n\n🌿 Mẹ nhớ chủ động xử lý khí tích trong bụng, vỗ ợ kỹ, giữ bé thẳng lưng 20 phút sau bú, vệ sinh mũi nhẹ bằng nước muối sinh lý 0,9% và đưa con đi khám ngay nếu bé sốt hoặc thở nhanh mệt nhé.\n\n#khokhe #traonguoc #ocsua #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân dễ bỏ sót:", "text": "Không sốt không cảm nhưng sau bú nằm xuống hay ho húng hắng, khò khè ở cổ rất dễ do phần khí tích trong bụng đẩy nhẹ dịch sữa dội lên kích ứng họng.", "hi": "phần khí tích trong bụng đẩy nhẹ dịch sữa", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Mẹ chủ động xử lý khí tích trong bụng, giữ bé thẳng lưng 20 phút sau bú, vệ sinh mũi bằng nước muối sinh lý 0,9% và đi khám nếu bé sốt hoặc thở mệt.", "hi": "xử lý khí tích trong bụng", "color": "mint"},
+        ],
     },
 ]

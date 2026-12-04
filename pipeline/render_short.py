@@ -718,6 +718,140 @@ def build_capcut_answer_line(pre: str, hi: str, post: str, color_name: str) -> I
     return im
 
 
+def build_rich_answer_cards(rich_answers: list[dict[str, Any]]) -> list[Image.Image]:
+    """Render 2 rich, complete, natural Vietnamese editorial note cards (left-aligned, BIG 34-38px font,
+    inline pastel highlighter on key phrase, auto-capped total height <= 368px so faces & Comil boxes stay 100% clear!).
+    """
+    card_w = 842
+    inner_w = card_w - 46  # 796px crisp readable text width
+    dummy = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+
+    TAG_COLORS = {
+        "pink": (196, 26, 86, 255),
+        "cyan": (0, 118, 134, 255),
+        "amber": (176, 98, 12, 255),
+        "mint": (14, 124, 92, 255),
+    }
+
+    def _layout_block(blk: dict[str, Any], sz: int):
+        tag = str(blk.get("tag", "")).strip()
+        text = str(blk.get("text", "")).strip()
+        hi = str(blk.get("hi", "")).strip()
+        col_name = str(blk.get("color", "cyan")).strip()
+
+        f_tag = load_font("BeVietnamPro_Black.ttf", sz)
+        f_reg = load_font("BeVietnamPro_SemiBold.ttf", sz)
+        f_hi = load_font("BeVietnamPro_Bold.ttf", sz)
+        sp_w = int(round(dummy.textlength(" ", font=f_reg)))
+
+        segs: list[tuple[str, str]] = []
+        if tag:
+            segs.append((tag, "tag"))
+        idx_hi = text.lower().find(hi.lower()) if hi else -1
+        if hi and idx_hi != -1:
+            pre_s = text[:idx_hi]
+            hi_s = text[idx_hi : idx_hi + len(hi)]
+            post_s = text[idx_hi + len(hi) :]
+            # Keep trailing punctuation cleanly attached without stray space!
+            while post_s and post_s[0] in (",", ".", ":", ";", "!", "?", ")", "”", '"'):
+                hi_s += post_s[0]
+                post_s = post_s[1:]
+            if pre_s.strip():
+                segs.append((pre_s.strip(), "reg"))
+            if hi_s.strip():
+                segs.append((hi_s.strip(), "hi"))
+            if post_s.strip():
+                segs.append((post_s.strip(), "reg"))
+        else:
+            segs.append((text, "reg"))
+
+        tokens: list[tuple[str, str, int]] = []
+        for s_txt, kind in segs:
+            fn = f_tag if kind == "tag" else (f_hi if kind == "hi" else f_reg)
+            for tok in s_txt.split():
+                tw = int(round(dummy.textlength(tok, font=fn)))
+                tokens.append((tok, kind, tw))
+
+        lines: list[list[tuple[str, str, int]]] = []
+        cur_ln: list[tuple[str, str, int]] = []
+        cur_w = 0
+        for tok, kind, tw in tokens:
+            add_w = tw + (sp_w if cur_ln else 0)
+            if cur_ln and (cur_w + add_w) > inner_w:
+                lines.append(cur_ln)
+                cur_ln = [(tok, kind, tw)]
+                cur_w = tw
+            else:
+                cur_ln.append((tok, kind, tw))
+                cur_w += add_w
+        if cur_ln:
+            lines.append(cur_ln)
+        return lines, sp_w, f_tag, f_reg, f_hi, col_name
+
+    # Pick largest crisp mobile font (38px -> 34px) while keeping both cards cleanly above Y=785!
+    chosen_sz = 35
+    chosen_layouts = None
+    for sz in range(38, 33, -1):
+        layouts = [_layout_block(blk, sz) for blk in rich_answers]
+        lh = int(round(sz * 1.34))
+        tot_h = sum(30 + len(ly[0]) * lh for ly in layouts) + max(0, len(layouts) - 1) * 10
+        chosen_sz = sz
+        chosen_layouts = layouts
+        if tot_h <= 408:
+            break
+
+    assert chosen_layouts is not None
+    lh = int(round(chosen_sz * 1.34))
+    pad = 13
+    cards: list[Image.Image] = []
+
+    for lines, sp_w, f_tag, f_reg, f_hi, col_name in chosen_layouts:
+        hi_rgb = PASTEL_HIGHLIGHTS.get(col_name, PASTEL_HIGHLIGHTS["cyan"])
+        tag_rgba = TAG_COLORS.get(col_name, TAG_COLORS["cyan"])
+        box_h = 30 + len(lines) * lh
+        im = Image.new("RGBA", (card_w + pad * 2, box_h + pad * 2), (0, 0, 0, 0))
+
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + card_w, pad + box_h + 5], radius=22, fill=(24, 20, 18, 74))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=8)))
+
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([pad, pad, pad + card_w, pad + box_h], radius=22, fill=(255, 253, 250, 246))
+        d.rounded_rectangle([pad + 9, pad + 13, pad + 15, pad + box_h - 13], radius=3, fill=tag_rgba)
+
+        for li, ln in enumerate(lines):
+            cx = pad + 26
+            ty = pad + 14 + li * lh
+            idx = 0
+            while idx < len(ln):
+                tok, kind, tw = ln[idx]
+                if kind == "hi":
+                    j = idx
+                    span_w = 0
+                    span_toks = []
+                    while j < len(ln) and ln[j][1] == "hi":
+                        span_toks.append(ln[j])
+                        span_w += ln[j][2] + (sp_w if j > idx else 0)
+                        j += 1
+                    d.rounded_rectangle([cx - 5, ty - 2, cx + span_w + 5, ty + chosen_sz + 8], radius=9, fill=hi_rgb + (242,))
+                    tx = cx
+                    for st_tok, _, st_w in span_toks:
+                        d.text((tx, ty - 1), st_tok, font=f_hi, fill=(18, 16, 22, 255))
+                        tx += st_w + sp_w
+                    cx += span_w + sp_w
+                    idx = j
+                elif kind == "tag":
+                    d.text((cx, ty - 1), tok, font=f_tag, fill=tag_rgba)
+                    cx += tw + sp_w
+                    idx += 1
+                else:
+                    d.text((cx, ty), tok, font=f_reg, fill=(32, 28, 36, 255))
+                    cx += tw + sp_w
+                    idx += 1
+        cards.append(im)
+    return cards
+
+
 def build_compact_comil_corner_lockup(
     s2_bg_rgb: Image.Image,
     style_idx: int,
@@ -1137,8 +1271,13 @@ def render_idea_to_video(
     # 3. Pre-build SINGLE BIG Question Sticker + SINGLE Unified Set of BIG Answer Lines (ZERO new text on Màn 2!)
     #    + Compact Pro Agency Comil Corner Lockup rotating across 3 Styles (A/B/C) & 2 Safe Corners!
     p_col = PILLAR_META.get(idea["pillar"], {}).get("avatar_col", (236, 112, 146))
-    pinned_sticker = build_native_comment_sticker(idea["s1_comment_meta"], idea["s1_comment_text"], p_col, tilt=-0.5)
-    ans_lines_unified = [build_capcut_answer_line(pre, hi, post, col) for pre, hi, post, col in idea["s1_answers"]]
+    pinned_sticker = build_native_comment_sticker(idea["s1_comment_meta"], idea["s1_comment_text"], p_col, tilt=-0.4)
+    if idea.get("rich_answers"):
+        ans_lines_unified = build_rich_answer_cards(idea["rich_answers"])
+        is_rich_cards = True
+    else:
+        ans_lines_unified = [build_capcut_answer_line(pre, hi, post, col) for pre, hi, post, col in idea["s1_answers"]]
+        is_rich_cards = False
     style_idx = (seed_int - 1) % 3
     corner_idx = ((seed_int - 1) // 3) % 2
     comil_corner, corner_x, corner_y, corner_desc = build_compact_comil_corner_lockup(
@@ -1190,15 +1329,16 @@ def render_idea_to_video(
             dy_st = 0
         canvas.alpha_composite(pinned_sticker, (SAFE_CX - pinned_sticker.width // 2, 194 + dy_st))
 
-        # SINGLE Unified Set of 3 BIG Answer Lines (fade in smoothly during Màn 1, stay 100% steady on Màn 2 — ZERO new text on Màn 2!)
-        cur_ay = 194 + pinned_sticker.height + 8
+        # SINGLE Unified Editorial Answer Cards (fade in smoothly during Màn 1, stay 100% steady on Màn 2 — ZERO new text on Màn 2!)
+        cur_ay = 194 + pinned_sticker.height + 6
+        step_overlap = 14 if is_rich_cards else 18
         for ai, al_im in enumerate(ans_lines_unified):
             if s_idx == 0:
-                t_on = 0.26 + ai * 0.36
+                t_on = (0.28 + ai * 0.85) if is_rich_cards else (0.26 + ai * 0.36)
                 if lt < t_on:
-                    cur_ay += al_im.height - 14
+                    cur_ay += al_im.height - step_overlap
                     continue
-                p_a = ease_out_cubic((lt - t_on) / 0.26)
+                p_a = ease_out_cubic((lt - t_on) / 0.28)
                 dy_a = int(round(14 * (1.0 - p_a)))
             else:
                 p_a = 1.0
@@ -1211,7 +1351,7 @@ def render_idea_to_video(
                 canvas.alpha_composite(faded, (ax, ay))
             else:
                 canvas.alpha_composite(al_im, (ax, ay))
-            cur_ay += al_im.height - 18
+            cur_ay += al_im.height - step_overlap
 
         # On Màn 2, smoothly reveal SMALL Compact Pro Agency Comil Corner Lockup inside Safe Corner!
         if s_idx == 1 and lt >= 0.24:

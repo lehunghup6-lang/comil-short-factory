@@ -29,6 +29,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "",
         "title_hashtag": "Bé bú mãi không hết 50ml: coi chừng no giả do đầy hơi! #biengbu #dayhoi #comil #shorts",
         "fb_reels_caption": "BÉ BÚ MÃI KHÔNG HẾT 50ML: KHÔNG PHẢI LƯỜI BÚ MÀ LÀ NO GIẢ DO ĐẦY HƠI! 🍼🫧\n\n💬 Rất nhiều mẹ stress nặng khi thấy con rõ ràng đã cách cữ 3 tiếng nhưng chỉ mút được vài chục ml là ngoảnh mặt đẩy bình ra.\n\n💡 Trước khi nghĩ con biếng bú sinh lý, mẹ hãy sờ thử bụng bé: khi bọt khí chiếm đầy bên trong dạ dày nhỏ bé, con sẽ có cảm giác no giả căng tức nên không thể nạp thêm sữa.\n\n💧 Mẹ đừng ép bú làm con sợ bình, hãy massage bụng nhẹ và kết hợp sản phẩm Comil chứa thành phần Simethicone phá bọt khí cùng men Saccharomyces boulardii để trả lại không gian bụng thoáng giúp bé ti ngon hơn nhé.\n\n#comil #nogia #biengbu #dayhoi #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Nhiều bé đến giờ đói nhưng chỉ mút vài chục ml rồi đẩy bình không phải biếng ăn, mà do phần khí tích chiếm gần hết chỗ dạ dày gây no giả.", "hi": "phần khí tích chiếm gần hết chỗ dạ dày", "color": "pink"},
+            {"tag": "Giải pháp:", "text": "Mẹ tuyệt đối không ép bú kẻo bé sợ bình; hãy vỗ ợ kỹ và kết hợp dùng Comil phá bọt khí để xử lý phần khí tích, trả lại chỗ cho sữa.", "hi": "Comil phá bọt khí", "color": "mint"},
+        ],
     },
     {
         "slug": "tre-sinh-mo-de-day-hoi-soi-bung-hon-sinh-thuong",
@@ -57,6 +61,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "",
         "title_hashtag": "Tại sao trẻ sinh mổ thường hay đầy hơi, sôi bụng hơn? #tresinhmo #dayhoi #comil #shorts",
         "fb_reels_caption": "TẠI SAO TRẺ SINH MỔ THƯỜNG HAY ĐẦY HƠI, SÔI BỤNG HƠN SINH THƯỜNG? 👶🌿\n\n💬 Rất nhiều mẹ sinh mổ để ý thấy bụng con khá nhạy cảm, dễ bị sôi bụng, đầy hơi và hay trớ hơn các bé sinh thường.\n\n💡 Khi chào đời qua đường sinh tự nhiên, bé được nhận sớm lớp lợi khuẩn quý giá từ mẹ; còn bé sinh mổ có hệ vi sinh đường ruột khởi đầu chậm ổn định hơn nên sữa dễ lên men sinh hơi.\n\n💧 Mẹ hãy ưu tiên nuôi con bằng sữa mẹ, áp dụng da kề da và kết hợp sản phẩm Comil chứa men vi sinh Saccharomyces boulardii cùng thành phần Simethicone giúp cân bằng hệ tiêu hóa và làm xẹp bọt khí cho bé nhé.\n\n#comil #tresinhmo #dayhoi #menvisinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Bé sinh mổ thường nhận ít lợi khuẩn tự nhiên ban đầu nên hệ vi sinh hoàn thiện chậm hơn, sữa dễ lên men tạo nhiều khí tích làm sôi bụng và trớ.", "hi": "nhận ít lợi khuẩn tự nhiên ban đầu", "color": "cyan"},
+            {"tag": "Giải pháp hỗ trợ:", "text": "Mẹ ưu tiên sữa mẹ, ấp da kề da sớm và có thể kết hợp dùng Comil bổ sung nấm men S. boulardii cùng Simethicone xử lý khí tích giúp bụng bé êm.", "hi": "dùng Comil bổ sung nấm men S. boulardii", "color": "pink"},
+        ],
     },
     {
         "slug": "be-uong-khang-sinh-bi-di-ngoai-chuong-bung",
@@ -85,6 +93,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "",
         "title_hashtag": "Bé uống kháng sinh bị đi ngoài lỏng, đầy hơi: chọn đúng men! #khangsinh #menvisinh #comil #shorts",
         "fb_reels_caption": "BÉ UỐNG KHÁNG SINH BỊ XÌ XOẸT, CHƯỚNG BỤNG: CHỌN ĐÚNG LOẠI MEN MẸ NHÉ! 👶💧\n\n💬 Mỗi đợt con ho sốt phải dùng kháng sinh, bụng bé rất dễ bị chướng hơi và đi ngoài xì xoẹt vì kháng sinh vô tình làm suy giảm cả lợi khuẩn đường ruột.\n\n💡 Nhiều loại men vi sinh dạng vi khuẩn thông thường cũng dễ bị kháng sinh ảnh hưởng. Điểm ưu việt của sản phẩm Comil là chứa chủng nấm men Saccharomyces boulardii bền vững trước kháng sinh, có thể dùng song song rất tiện lợi.\n\n🌿 Kết hợp thêm thành phần Simethicone giúp xử lý phần khí tích trong bụng, Comil hỗ trợ bé êm bụng và ổn định phân nhanh hơn trong đợt ốm đấy mẹ nhé.\n\n#comil #khangsinh #menvisinh #tieuhoa #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Kháng sinh thường làm yếu luôn cả lợi khuẩn đường ruột gây xì xoẹt, phân chua và chướng hơi; nhiều loại men vi khuẩn thường cũng dễ bị kháng sinh ảnh hưởng.", "hi": "làm yếu luôn cả lợi khuẩn đường ruột", "color": "pink"},
+            {"tag": "Giải pháp phù hợp:", "text": "Mẹ chọn Comil chứa nấm men S. boulardii bền vững dùng cùng lúc kháng sinh được, cộng thêm Simethicone giúp xử lý phần khí tích chướng bụng rất êm.", "hi": "Comil chứa nấm men S. boulardii", "color": "mint"},
+        ],
     },
     {
         "slug": "be-ran-do-mat-nhung-phan-van-mem-phai-tao-bon",
@@ -169,6 +181,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm overhead flatlay daylight photograph of neat soft cotton diapers, sage-green muslin cloths and gentle baby care essentials arranged tidily on pale linen, clean airy upper 40 percent of frame",
         "title_hashtag": "Phân bé nổi nhiều bọt li ti kèm mùi chua: báo hiệu điều gì? #phansuibot #tieuhoa #mevabe #shorts",
         "fb_reels_caption": "MỞ BỈM THẤY PHÂN BÉ NỔI BỌT LI TI KÈM MÙI CHUA: BÁO HIỆU ĐIỀU GÌ? 👶🔍\n\n💬 Một ngày mở bỉm thấy phân con lỏng hơn, có nhiều bọt khí nhỏ và mùi chua rõ rệt là dấu hiệu đường ruột đang lên men lượng đường sữa chưa tiêu hóa hết.\n\n💡 Tình trạng này hay gặp khi bé bú quá nhiều lớp sữa đầu giàu Lactose, hệ vi sinh bị mất cân bằng nhẹ hoặc bất dung nạp Lactose thoáng qua.\n\n🌿 Mẹ nhớ cho bé bú cạn từng bên ngực để đủ sữa sau giàu béo, giữ vùng da bỉm khô thoáng chống hăm và đưa con đi khám nhi nếu bé đi phân tóe nước nhiều lần nhé.\n\n#phansuibot #roiloantieuhoa #tieuhoa #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Phân nhiều bọt và mùi chua báo hiệu đường sữa đang lên men sinh nhiều khí trong ruột, hay gặp khi bé bú nhiều sữa đầu ít chất béo.", "hi": "lên men sinh nhiều khí", "color": "pink"},
+            {"tag": "Mẹ nên làm:", "text": "Cho bé bú cạn từng bên ngực để nhận đủ sữa sau giàu béo, kết hợp xử lý khí tích trong bụng và đi khám nếu bé đi tóe nước nhiều lần.", "hi": "bú cạn từng bên ngực", "color": "mint"},
+        ],
     },
     {
         "slug": "bung-soi-ung-uc-xi-hoi-to-mui-chua-khi-dang-bu",
@@ -197,6 +213,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm crisp daylight photograph of a warm young Vietnamese mother sitting on a modern cool-gray sofa softly smiling while comforting her relaxed newborn baby, uncluttered clean white wall filling upper 40 percent of frame",
         "title_hashtag": "Bụng bé sôi ùng ục khi bú kèm xì hơi chua: vì sao vậy mẹ? #soibung #dayhoi #mevabe #shorts",
         "fb_reels_caption": "BỤNG BÉ SÔI ÙNG ỤC KHI BÚ KÈM XÌ HƠI CHUA: TÍN HIỆU MẸ CẦN BIẾT! 👶💡\n\n💬 Đặt tay lên bụng con lúc đang ti mà nghe rõ tiếng sôi ùng ục như suối chảy kèm bé đánh rắm mùi chua khiến nhiều mẹ lo bụng con bị lạnh.\n\n✨ Âm thanh đó thực ra xuất hiện khi dòng sữa mới chảy xuống gặp lượng bọt khí còn ứ đọng từ cữ trước do sữa tiêu hóa chậm và lên men trong đường ruột còn non yếu.\n\n🌿 Mẹ hãy giữ khoảng cách cữ bú đều đặn, kiểm tra khớp ngậm sâu kín hơi, vỗ ợ kỹ và massage bụng ấm theo chiều kim đồng hồ mỗi ngày cho con nhé.\n\n#soibung #dayhoi #xihoi #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Tiếng sôi ọc ọc là sữa mới hòa cùng lượng khí đang ứ trong ruột; mùi chua báo sữa cữ trước tiêu chậm và lên men sinh thêm nhiều hơi.", "hi": "sữa mới hòa cùng lượng khí đang ứ", "color": "cyan"},
+            {"tag": "Cách xử lý:", "text": "Mẹ giãn cữ bú hợp lý, chỉnh khớp ngậm kín hơi và chủ động xử lý phần khí tích trong bụng bằng vỗ ợ kỹ, massage bụng ấm mỗi ngày.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "be-3-4-ngay-chua-di-ngoai-phan-van-mem",
@@ -225,6 +245,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a relaxed Vietnamese mother gently massaging her smiling baby's tummy gently on a clean nursery mat near morning window sunlight, uncluttered ivory wall in upper 38 percent of vertical frame",
         "title_hashtag": "Bé bú mẹ 4–5 ngày chưa đi ngoài có phải táo bón? #gianruotsinhly #taobon #mevabe #shorts",
         "fb_reels_caption": "BÉ BÚ MẸ 4 ĐẾN 5 NGÀY CHƯA ĐI NGOÀI: CÓ PHẢI TÁO BÓN KHÔNG MẸ? 👶🌿\n\n💬 Thấy con mấy ngày liền không thấy phân trong bỉm, cả nhà ai cũng sốt ruột muốn mua ống thụt về bơm ngay cho bé.\n\n✨ Với trẻ bú mẹ hoàn toàn trên 6 tuần tuổi, hiện tượng giãn ruột sinh lý rất hay gặp: sữa mẹ hấp thu gần hết nên bé có thể 5 đến 7 ngày mới đi ngoài một lần. Miễn là con vẫn bú ngủ ngoan, bụng mềm và lúc đi phân vẫn sệt mềm thì hoàn toàn bình thường.\n\n💡 Mẹ chỉ cần massage bụng chiều kim đồng hồ kết hợp tập đạp xe, tránh tự ý dùng ống thụt kích thích cho bé nhé.\n\n#gianruotsinhly #taobon #chamsocbesosinh #mevabe #tieuhoa #reels",
+        "rich_answers": [
+            {"tag": "Thực tế:", "text": "Bé bú mẹ trên 6 tuần rất hay giãn ruột sinh lý; sữa mẹ hấp thu gần hết nên 5 đến 7 ngày mới đi, miễn phân ra mềm sệt là bình thường.", "hi": "giãn ruột sinh lý", "color": "mint"},
+            {"tag": "Mẹ nên làm:", "text": "Massage bụng nhẹ chiều kim đồng hồ kết hợp tập đạp xe giúp nhu động ruột đều hơn, tuyệt đối không tự ý dùng ống thụt kích thích bé.", "hi": "không tự ý dùng ống thụt", "color": "amber"},
+        ],
     },
     {
         "slug": "thut-hau-mon-nhieu-co-hai-cho-tre-so-sinh",
@@ -253,6 +277,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm warm daylight photograph of a gentle Vietnamese mother smiling while bathing or preparing a warm bath towel for her happy baby in a bright sunlit nursery, clean beige plaster wall filling upper 38 percent of frame",
         "title_hashtag": "Lạm dụng ống thụt cho trẻ sơ sinh hại ra sao? Mẹ lưu ý! #taobon #chamsocbe #mevabe #shorts",
         "fb_reels_caption": "LẠM DỤNG ỐNG THỤT CHO TRẺ SƠ SINH HẠI RA SAO? MẸ LƯU Ý NGAY! 👶💡\n\n💬 Thấy con 2 đến 3 ngày chưa đi tiêu, nhiều gia đình vội dùng tăm bông chấm mật ong hoặc bơm ống thụt để bé đi ra ngay cho yên tâm.\n\n✨ Vùng da nhạy cảm của trẻ sơ sinh cực kỳ mỏng manh, dùng ống thụt nhiều dễ làm tổn thương và khiến bé mất dần phản xạ tự rặn tự nhiên. Đặc biệt, trẻ dưới 1 tuổi tuyệt đối không nên dùng mật ong.\n\n🌿 Mẹ hãy kiểm tra xem sữa có pha quá đặc không, tăng cường massage bụng, đạp xe và hỏi ý kiến bác sĩ nhi nếu bé thực sự đi phân khô cứng nhé.\n\n#taobon #chamsocbesosinh #mevabe #tieuhoa #reels",
+        "rich_answers": [
+            {"tag": "Rủi ro cần tránh:", "text": "Thường xuyên bơm ống thụt dễ làm tổn hại vùng da nhạy cảm và khiến bé lệ thuộc, mất phản xạ tự đi ngoài; còn mật ong cần tránh dưới 1 tuổi.", "hi": "mất phản xạ tự đi ngoài", "color": "pink"},
+            {"tag": "Mẹ nên làm:", "text": "Kiểm tra lại cách pha sữa có bị đặc không, tăng cường massage bụng ấm, tập đạp xe mỗi ngày và hỏi bác sĩ nhi nếu phân bé thực sự khô cứng.", "hi": "massage bụng ấm, tập đạp xe mỗi ngày", "color": "mint"},
+        ],
     },
     {
         "slug": "be-moi-tap-dam-sua-cong-thuc-bi-day-hoi",
@@ -281,6 +309,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm overhead flatlay photograph of a neat glass baby milk bottle, soft sage-green muslin burp cloth and wooden baby spoon on clean pale linen, spacious open upper 40 percent of frame",
         "title_hashtag": "Tập dặm thêm sữa công thức làm bé đầy hơi, ọc sữa: cách xử lý #suacongthuc #dayhoi #mevabe #shorts",
         "fb_reels_caption": "MỚI TẬP DẶM SỮA CÔNG THỨC LÀM BÉ ĐẦY HƠI, ỌC SỮA: CHUYỂN SAO CHO ÊM? 🍼💡\n\n💬 Chuẩn bị đi làm lại nên mẹ tập dặm thêm 1 đến 2 cữ sữa công thức, nhưng mới uống mấy hôm bụng con đã căng tròn, đánh rắm nhiều và dễ trớ.\n\n✨ Đạm trong sữa công thức tiêu hóa chậm hơn sữa mẹ, kết hợp bé mới tập ngậm bình dễ nuốt thêm khí khiến dạ dày nhất thời bị quá tải.\n\n🌿 Mẹ hãy tăng dần lượng sữa mới thật chậm trong 5 đến 7 ngày, pha chuẩn nhiệt độ và xoay tròn bình tránh tạo bọt, tuyệt đối không pha bột sữa trực tiếp vào sữa mẹ nhé.\n\n#damsuacongthuc #suacongthuc #dayhoi #ocsua #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Đạm sữa công thức lưu trong dạ dày lâu hơn sữa mẹ nên ruột bé chưa quen dễ lên men sinh hơi, cộng thêm việc mới tập bình dễ nuốt thêm khí.", "hi": "ruột bé chưa quen dễ lên men sinh hơi", "color": "amber"},
+            {"tag": "Cách khắc phục:", "text": "Mẹ tăng lượng sữa dặm từ từ trong 5 đến 7 ngày, xoay tròn bình tránh sủi bọt và chủ động xử lý phần khí tích trong bụng sau mỗi cữ bú.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "be-an-dam-di-phan-song-lon-con-thuc-an",
@@ -309,6 +341,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm bright airy daylight photograph of a happy 7-month-old Vietnamese baby sitting cheerfully on a pastel mint playroom mat smiling brightly, clean uncluttered pale mint-white wall occupying upper 40 percent of frame",
         "title_hashtag": "Bé ăn dặm đi phân sống lợn cợn rau củ: có phải bụng yếu? #andam #phansong #mevabe #shorts",
         "fb_reels_caption": "BÉ ĂN DẶM ĐI PHÂN SỐNG LỢN CỢN THỨC ĂN: BỤNG YẾU HAY BÌNH THƯỜNG? 🥕👶\n\n💬 Vừa bắt đầu ăn dặm vài tuần, thấy bỉm con còn nguyên mảnh rau hay hạt thức ăn lợn cợn làm mẹ lo hệ tiêu hóa của bé có vấn đề.\n\n💡 Thời gian đầu bé chưa nhai nhuyễn và đường ruột đang tập làm quen với chất xơ nên thấy ít rau củ trong phân là khá bình thường nếu bé vẫn chơi ngoan và lên cân đều.\n\n🌿 Mẹ nhớ nấu chín mềm, rây mịn phù hợp độ tuổi, tăng độ thô từ từ và không vội nạp quá nhiều đạm ngay những tuần đầu tập ăn dặm nhé.\n\n#andam #phansong #tieuhoa #chamsocbe #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Khi nào bình thường:", "text": "Giai đoạn mới tập ăn dặm bé chưa nhai kỹ nên thấy chút rau củ trong phân là hay gặp; nhưng nếu kèm đầy hơi, phân lỏng chua là ruột đang loạn khuẩn.", "hi": "kèm đầy hơi, phân lỏng chua", "color": "pink"},
+            {"tag": "Mẹ điều chỉnh:", "text": "Nấu chín mềm, rây mịn và tăng độ thô từ từ theo khả năng nhai của con, không ép ăn nhiều đạm béo tuần đầu và đi khám nếu đi lỏng kéo dài.", "hi": "tăng độ thô từ từ", "color": "mint"},
+        ],
     },
     {
         "slug": "co-nen-cho-tre-duoi-6-thang-uong-nuoc-loc-trang-mieng",
@@ -337,6 +373,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm overhead minimalist flatlay daylight photograph of sterile infant oral gauze pads, tiny saline vials and folded sage-green muslin cloths on pale linen, airy uncluttered upper 40 percent of vertical frame",
         "title_hashtag": "Có nên cho trẻ dưới 6 tháng uống nước lọc tráng miệng không? #chamsocbe #tresosinh #mevabe #shorts",
         "fb_reels_caption": "CÓ NÊN CHO TRẺ DƯỚI 6 THÁNG UỐNG NƯỚC LỌC TRÁNG MIỆNG KHÔNG? 💧👶\n\n💬 Ông bà thường thương cháu sợ khát hoặc sợ tưa lưỡi nên hay đút vài thìa nước lọc sau mỗi cữ bú.\n\n✨ Theo khuyến cáo của Tổ chức Y tế Thế giới (WHO), trẻ dưới 6 tháng không cần uống thêm nước lọc vì hơn 85% thành phần của sữa đã là nước. Uống thêm nước dễ làm đầy chiếc dạ dày nhỏ khiến bé bú ít sữa đi và gây quá tải cho cơ thể non nớt của bé.\n\n🌿 Muốn giữ sạch miệng cho con, mẹ chỉ cần dùng gạc rơ lưỡi thấm nước muối sinh lý vệ sinh nhẹ nhàng là chuẩn nhất nhé.\n\n#tresosinh #chamsocbesosinh #uongnuoc #roluoi #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Khuyến cáo WHO:", "text": "Trẻ dưới 6 tháng không cần uống thêm nước lọc vì hơn 85 phần trăm sữa đã là nước; uống thêm nước dễ làm đầy bụng, giảm lượng sữa bú mỗi ngày.", "hi": "không cần uống thêm nước lọc", "color": "pink"},
+            {"tag": "Cách vệ sinh miệng:", "text": "Nếu bé khát mẹ chỉ cần cho bú thêm sữa, còn làm sạch lưỡi thì dùng gạc mềm thấm nước muối sinh lý 0,9%; đủ 6 tháng ăn dặm mới tập nhấp nước.", "hi": "gạc mềm thấm nước muối sinh lý", "color": "mint"},
+        ],
     },
     {
         "slug": "meo-nho-chanh-mat-ong-vao-mieng-tre-duoi-1-tuoi",
@@ -365,6 +405,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a cheerful healthy Vietnamese baby smiling playfully in mother's lap beside a sunny apartment window, clean bright pastel cream wall filling upper 38 percent of frame",
         "title_hashtag": "Tuyệt đối không dùng mật ong hay chanh cho trẻ dưới 1 tuổi! #antoanchobe #roluoi #mevabe #shorts",
         "fb_reels_caption": "MẬT ONG & CHANH CHO TRẺ DƯỚI 1 TUỔI: MẸ TUYỆT ĐỐI KHÔNG LÀM THEO! 🍋👶\n\n💬 Các mẹo truyền miệng như chấm mật ong rơ lưỡi hay nhỏ vài giọt nước chanh vẫn xuất hiện khá nhiều, nhưng lại tiềm ẩn rủi ro lớn cho trẻ nhỏ.\n\n✨ Mật ong tự nhiên có thể mang vi sinh không an toàn cho hệ tiêu hóa chưa hoàn thiện của trẻ dưới 12 tháng tuổi; còn vị chua gắt trong nước chanh dễ làm kích ứng rát niêm mạc miệng và dạ dày bé.\n\n🌿 Mẹ chỉ cần vệ sinh miệng hằng ngày bằng gạc mềm thấm nước muối sinh lý 0,9% và hỏi bác sĩ nhi nếu bé bị tưa lưỡi dày nhé.\n\n#antoanchobe #matong #roluoi #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Vì sao phải tránh:", "text": "Mật ong có nguy cơ chứa vi sinh không an toàn cho hệ tiêu hóa trẻ dưới 12 tháng tuổi, còn nước chanh quá chua dễ làm rát niêm mạc miệng và dạ dày bé.", "hi": "không an toàn cho hệ tiêu hóa trẻ dưới 12 tháng", "color": "pink"},
+            {"tag": "Cách làm đúng:", "text": "Mẹ chỉ vệ sinh miệng cho con hằng ngày bằng gạc mềm thấm nước muối sinh lý 0,9%, và hỏi bác sĩ nhi nếu thấy tưa lưỡi bám dày khó lau nhé.", "hi": "nước muối sinh lý 0,9%", "color": "mint"},
+        ],
     },
     {
         "slug": "phan-biet-bat-dung-nap-lactose-va-day-hoi-sinh-ly",
@@ -393,6 +437,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm bright daylight photograph of a calm Vietnamese mother holding her smiling healthy baby by a sunlit white apartment balcony window, clean airy pale wall filling upper 40 percent of vertical frame",
         "title_hashtag": "Phân biệt đầy hơi thường và bất dung nạp Lactose ở trẻ nhỏ #lactose #dayhoi #mevabe #shorts",
         "fb_reels_caption": "PHÂN BIỆT ĐẦY HƠI SINH LÝ VÀ BẤT DUNG NẠP LACTOSE ĐỂ KHÔNG ĐỔI SỮA OAN! 🔍👶\n\n💬 Thấy con hay sôi bụng, xì hơi nhiều là nhiều mẹ vội kết luận bé bị bất dung nạp Lactose và lập tức mua sữa không đường về đổi.\n\n💡 Với đầy hơi sinh lý thông thường, bụng bé căng khí nhưng phân vẫn vàng mềm, bé lên cân đều. Còn bất dung nạp Lactose thường kèm đi phân tóe nước nhiều bọt chua, vùng da đóng bỉm hăm đỏ rát và tăng cân chậm.\n\n🌿 Mẹ đừng tự cắt sữa hay đổi sữa Free Lactose khi chưa xác định rõ; nếu thấy dấu hiệu nghi ngờ hãy cho bé đi khám nhi kiểm tra chính xác nhé.\n\n#batdungnaplactose #dayhoi #tieuhoa #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Cách phân biệt:", "text": "Đầy hơi thông thường bụng căng khí nhưng phân vẫn vàng đẹp, bé lên cân đều; còn bất dung nạp Lactose bé đi phân lỏng nhiều bọt chua, vùng bỉm hăm đỏ.", "hi": "phân lỏng nhiều bọt chua", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Với đầy hơi thường mẹ tập trung xử lý phần khí tích trong bụng; nếu nghi bất dung nạp hãy đi khám bác sĩ xét nghiệm phân, không tự cắt sữa đột ngột.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "men-tieu-hoa-enzyme-khac-gi-men-vi-sinh",
@@ -421,6 +469,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm bright white kitchen daylight photograph of a careful young Vietnamese mother reading baby nutrition notes neatly beside a sunlit white counter, clean bright white wall filling upper 40 percent of vertical frame",
         "title_hashtag": "Men tiêu hóa và men vi sinh khác nhau hoàn toàn! Đừng mua nhầm #menvisinh #tieuhoa #mevabe #shorts",
         "fb_reels_caption": "MEN TIÊU HÓA VÀ MEN VI SINH KHÁC NHAU HOÀN TOÀN: ĐỪNG MUA NHẦM MẸ ƠI! 💡👶\n\n💬 Không ít mẹ ra hiệu bảo mua men tiêu hóa cho bé sơ sinh uống mỗi ngày cho đỡ đầy bụng, mà không biết hai loại men này hoàn toàn khác nhau.\n\n✨ Men tiêu hóa chứa các enzyme phân giải thức ăn, chỉ dùng ngắn ngày theo chỉ định bác sĩ để tránh làm cơ thể bé giảm tiết enzyme tự nhiên. Còn men vi sinh là lợi khuẩn sống giúp cân bằng và nuôi dưỡng hệ tiêu hóa khỏe bền.\n\n🌿 Mẹ nhớ đọc kỹ nhãn thành phần trước khi mua và hỏi Dược sĩ hoặc bác sĩ nhi để chọn đúng loại bé thực sự cần nhé.\n\n#menvisinh #mentieuhoa #tieuhoa #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Phân biệt rõ:", "text": "Men tiêu hóa là Enzyme phân giải thức ăn, không tự ý dùng dài ngày kẻo ruột bé lười tự tiết men; còn men vi sinh là lợi khuẩn sống giúp đường ruột tự khỏe.", "hi": "men vi sinh là lợi khuẩn sống", "color": "mint"},
+            {"tag": "Lưu ý mẹ nhớ:", "text": "Men tiêu hóa chỉ dùng ngắn ngày khi có chỉ định của bác sĩ nhi; mẹ luôn đọc kỹ bảng thành phần để không mua nhầm hay dùng thay thế tùy tiện nhé.", "hi": "đọc kỹ bảng thành phần", "color": "amber"},
+        ],
     },
     {
         "slug": "xi-hoi-suot-ngay-sao-bung-van-cang-va-oc-sua",
@@ -449,6 +501,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm bright natural daylight photograph of a smiling Vietnamese mother gently supporting her relaxed baby on a soft pastel mint playroom mat, uncluttered clean pale wall filling upper 40 percent of frame",
         "title_hashtag": "Bé xì hơi suốt ngày sao bụng vẫn căng và hay ọc sữa? #xihoi #dayhoi #mevabe #shorts",
         "fb_reels_caption": "BÉ XÌ HƠI SUỐT NGÀY SAO BỤNG VẪN CĂNG VÀ HAY ỌC SỮA? 💭🍼\n\n💬 Thấy con đánh rắm liên tục cả ngày, mẹ tưởng thế là hết sạch hơi rồi, nhưng bụng bé vẫn căng tròn và cứ bú xong lại trớ.\n\n💡 Xì hơi chỉ giải phóng phần khí đã đi xuống đoạn đại tràng phía dưới. Trong khi đó, chùm bọt khí mới nuốt vào hoặc mới lên men vẫn đang kẹt căng ngay tại dạ dày phía trên, liên tục đẩy sữa trào ngược.\n\n🌿 Mẹ cần chỉnh lại khớp ngậm hoặc size núm bình để giảm nguồn khí nuốt vào, kết hợp vỗ ợ kỹ giữa và cuối cữ cùng bài tập đạp xe đều mỗi ngày nhé.\n\n#xihoi #dayhoi #ocsua #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Xì hơi chỉ đẩy được lượng khí ở đoạn ruột bên dưới thoát ra, trong khi phần khí tích kẹt ở dạ dày phía trên vẫn đang đè ép đẩy sữa trào lên.", "hi": "phần khí tích kẹt ở dạ dày phía trên", "color": "pink"},
+            {"tag": "Cách xử lý đủ hai đầu:", "text": "Mẹ kiểm tra lại khớp ngậm và núm bình để giảm nuốt khí mới, vỗ ợ kỹ giữa lẫn cuối cữ xử lý khí trên, kết hợp đạp xe massage trước bữa ăn nhé.", "hi": "vỗ ợ kỹ giữa lẫn cuối cữ", "color": "mint"},
+        ],
     },
     {
         "slug": "me-an-hai-san-bap-cai-con-bu-co-bi-day-hoi",
@@ -477,6 +533,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm refreshing outdoor daylight photograph of a healthy smiling Vietnamese mother strolling gently with her happy baby in a sunny leafy green park, airy bright sky and blurred leaves occupying upper 40 percent of frame",
         "title_hashtag": "Mẹ ăn bắp cải, hải sản có làm con bú bị đầy hơi không? #suame #dayhoi #mevabe #shorts",
         "fb_reels_caption": "MẸ ĂN HẢI SẢN, BẮP CẢI CÓ LÀM CON BÚ BỊ ĐẦY HƠI KHÔNG? 🥬🦐\n\n💬 Rất nhiều mẹ ở cữ phải kiêng đủ loại rau cải, hải sản vì sợ qua sữa làm con đầy hơi đau bụng.\n\n💡 Thực tế, chất xơ sinh hơi trong rau bắp cải nằm ở ruột mẹ chứ không đi trực tiếp sang dòng sữa. Chỉ một số ít bé có cơ địa nhạy cảm nhẹ với protein lạ như hải sản hay đạm sữa bò; còn phần lớn cơn đầy hơi vẫn đến từ việc nuốt khí khi bú.\n\n🌿 Mẹ cứ ăn chín uống sạch đa dạng cho đủ chất, chỉ cần ghi chú theo dõi 24 đến 48 giờ và chỉ tạm ngưng món nào nếu lặp lại 2 đến 3 lần đều gây khó chịu cho con nhé.\n\n#mesausinh #suame #dayhoi #dinhduongmesausinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Sự thật y khoa:", "text": "Chất xơ sinh hơi từ rau bắp cải, súp lơ không đi thẳng qua sữa mẹ; phần lớn tình trạng đầy hơi ở bé vẫn bắt nguồn từ việc bé nuốt khí trong lúc bú.", "hi": "không đi thẳng qua sữa mẹ", "color": "mint"},
+            {"tag": "Mẹ nên làm:", "text": "Đừng kiêng khem sạch mọi loại rau khiến mẹ thiếu chất; hãy ghi chú món ăn nếu nghi bé nhạy đạm lạ và tập trung xử lý phần khí tích trong bụng bé nhé.", "hi": "xử lý phần khí tích trong bụng", "color": "amber"},
+        ],
     },
     {
         "slug": "sau-om-day-be-bieng-bu-chuong-bung-do-dau",
@@ -505,6 +565,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm bright modern daylight photograph of a tender Vietnamese mother cradling her recovering smiling 6-month-old baby gently on a clean light-gray sofa beside morning window light, clean white wall in upper 40 percent of vertical frame",
         "title_hashtag": "Bé vừa khỏi ốm lại chướng bụng, lười bú: cách chăm phục hồi #biengbu #tieuhoa #mevabe #shorts",
         "fb_reels_caption": "CON VỪA KHỎI ỐM LẠI CHƯỚNG BỤNG, LƯỜI BÚ: MẸ CHĂM SAO CHO CON NHANH LẠI SỨC? 👶🌿\n\n💬 Sau mỗi đợt ho sốt hay dùng kháng sinh, dù bé đã cắt sốt nhưng mẹ vẫn thấy bụng con lình xình chướng hơi và bú ít hơn hẳn trước.\n\n💡 Nguyên nhân là hệ vi sinh và niêm mạc đường ruột vừa trải qua đợt suy giảm mạnh, khiến tốc độ tiêu hóa sữa chậm lại, dễ sinh khí căng bụng làm con chưa thấy đói.\n\n🌿 Mẹ đừng sốt ruột ép ăn dồn, hãy chia nhỏ nhiều cữ lỏng ấm dễ tiêu, tăng cường ôm ấp nghỉ ngơi để đường ruột bé có 1 đến 2 tuần tự phục hồi và ăn ngon trở lại nhé.\n\n#sauom #biengbu #tieuhoa #chamsocbe #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Sau đợt ốm hệ vi sinh đường ruột bị suy giảm khiến bụng chậm tiêu, tích nhiều hơi chướng căng làm bé có cảm giác no giả nên biếng bú kéo dài.", "hi": "bụng chậm tiêu, tích nhiều hơi chướng căng", "color": "pink"},
+            {"tag": "Cách phục hồi:", "text": "Mẹ chia nhỏ bữa ấm dễ tiêu, không ép ăn dồn gây sợ bình và chủ động xử lý phần khí tích trong bụng; khi bụng êm dịu lại con sẽ tự đòi bú khỏe hơn.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "70-phan-tram-mien-dich-nam-o-duong-ruot-be",
@@ -533,6 +597,10 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a loving Vietnamese mother washing her hands gently with warm water before happily picking up her smiling newborn from a wooden crib, clean warm ivory wall in upper 38 percent of vertical frame",
         "title_hashtag": "70% miễn dịch nằm ở đường ruột: 3 cách nuôi bụng bé khỏe #miendich #tieuhoa #mevabe #shorts",
         "fb_reels_caption": "70% MIỄN DỊCH NẰM Ở ĐƯỜNG RUỘT: BỤNG KHỎE THÌ CON ÍT ỐM VẶT! 🌿👶\n\n💬 Muốn con cứng cáp ít ốm vặt mỗi mùa giao mùa, nhiều mẹ tìm đủ loại bổ sung tăng đề kháng mà quên mất gốc rễ lớn nhất nằm ngay tại đường ruột của bé.\n\n✨ Khoảng 70% tế bào miễn dịch cơ thể cư trú dọc theo niêm mạc ruột. Một hệ vi sinh cân bằng không chỉ giúp con tiêu hóa sữa êm, hấp thu tốt dưỡng chất mà còn tạo lá chắn bảo vệ tự nhiên vững chắc.\n\n💡 Mẹ hãy ưu tiên nuôi con sữa mẹ, giữ vệ sinh tay sạch sẽ và chỉ dùng kháng sinh khi thực sự có chỉ định của bác sĩ nhé.\n\n#miendich #duongruotkhoe #chamsocbe #mevabe #tieuhoa #reels",
+        "rich_answers": [
+            {"tag": "Sự thật thú vị:", "text": "Khoảng 70 phần trăm tế bào miễn dịch nằm tập trung tại đường ruột; hệ lợi khuẩn khỏe mạnh sẽ tạo hàng rào chắn tự nhiên giúp bé hấp thu tốt và ít ốm vặt.", "hi": "70 phần trăm tế bào miễn dịch", "color": "mint"},
+            {"tag": "Cách bảo vệ ruột bé:", "text": "Duy trì sữa mẹ giàu kháng thể càng lâu càng tốt, không tự ý lạm dụng kháng sinh khi chưa có chỉ định và luôn giữ vệ sinh tay sạch trước khi chăm con.", "hi": "không tự ý lạm dụng kháng sinh", "color": "amber"},
+        ],
     },
     {
         "slug": "phan-hoa-ca-hoa-cai-va-phan-xanh-khi-nao-binh-thuong",
@@ -561,5 +629,9 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "s2_photo_prompt": "Candid 35mm natural daylight photograph of a young Vietnamese mother holding a small notebook happily jotting down baby milestones beside a sunlit nursery window, clean neutral warm beige wall occupying upper 38 percent of frame",
         "title_hashtag": "Phân hoa cà hoa cải hay xanh rêu ở trẻ sơ sinh: khi nào ổn? #phanbe #tieuhoa #mevabe #shorts",
         "fb_reels_caption": "PHÂN HOA CÀ HOA CẢI HAY XANH RÊU Ở TRẺ SƠ SINH: ĐỌC VỊ NHANH MẸ NHÉ! 👶🔍\n\n💬 Mở bỉm ra thấy màu phân thay đổi chút xíu là mẹ tập đầu đã giật mình lo con bị rối loạn tiêu hóa.\n\n✨ Mẹ yên tâm nhé: phân vàng có hạt lợn cợn như hoa cà hoa cải là chuẩn đẹp ở trẻ bú mẹ; còn phân xanh rêu sệt thường gặp khi bé uống sữa công thức giàu sắt hoặc bú nhiều sữa đầu.\n\n🌿 Mẹ chỉ cần đưa bé đi khám sớm nếu thấy phân trắng bạc như đất sét, phân đen lạ sau tuần đầu hoặc màu sắc bất thường kèm bé mệt sốt nhé.\n\n#phanbesosinh #hoacahoacai #tieuhoa #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Khi nào bình thường:", "text": "Phân vàng có hạt hoa cà hoa cải là chuẩn đẹp ở bé bú mẹ; phân xanh rêu hay gặp khi bé dùng sữa giàu sắt hoặc bú nhiều sữa đầu ít béo hơn bình thường.", "hi": "hoa cà hoa cải là chuẩn đẹp", "color": "mint"},
+            {"tag": "Dấu hiệu cần khám:", "text": "Mẹ đưa bé đi khám nhi sớm nếu thấy phân trắng bạc như đất sét, phân đen lạ sau tuần đầu hoặc màu sắc bất thường kèm bé đi tóe nước nhiều lần, mệt sốt.", "hi": "phân trắng bạc như đất sét, phân đen lạ", "color": "pink"},
+        ],
     },
 ]

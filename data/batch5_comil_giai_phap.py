@@ -85,6 +85,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "Dùng Comil chung đợt kháng sinh có cần canh cách 2 tiếng? #khangsinh #menvisinh #comil #shorts",
         "fb_reels_caption": "DÙNG COMIL CÙNG ĐỢT KHÁNG SINH CÓ CẦN CANH CÁCH 2 TIẾNG KHÔNG? 🌿👶\n\n💬 Mỗi khi con ốm phải dùng kháng sinh, mẹ vừa mệt vừa hay quên canh giờ cách 2 tiếng để uống men vi sinh.\n\n💡 Với các loại men dạng vi khuẩn thông thường, kháng sinh dễ làm suy giảm luôn cả lợi khuẩn. Riêng sản phẩm Comil chứa chủng nấm men Saccharomyces boulardii có ưu thế tự nhiên bền vững trước kháng sinh nên mẹ hoàn toàn có thể cho bé dùng cùng thời điểm.\n\n💧 Kết hợp thêm thành phần Simethicone giảm đầy hơi chướng bụng, Comil giúp mẹ chăm con mùa ốm nhàn hơn và bảo vệ đường ruột bé tốt hơn nhé.\n\n#comil #khangsinh #saccharomycesboulardii #menvisinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Thực tế:", "text": "Men vi khuẩn thường dễ bị kháng sinh làm yếu nên phải uống cách 2 tiếng; riêng Comil chứa nấm men S. boulardii bền vững trước kháng sinh.", "hi": "nấm men S. boulardii bền vững", "color": "pink"},
+            {"tag": "Mẹ yên tâm:", "text": "Bé có thể dùng Comil cùng lúc với đợt kháng sinh để vừa ổn định đường ruột, vừa nhờ Simethicone xử lý khí tích chướng bụng êm dịu.", "hi": "dùng Comil cùng lúc với đợt kháng sinh", "color": "mint"},
+        ],
     },
     {
         "slug": "co-duoc-nho-comil-vao-binh-sua-nong-cho-be-uong-khong",
@@ -113,6 +117,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "Có nên nhỏ Comil vào bình sữa không? Lưu ý giữ trọn men sống! #cachdungcomil #comil #mevabe #shorts",
         "fb_reels_caption": "CÓ NÊN NHỎ COMIL VÀO BÌNH SỮA CHO BÉ UỐNG LUÔN KHÔNG? MẸ LƯU Ý NHÉ! 🍼💧\n\n💬 Cho tiện nên nhiều mẹ hay hỏi có thể nhỏ thẳng sản phẩm Comil vào bình sữa ấm để bé bú cùng lúc hay không.\n\n💡 Mẹ tuyệt đối không nên pha vào bình sữa nhé! Thứ nhất, nhiệt độ sữa ấm có thể làm giảm hoạt lực của lợi khuẩn sống Saccharomyces boulardii; thứ hai, nếu bé bú không hết bình sẽ không nhận đủ liều cần thiết.\n\n🌿 Chuẩn và gọn nhất là mẹ lắc kỹ lọ rồi dùng ống nhỏ giọt cho bé uống trực tiếp hoặc nhỏ ra thìa nhỏ với chút nước nguội để giữ trọn hiệu quả nhé.\n\n#comil #cachdungcomil #menvisinh #dayhoi #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Lưu ý quan trọng:", "text": "Mẹ không nên nhỏ Comil vào bình sữa đang ấm nóng vì nhiệt độ cao làm giảm hoạt lực men sống, chưa kể bé bú không hết sẽ bị thiếu liều.", "hi": "không nên nhỏ Comil vào bình sữa đang ấm nóng", "color": "pink"},
+            {"tag": "Cách dùng chuẩn:", "text": "Mẹ lắc đều lọ trước mỗi lần dùng rồi hút ống nhỏ giọt, cho bé uống trực tiếp ra thìa sạch hoặc cùng một thìa nước nguội nhé.", "hi": "cho bé uống trực tiếp ra thìa sạch", "color": "mint"},
+        ],
     },
     {
         "slug": "sao-comil-tach-rieng-goi-bot-men-va-chai-dung-dich",
@@ -141,6 +149,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "Vì sao Comil tách riêng gói men bột, khi dùng mới pha? #comil #menvisinh #mevabe #shorts",
         "fb_reels_caption": "TẠI SAO COMIL TÁCH RIÊNG GÓI MEN BỘT, KHI DÙNG MỚI PHA VÀO CHAI? 🔬💧\n\n💬 Lần đầu mở hộp sản phẩm Comil, nhiều mẹ thấy có riêng một gói bột men nhỏ bên cạnh chai dung dịch nên thắc mắc sao hãng không trộn sẵn luôn cho tiện.\n\n✨ Đó chính là thiết kế thông minh giúp bảo vệ tối đa lợi khuẩn sống Saccharomyces boulardii ở dạng đông khô, tránh bị giảm hoạt lực khi ngâm lâu trong môi trường ẩm trước lúc đến tay bé.\n\n🌿 Khi bắt đầu dùng, mẹ chỉ cần đổ gói bột vào chai, đậy nắp lắc đều là sẵn sàng sử dụng cho bé trọn vẹn độ tươi của lợi khuẩn nhé.\n\n#comil #menvisinh #saccharomycesboulardii #chamsocbe #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Lý do tách riêng:", "text": "Lợi khuẩn sống rất nhạy cảm với độ ẩm nếu ngâm sẵn lâu ngày, nên gói bột men đông khô được đóng tách riêng để giữ lợi khuẩn ngủ đông khỏe.", "hi": "gói bột men đông khô được đóng tách riêng", "color": "cyan"},
+            {"tag": "Cách pha chuẩn:", "text": "Khi bắt đầu dùng Comil, mẹ đổ trọn gói bột vào chai dung dịch, lắc kỹ đều tay để kích hoạt men tươi giữ trọn chất lượng cho bé.", "hi": "đổ trọn gói bột vào chai dung dịch", "color": "mint"},
+        ],
     },
     {
         "slug": "nen-cho-be-dung-comil-truoc-hay-sau-cu-bu",
@@ -169,6 +181,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "Nên cho bé dùng Comil trước hay sau cữ bú để bụng êm? #cachdungcomil #comil #mevabe #shorts",
         "fb_reels_caption": "NÊN CHO BÉ DÙNG COMIL TRƯỚC HAY SAU CỮ BÚ THÌ ÊM BỤNG HƠN? 🍼💧\n\n💬 Nhiều mẹ mới mua sản phẩm Comil về băn khoăn không rõ nên cho bé uống lúc bụng đói trước ăn hay ngay sau cữ sữa.\n\n💡 Theo hướng dẫn sử dụng, mẹ nên cho bé dùng sau khi ăn để thành phần Simethicone tiếp xúc trực tiếp và làm xẹp nhanh lớp bọt khí vừa hình thành trong dạ dày, đồng thời nấm men Saccharomyces boulardii ổn định đường ruột êm ái.\n\n🌿 Mẹ nhớ lắc đều lọ trước mỗi lần lấy bằng ống nhỏ giọt, không pha vào sữa nóng và cho bé uống trực tiếp theo đúng liều độ tuổi nhé.\n\n#comil #cachdungcomil #dayhoi #ocsua #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Thời điểm chuẩn:", "text": "Mẹ nên cho bé dùng Comil ngay sau cữ bú (hoặc theo đúng tờ hướng dẫn), vì lúc này Simethicone gặp phần khí tích mới sinh sẽ phá xẹp rất nhanh.", "hi": "dùng Comil ngay sau cữ bú", "color": "mint"},
+            {"tag": "Lưu ý khi dùng:", "text": "Nhớ lắc kỹ lọ trước mỗi lần hút ống nhỏ giọt cho đúng liều, không pha vào nước nóng và rửa sạch, để ráo ống nhỏ giọt sau khi dùng mẹ nhé.", "hi": "lắc kỹ lọ trước mỗi lần hút", "color": "cyan"},
+        ],
     },
     {
         "slug": "dung-comil-bao-lau-thi-bung-be-bat-dau-em-hon",
@@ -197,6 +213,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "Dùng Comil bao lâu thì bụng bé bắt đầu êm, bớt đầy hơi? #comil #dayhoi #ocsua #shorts",
         "fb_reels_caption": "DÙNG COMIL BAO LÂU THÌ BỤNG BÉ BẮT ĐẦU ÊM VÀ BỚT ĐẦY HƠI? 🌿👶\n\n💬 Khi thấy con ọc sữa đầy hơi, mẹ nào cũng mong bé nhanh dễ chịu nhưng cần hiểu rõ hai tầng tác dụng khoa học để đồng hành kiên nhẫn.\n\n💡 Thành phần Simethicone tác động vật lý tại dạ dày giúp hỗ trợ làm xẹp bọt khí khá nhanh ngay trong những ngày đầu; còn men vi sinh Saccharomyces boulardii cần thời gian vài ngày đến vài tuần để ổn định hệ vi sinh đường ruột, tùy thuộc cơ địa mỗi bé.\n\n💧 Mẹ nhớ duy trì đều đặn kết hợp vỗ ợ kỹ và chỉnh cữ bú hợp lý để con sớm êm bụng hơn nhé.\n\n#comil #dayhoi #ocsua #menvisinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Cơ chế tác động:", "text": "Thành phần Simethicone trong Comil giúp phá bọt, xử lý phần khí tích trong bụng khá nhanh; còn men S. boulardii cần vài ngày đến vài tuần củng cố ruột.", "hi": "xử lý phần khí tích trong bụng khá nhanh", "color": "cyan"},
+            {"tag": "Để đạt hiệu quả êm:", "text": "Mẹ cho bé dùng Comil đều đặn đúng liều (tùy cơ địa từng bé), không bỏ dở sau 1 đến 2 ngày và kết hợp vỗ ợ kỹ, chỉnh tư thế bú chuẩn nhé.", "hi": "dùng Comil đều đặn đúng liều", "color": "mint"},
+        ],
     },
     {
         "slug": "bao-quan-lo-comil-sau-khi-pha-va-han-dung-sau-mo-nap",
@@ -225,6 +245,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "Bảo quản lọ Comil sau khi pha gói men thế nào cho chuẩn? #baoquancomil #comil #mevabe #shorts",
         "fb_reels_caption": "BẢO QUẢN LỌ COMIL SAU KHI PHA GÓI MEN THẾ NÀO CHO CHUẨN? 🧴💡\n\n💬 Vì sản phẩm Comil có chứa lợi khuẩn sống Saccharomyces boulardii nên khâu bảo quản sau khi pha đóng vai trò rất quan trọng để giữ nguyên chất lượng.\n\n✨ Ngay khi đổ gói bột men vào chai, mẹ hãy ghi lại ngày mở nắp lên vỏ hộp, bảo quản nơi khô mát tránh ánh nắng trực tiếp và sử dụng trong thời hạn khuyến cáo trên tờ hướng dẫn (thường trong vòng 14 ngày sau pha).\n\n🌿 Nhớ đậy kín nắp ngay sau khi lấy, tránh để đầu ống nhỏ giọt chạm trực tiếp vào miệng bé để giữ vệ sinh tuyệt đối nhé.\n\n#comil #baoquancomil #cachdungcomil #mevabe #chamsocbe #reels",
+        "rich_answers": [
+            {"tag": "Cách bảo quản chuẩn:", "text": "Ngay khi pha gói bột men vào chai Comil, mẹ ghi rõ ngày mở nắp lên thân hộp và bảo quản nơi khô mát dưới 25 độ C hoặc ngăn mát tủ lạnh.", "hi": "khô mát dưới 25 độ C hoặc ngăn mát", "color": "cyan"},
+            {"tag": "Lưu ý sử dụng:", "text": "Nên dùng hết trong vòng 14 ngày sau khi pha theo hướng dẫn, tránh để gần máy hâm sữa hay nắng gắt và đậy kín nắp ngay sau khi lấy liều nhé.", "hi": "trong vòng 14 ngày sau khi pha", "color": "pink"},
+        ],
     },
     {
         "slug": "vi-sao-bot-khi-trong-sua-dai-hon-bot-nuoc-loc-gap-10-lan",
@@ -281,6 +305,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "Bé sinh non hay đầy hơi, ọc sữa: chăm tiêu hóa sao cho an toàn? #sinhon #dayhoi #comil #shorts",
         "fb_reels_caption": "BÉ SINH NON HAY ĐẦY HƠI, ỌC SỮA: CHĂM TIÊU HÓA SAO CHO AN TOÀN? 💛👶\n\n💬 Các em bé sinh non nhẹ cân thường có hệ tiêu hóa và van dạ dày còn non yếu hơn nên càng dễ bị đầy hơi, chướng bụng và nôn trớ.\n\n💡 Sản phẩm Comil kết hợp thành phần Simethicone tác động vật lý không hấp thu vào cơ thể cùng men vi sinh Saccharomyces boulardii vốn rất dịu nhẹ. Tuy vậy, với trẻ sinh non, mẹ vẫn nên trao đổi trực tiếp cùng bác sĩ nhi đang theo dõi để chỉnh liều chuẩn theo cân nặng của bé.\n\n🌿 Kết hợp chia nhỏ cữ bú và ấp da kề da Kangaroo mỗi ngày sẽ giúp con tăng cân vững vàng hơn mẹ nhé.\n\n#comil #tresinhnon #dayhoi #ocsua #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Đặc điểm bé sinh non:", "text": "Bé sinh non có van dạ dày và đường ruột còn non yếu hơn bé đủ tháng nên càng dễ tích khí, đầy hơi; Simethicone không hấp thu vào cơ thể nên rất dịu.", "hi": "không hấp thu vào cơ thể nên rất dịu", "color": "mint"},
+            {"tag": "Mẹ cần lưu ý:", "text": "Chia nhỏ cữ bú, ấp da kề da Kangaroo giữ ấm bụng và trao đổi cùng bác sĩ nhi đang theo dõi để dùng Comil đúng liều phù hợp cân nặng của con.", "hi": "dùng Comil đúng liều phù hợp cân nặng", "color": "pink"},
+        ],
     },
     {
         "slug": "be-dang-uong-d3k2-co-dung-chung-comil-duoc-khong",
@@ -309,6 +337,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "Bé đang uống D3K2 có dùng chung ngày với Comil được không? #d3k2 #comil #mevabe #shorts",
         "fb_reels_caption": "BÉ ĐANG UỐNG D3K2 CÓ DÙNG CHUNG NGÀY VỚI COMIL ĐƯỢC KHÔNG? ☀️💧\n\n💬 Trẻ sơ sinh sáng nào cũng có lịch bổ sung Vitamin D3K2 nên nhiều mẹ ngại dùng thêm sản phẩm Comil sợ bị tương tác hay quá tải cho con.\n\n✨ Mẹ yên tâm nhé: D3K2 hỗ trợ hấp thu canxi còn Comil chứa thành phần Simethicone phá bọt khí vật lý và men Saccharomyces boulardii hỗ trợ tiêu hóa, hai cơ chế hoàn toàn không xung đột nhau.\n\n🌿 Để tiện và dễ chịu nhất cho bé, mẹ chỉ cần cho bé uống D3K2 vào buổi sáng và tách riêng cữ dùng Comil vào bữa sau ăn (không trộn chung vào cùng một thìa) nhé.\n\n#comil #d3k2 #chamsocbesosinh #dayhoi #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Mẹ hoàn toàn yên tâm:", "text": "D3K2 bổ sung vi chất cho xương còn Comil hỗ trợ tiêu hóa và xử lý khí tích, hai sản phẩm này không xung đột nhau nên dùng chung trong ngày được.", "hi": "không xung đột nhau", "color": "mint"},
+            {"tag": "Cách chia lịch gọn:", "text": "Buổi sáng trước 11 giờ mẹ cho bé uống D3K2 sau bú, còn cữ trưa và tối sau bú thì dùng Comil — chỉ cần không nhỏ trộn chung cả hai vào một thìa nhé.", "hi": "không nhỏ trộn chung cả hai vào một thìa", "color": "pink"},
+        ],
     },
     {
         "slug": "be-da-do-oc-sua-co-nen-ngung-comil-ngay-hay-duy-tri",
@@ -337,6 +369,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "Thấy bé đã êm bụng, bớt trớ có nên ngưng Comil ngay không? #comil #ocsua #mevabe #shorts",
         "fb_reels_caption": "THẤY BÉ ĐÃ ÊM BỤNG, BỚT ỌC SỮA: CÓ NÊN NGƯNG COMIL NGAY KHÔNG? 🌿👶\n\n💬 Dùng sản phẩm Comil được vài ngày thấy bụng con mềm hẳn, xì hơi khỏe và ngủ ngon hơn nên nhiều mẹ muốn cất lọ đi dùng dần cho tiết kiệm.\n\n💡 Thành phần Simethicone giúp làm dịu tình trạng bọt khí khá sớm, nhưng lợi khuẩn Saccharomyces boulardii cần thêm thời gian dùng đều để bám ổn định và củng cố hệ vi sinh đường ruột. Hơn nữa lọ đã pha cũng có hạn mở nắp.\n\n💧 Mẹ nên cho bé dùng trọn đợt đã mở nắp kết hợp giữ nếp vỗ ợ tốt để bụng con vững vàng hẳn rồi mới ngưng nhé.\n\n#comil #ocsua #menvisinh #dayhoi #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Vì sao chưa nên ngưng vội:", "text": "Simethicone giúp xử lý phần khí tích giảm căng hơi khá nhanh sau vài ngày, nhưng hệ vi sinh đường ruột cần thêm thời gian để bám vững và ổn định hẳn.", "hi": "hệ vi sinh đường ruột cần thêm thời gian", "color": "amber"},
+            {"tag": "Lời khuyên cho mẹ:", "text": "Mẹ nên cho bé duy trì trọn đợt mở nắp của lọ Comil kết hợp vỗ ợ và tư thế bú chuẩn; khi thấy bụng con êm ổn định hẳn rồi hãy ngưng tự nhiên nhé.", "hi": "duy trì trọn đợt mở nắp của lọ Comil", "color": "mint"},
+        ],
     },
     {
         "slug": "quen-1-cu-comil-co-can-uong-bu-gap-doi-khong",
@@ -393,6 +429,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a joyful healthy Vietnamese baby clapping tiny hands playfully on a clean bright cotton bed while mother smiles fondly beside, clean pastel beige wall filling upper 38 percent of frame",
         "title_hashtag": "Nấm men Saccharomyces boulardii khác gì men vi khuẩn thường? #menvisinh #tieuhoa #mevabe #shorts",
         "fb_reels_caption": "NẤM MEN SACCHAROMYCES BOULARDII KHÁC GÌ MEN VI KHUẨN THÔNG THƯỜNG? 🔬🌿\n\n💬 Khi chọn men vi sinh cho con, nhiều mẹ thấy tên chủng Saccharomyces boulardii được bác sĩ nhi khoa nhắc tới rất nhiều nhưng chưa rõ điểm đặc biệt nằm ở đâu.\n\n✨ Khác với các chủng lợi khuẩn dạng vi khuẩn, đây là một chủng nấm men có lợi có khả năng chịu môi trường dạ dày rất tốt và đặc biệt không bị kháng sinh làm giảm tác dụng.\n\n💡 Nhờ ưu thế này, S. boulardii thường được ưu tiên khi bé uống kháng sinh, đi ngoài lỏng nhiều lần hoặc cần phục hồi nhanh đường ruột sau ốm mẹ nhé.\n\n#saccharomycesboulardii #menvisinh #tieuhoa #chamsocbe #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Điểm khác biệt:", "text": "Khác với men dạng vi khuẩn thông thường, S. boulardii là chủng nấm men có lợi rất bền trước dịch vị dạ dày và cả kháng sinh.", "hi": "chủng nấm men có lợi", "color": "cyan"},
+            {"tag": "Khi nào ưu tiên:", "text": "Rất phù hợp khi bé đang uống kháng sinh, đi ngoài phân lỏng hoặc cần phục hồi nhanh hệ tiêu hóa sau đợt ốm mệt mẹ nhé.", "hi": "phục hồi nhanh hệ tiêu hóa", "color": "mint"},
+        ],
     },
     {
         "slug": "cach-phan-biet-hang-chinh-hang-va-mua-an-toan-cho-be",
@@ -421,6 +461,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "3 bước kiểm tra Comil chính hãng tránh mua nhầm hàng trôi nổi #comil #chinhhang #mevabe #shorts",
         "fb_reels_caption": "3 BƯỚC KIỂM TRA SẢN PHẨM COMIL CHÍNH HÃNG AN TOÀN CHO BÉ! ✅🍼\n\n💬 Đồ dùng cho trẻ sơ sinh luôn phải đặt tiêu chí nguồn gốc rõ ràng lên hàng đầu để mẹ hoàn toàn an tâm khi con uống vào bụng.\n\n✨ Khi chọn mua sản phẩm Comil, mẹ nhớ kiểm tra đủ 3 điểm: hộp nguyên vẹn có tem niêm phong và tem phụ tiếng Việt ghi rõ đơn vị phân phối; số lô và hạn sử dụng in sắc nét; bên trong đủ chai dung dịch, gói bột men tách riêng cùng ống nhỏ giọt.\n\n🌿 Mẹ ưu tiên mua tại các điểm bán uy tín hoặc kênh phân phối chính hãng để luôn được Dược sĩ đồng hành hướng dẫn nhé.\n\n#comil #chinhhang #chamsocbesosinh #mevabe #tieuhoa #reels",
+        "rich_answers": [
+            {"tag": "3 điểm kiểm tra nhanh:", "text": "Hộp Comil chính hãng có tem phụ tiếng Việt, đơn vị phân phối rõ ràng, tem niêm phong nguyên vẹn cùng số lô và hạn sử dụng in sắc nét.", "hi": "tem niêm phong nguyên vẹn", "color": "mint"},
+            {"tag": "Đủ bộ bên trong:", "text": "Mở hộp luôn đủ 1 chai dung dịch, 1 gói bột men tách riêng, ống nhỏ giọt định liều và tờ hướng dẫn; mẹ nên chọn mua tại hệ thống uy tín chính hãng.", "hi": "1 chai dung dịch, 1 gói bột men tách riêng", "color": "pink"},
+        ],
     },
     {
         "slug": "khi-nao-tu-cham-tai-nha-khi-nao-can-dua-be-di-kham-ngay",
@@ -449,6 +493,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a cheerful healthy smiling Vietnamese newborn kicking happily in a bright clean nursery crib while mother smiles nearby, uncluttered warm beige wall occupying upper 38 percent of vertical frame",
         "title_hashtag": "Bé hay ọc sữa, đầy hơi: 5 dấu hiệu cần đưa đi khám bác sĩ ngay #ocsua #dauhieudo #mevabe #shorts",
         "fb_reels_caption": "BÉ HAY ĐẦY HƠI, ỌC SỮA: KHI NÀO CHĂM TẠI NHÀ, KHI NÀO CẦN ĐI KHÁM NGAY? 🩺👶\n\n💬 Hiểu rõ ranh giới giữa dấu hiệu sinh lý và bất thường giúp mẹ vừa đỡ hoang mang thái quá, vừa không bỏ lỡ thời điểm vàng thăm khám cho con.\n\n✨ Mẹ cần đưa bé đi khám bác sĩ ngay nếu thấy: bé dưới 3 tháng sốt từ 38 độ C, nôn vọt thành vòi liên tục, dịch trớ màu xanh vàng lạ, bụng căng cứng khó chịu, bỏ bú hoặc ít tã ướt.\n\n🌿 Ngược lại, nếu con vẫn tươi tỉnh, bú đều và lên cân tốt thì mẹ cứ bình tĩnh chăm sóc đúng cách tại nhà nhé.\n\n#chamsocbesosinh #ocsua #dayhoi #khamnhi #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Dấu hiệu cần khám:", "text": "Bé dưới 3 tháng sốt từ 38 độ, nôn vọt liên tục, dịch trớ xanh vàng bất thường, bụng căng cứng hoặc bỏ bú, ít tã ướt cần đi khám ngay.", "hi": "nôn vọt liên tục, dịch trớ xanh vàng", "color": "pink"},
+            {"tag": "Khi nào yên tâm:", "text": "Nếu bé vẫn tươi tỉnh, chơi ngoan, đi từ 6 tã ướt mỗi ngày và lên cân đều thì mẹ bình tĩnh chăm sóc, xử lý khí tích tại nhà nhé.", "hi": "tươi tỉnh, chơi ngoan, đi từ 6 tã ướt", "color": "mint"},
+        ],
     },
     {
         "slug": "be-ken-mui-kho-uong-siro-co-hop-tac-voi-comil-khong",
@@ -477,6 +525,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "",
         "title_hashtag": "Mẹo cho bé kén mùi uống nhỏ giọt nhẹ nhàng, không bị ọe nhè #chobeuong #comil #mevabe #shorts",
         "fb_reels_caption": "BÉ KÉN MÙI, HAY ỌE NHÈ: MẸO CHO UỐNG NHỎ GIỌT NHẸ NHÀNG KHÔNG SẶC! 🍓👶\n\n💬 Rất nhiều mẹ ngại cho con dùng thêm bất kỳ sản phẩm gì vì cứ đút thìa vào là bé nhăn mặt đẩy lưỡi nhè hết ra ngoài.\n\n💡 Với sản phẩm Comil, lượng dùng mỗi lần rất gọn bằng ống nhỏ giọt và có vị dâu dịu nhẹ nên đa số các bé khá hợp tác. Quan trọng nhất là mẹ hãy bế đầu bé cao 45 độ và nhỏ thật chậm vào mặt trong khóe má thay vì bắn thẳng vào giữa lưỡi.\n\n🌿 Tuyệt đối không bóp mũi hay ép lúc con đang khóc để mỗi lần chăm bụng đều thật vui vẻ nhẹ nhàng nhé.\n\n#comil #meochobeuong #chamsocbesosinh #dayhoi #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Dễ hợp tác cho bé:", "text": "Comil có hương dâu dịu nhẹ tự nhiên không bị hắc nồng, kết hợp ống nhỏ giọt chia liều gọn nên ngay cả các bé kén mùi cũng thường hợp tác rất tốt.", "hi": "hương dâu dịu nhẹ tự nhiên", "color": "pink"},
+            {"tag": "Mẹo cho bé uống êm:", "text": "Mẹ bế đầu bé cao 45 độ, nhỏ từng ít thật chậm vào bên khóe má trong (tránh xịt thẳng sâu lưỡi gây ọe) và giữ giọng nói vui vẻ, tuyệt đối không bóp mũi ép bé.", "hi": "nhỏ từng ít thật chậm vào bên khóe má trong", "color": "mint"},
+        ],
     },
     {
         "slug": "dung-giam-stress-khi-thay-con-hay-oc-sua-loi-nhan-gui-me",
@@ -505,6 +557,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "Candid 35mm refreshing outdoor morning daylight photograph of a joyful smiling young Vietnamese mother holding her peaceful newborn baby gently along a sunny tree-lined park path, airy soft greenery and sky in upper 40 percent of vertical frame",
         "title_hashtag": "Con hay ọc sữa không phải lỗi của mẹ! Mẹ đang làm rất tốt rồi #tamlymebim #ocsua #mevabe #shorts",
         "fb_reels_caption": "CON HAY ỌC SỮA KHÔNG PHẢI LỖI CỦA MẸ: MẸ ĐANG LÀM RẤT TỐT RỒI! 💛🤱\n\n💬 Có những đêm giặt đến chiếc áo thứ tư vì con trớ sữa, nghe vài lời góp ý vô tình của người xung quanh mà mẹ chỉ muốn ngồi khóc vì tủi thân.\n\n✨ Mẹ ơi, hơn một nửa trẻ sơ sinh khỏe mạnh đều trải qua giai đoạn hay trớ sữa và đầy hơi do dạ dày còn nhỏ và nằm ngang. Điều đó hoàn toàn không phải vì mẹ chăm con vụng hay sữa mẹ không tốt.\n\n🌿 Miễn con vẫn tươi tỉnh, lên cân đều là mẹ đã làm xuất sắc rồi. Hãy thả lỏng vai, san sẻ cùng bố và nhớ yêu thương chính mình nữa mẹ nhé!\n\n#tamlymebim #mesausinh #ocsua #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Mẹ đừng tự trách:", "text": "Hơn một nửa trẻ sơ sinh đều trải qua giai đoạn hay ọc sữa do đặc điểm dạ dày nhỏ nằm ngang và dễ tích khí, hoàn toàn không phải mẹ vụng.", "hi": "hoàn toàn không phải mẹ vụng", "color": "mint"},
+            {"tag": "Nhắn gửi mẹ:", "text": "Con vẫn lên cân đều và tươi tỉnh là mẹ đã chăm rất chuẩn rồi; hãy kiên trì xử lý khí tích bụng cho bé và nhớ nhờ người thân phụ nghỉ ngơi.", "hi": "kiên trì xử lý khí tích bụng", "color": "pink"},
+        ],
     },
     {
         "slug": "cach-ve-sinh-ong-nho-giot-va-binh-sua-tranh-roi-loan-tieu-hoa",
@@ -533,6 +589,10 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "Candid 35mm natural daylight photograph of a tidy Vietnamese mother's hands gently inspecting a spotless dry silicone baby nipple by morning window sunlight, clean soft beige wall in upper 38 percent of vertical frame",
         "title_hashtag": "3 lỗi rửa bình sữa dễ làm bé đau bụng, rối loạn tiêu hóa! #vesinhbinhsua #tieuhoa #mevabe #shorts",
         "fb_reels_caption": "3 LỖI RỬA BÌNH SỮA & ỐNG NHỎ GIỌT DỄ LÀM BÉ RỐI LOẠN TIÊU HÓA! 🍼✨\n\n💬 Rất nhiều mẹ rửa bình rất chăm nhưng quên tháo rời phần gioăng cao su, khe van thông khí hoặc đậy kín nắp khi bình còn ẩm nước, tạo môi trường cho cặn sữa và vi khuẩn phát triển.\n\n💡 Với hệ tiêu hóa còn cực kỳ nhạy cảm của trẻ sơ sinh, chỉ một chút cặn sữa cũ ẩn trong khe núm cũng có thể khiến bé sôi bụng, đi ngoài xì xoẹt.\n\n🌿 Mẹ nhớ dùng cọ riêng rửa sạch từng chi tiết nhỏ ngay sau bú, tiệt trùng sấy thật khô ráo và định kỳ thay mới núm ti mỗi 2 đến 3 tháng nhé.\n\n#vesinhbinhsua #tiettrungbinhsua #tieuhoa #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "3 lỗi hay quên:", "text": "Không tháo rời van cổ bình dễ đọng cặn sữa ẩn, đậy nắp khi bình còn ẩm ướt dễ sinh vi khuẩn, và dùng chung miếng rửa chén của người lớn.", "hi": "đậy nắp khi bình còn ẩm ướt", "color": "pink"},
+            {"tag": "Cách làm chuẩn:", "text": "Mẹ rửa bình ngay sau cữ bằng cọ riêng, tiệt trùng sấy thật khô ráo trước khi lắp lại và thay mới núm ti silicon định kỳ mỗi 2 đến 3 tháng.", "hi": "tiệt trùng sấy thật khô ráo", "color": "mint"},
+        ],
     },
     {
         "slug": "khi-be-tu-choi-ti-binh-hoac-ti-me-tu-nhien-nho-lai-3-nguyen-nhan",
@@ -561,5 +621,9 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "s2_photo_prompt": "Candid 35mm warm daylight photograph of a peaceful Vietnamese mother nursing or feeding her calm drowsy baby in a quiet softly lit corner of a sunlit bedroom, uncluttered beige plaster wall filling upper 38 percent of vertical frame",
         "title_hashtag": "Bé đang bú ngoan bỗng đình công đẩy bình: 3 lý do mẹ cần check #biengbu #dinhcongbu #mevabe #shorts",
         "fb_reels_caption": "BÉ ĐANG BÚ NGOAN BỖNG ĐÌNH CÔNG ĐẨY BÌNH: 3 NGUYÊN NHÂN MẸ CẦN CHECK! 🍼💭\n\n💬 Tự dưng mấy hôm liền thấy con hễ nhìn thấy bình hay ngực mẹ là uốn người quay mặt đi, mẹ nào cũng lo đứng ngồi không yên.\n\n✨ Thay vì ép con gây tâm lý sợ ăn, mẹ hãy kiểm tra lần lượt 3 nguyên nhân phổ biến nhất: bé đang đầy hơi no giả hoặc rát họng nhẹ do trào ngược; con bị ngạt mũi hay sưng nướu mọc răng; hoặc bước vào tuần phát triển kỹ năng mới nên mải hóng chuyện.\n\n🌿 Mẹ thử mời bé bú trong phòng yên tĩnh lúc con mới thức giấc còn thiu thiu và đi khám nếu lượng tã ướt giảm rõ nhé.\n\n#biengbu #dinhcongbu #wonderweek #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "3 nguyên nhân chính:", "text": "Bé bỗng đẩy bình bỏ bú hay gặp khi bụng đang tích khí no giả, khi bé ngạt mũi mọc răng khó chịu miệng, hoặc bước vào tuần khủng hoảng mải hóng.", "hi": "bụng đang tích khí no giả", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Mẹ tuyệt đối không ép gắt, hãy kiểm tra mũi miệng, chủ động xử lý phần khí tích trong bụng và mời bé bú lúc yên tĩnh hoặc hơi thiu thiu ngủ.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
 ]

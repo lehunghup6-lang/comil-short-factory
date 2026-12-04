@@ -29,6 +29,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "",
         "title_hashtag": "Cứ 18h–21h là bé khóc thét dỗ không nín? Coi chừng khóc dạ đề #khocdade #comil #mevabe #shorts",
         "fb_reels_caption": "CỨ 18H ĐẾN 21H LÀ BÉ KHÓC THÉT KHÔNG NÍN: DẤU HIỆU KHÓC DẠ ĐỀ! 🌙👶\n\n💬 Ban ngày ngoan là thế nhưng cứ chạm khung giờ chiều tối là con đột nhiên khóc ngặt nghẽo, mặt đỏ gay, chân co đạp khiến cả nhà quay cuồng.\n\n💡 Đây là khung giờ điển hình của cơn khóc dạ đề ở trẻ sơ sinh. Một nguyên nhân rất phổ biến là lượng bọt khí tích tụ dần qua các cữ bú từ sáng đến tối gây căng tức đường ruột.\n\n💧 Mẹ hãy hạ ánh sáng dịu, ôm da kề da, massage bụng và kết hợp sản phẩm Comil chứa thành phần Simethicone giúp xẹp bọt khí vật lý cùng men Saccharomyces boulardii giúp bụng con dịu lại nhé.\n\n#comil #khocdade #colic #dayhoi #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Đây là biểu hiện điển hình của khóc dạ đề chiều tối khi phần khí tích cộng dồn qua nhiều cữ bú làm bụng bé căng cứng khó chịu.", "hi": "khóc dạ đề chiều tối", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Mẹ giảm ánh sáng, ôm da kề da kết hợp massage bụng và dùng Comil hỗ trợ phá bọt khí, xử lý phần khí tích trong bụng cho con êm dịu.", "hi": "Comil hỗ trợ phá bọt khí", "color": "mint"},
+        ],
     },
     {
         "slug": "quy-tac-3-3-3-nhan-biet-khoc-da-de",
@@ -113,6 +117,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm bright modern daylight photograph of a gentle Vietnamese mother sitting on a cool-gray linen sofa calmly holding her newborn baby face-down in the safe colic-hold along her forearm while patting baby's back, uncluttered white wall in upper 40 percent of frame",
         "title_hashtag": "Phân biệt bé khóc đói hay khóc đầy hơi để tránh ép bú nhầm #dayhoi #khocdade #mevabe #shorts",
         "fb_reels_caption": "PHÂN BIỆT KHÓC ĐÓI VÀ KHÓC ĐẦY HƠI ĐỂ TRÁNH ÉP BÚ NHẦM! 👶💡\n\n💬 Thấy con khóc là phản xạ của mẹ đưa bình sữa dỗ ngay, nhưng nếu bé đang căng bụng vì đầy hơi thì bú thêm chỉ làm cơn đau tức và nôn trớ nặng hơn.\n\n✨ Mẹ quan sát nhanh hai dấu hiệu: khóc đói bé hay quay đầu tìm ti, mút tay và bú ngoan ngay khi gặp sữa; còn khóc đầy hơi tiếng thường chói hơn, bé co chân đạp bụng, sờ bụng căng và hay đẩy ti ra.\n\n🌿 Khi nhận ra con đầy hơi, mẹ hãy bế tư thế cọp ngủ trên cánh tay và tập đạp xe xả khí cho bé thay vì ép ăn thêm nhé.\n\n#phanbiettiengkhoc #dayhoi #khocdade #mevabe #chamsocbe #reels",
+        "rich_answers": [
+            {"tag": "Cách nhận biết:", "text": "Khóc đói bé hay quay tìm ti, mút tay; còn khóc đầy hơi bé thét chói, co chân đạp bụng và đưa bình vào là đẩy ra ngay.", "hi": "co chân đạp bụng", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Mẹ ngưng ép bú để bụng không càng căng, bế sấp trên cánh tay và chủ động xử lý phần khí tích trong bụng bằng tập đạp xe, xoa bụng ấm.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "be-cu-ngu-45-phut-lai-giat-minh-bat-khoc",
@@ -141,6 +149,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm calm natural daylight photograph of a peaceful Vietnamese newborn sleeping deeply on crisp white cotton sheets in a minimalist nursery crib, serene uncluttered white wall filling upper 40 percent of frame",
         "title_hashtag": "Bé cứ ngủ 45 phút lại giật mình bật khóc: cách giúp con nối giấc #giacngube #dayhoi #mevabe #shorts",
         "fb_reels_caption": "VÌ SAO BÉ CỨ NGỦ 45 PHÚT LẠI GIẬT MÌNH BẬT KHÓC? 🌙👶\n\n💬 Rất nhiều mẹ than con ngủ ngày toàn giấc ngắn 30 đến 45 phút, vừa thấy bé cựa mình là khóc ré lên khiến cả ngày mẹ chẳng làm được việc gì.\n\n💡 Sau khoảng 45 phút, trẻ sơ sinh bước sang giai đoạn chuyển chu kỳ ngủ nông. Nếu phòng quá sáng ồn hoặc bụng còn hơi ọc ạch, con rất dễ tỉnh hẳn thay vì tự nối giấc.\n\n🌿 Mẹ nhớ vỗ ợ kỹ trước khi vào giấc, giữ phòng tối mát kèm tiếng ồn trắng êm dịu và canh lúc bé mới cựa mình đặt tay vỗ nhẹ vai trấn an để con ngủ tiếp nhé.\n\n#giacngungan #giacngube #noigiac #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "45 phút là thời điểm bé chuyển sang chu kỳ ngủ nông; nếu bụng đang căng khí tích thì cảm giác ấm ách sẽ đánh thức con bật khóc ngay.", "hi": "bụng đang căng khí tích", "color": "pink"},
+            {"tag": "Mẹ nên làm:", "text": "Chủ động xử lý phần khí tích trong bụng kỹ trước giờ ngủ, giữ phòng mát yên tĩnh và đặt tay vỗ nhẹ vai khi bé mới cựa mình.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "ho-la-trau-khong-chua-khoc-da-de-co-nen-khong",
@@ -169,6 +181,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm natural daylight photograph of a Vietnamese mother gently rubbing her warm palms over her relaxed baby's soft belly on a clean quilted cotton bed in morning sunlight, clean uncluttered beige wall in upper 38 percent of frame",
         "title_hashtag": "Hơ lá trầu không đắp bụng cho bé đỡ khóc dạ đề: có an toàn? #khocdade #meodangian #mevabe #shorts",
         "fb_reels_caption": "HƠ LÁ TRẦU KHÔNG ĐẮP BỤNG CHO BÉ ĐỠ KHÓC DẠ ĐỀ: MẸ CẦN LƯU Ý! 🌿👶\n\n💬 Ở nhiều gia đình Việt, khi bé hay khóc đêm hoặc đầy bụng, ông bà thường mách hơ lá trầu không đắp lên rốn và bụng con cho ấm.\n\n✨ Độ ấm nhẹ có thể giúp bé dễ chịu thoáng qua bên ngoài da, nhưng không giải quyết được phần khí tích sâu trong bụng. Hơn nữa, da trẻ sơ sinh cực kỳ mỏng manh, rất dễ bị kích ứng nhiệt hoặc tinh dầu nếu lá quá nóng.\n\n💡 Cách an toàn nhất là mẹ xoa ấm hai lòng bàn tay mình để massage nhẹ bụng con theo chiều kim đồng hồ và tuyệt đối không hơ than trong phòng kín nhé.\n\n#khocdade #latraukhong #meodangian #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Thực tế:", "text": "Đắp lá trầu ấm chỉ làm dịu thoáng qua ngoài da chứ không giải quyết được phần khí tích sâu trong bụng, lại dễ làm kích ứng da sơ sinh mỏng.", "hi": "không giải quyết được phần khí tích", "color": "amber"},
+            {"tag": "Cách an toàn:", "text": "Mẹ xoa ấm hai lòng bàn tay rồi massage bụng theo chiều kim đồng hồ để xử lý phần khí tích trong bụng, tuyệt đối không hơ than phòng kín.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "be-di-lai-thi-nin-dat-xuong-lai-khoc",
@@ -197,6 +213,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm soft daylight photograph of a gentle Vietnamese mother resting her reassuring warm palm lightly on her sleeping newborn's chest in a white cotton crib, clean uncluttered wall in upper 40 percent of frame",
         "title_hashtag": "Bế đi thì nín, cứ đặt xuống lại khóc: không phải do bén hơi! #benhoi #giacngube #mevabe #shorts",
         "fb_reels_caption": "BẾ ĐI THÌ NÍN, ĐẶT XUỐNG LẠI KHÓC: KHÔNG PHẢI DO CON BÉN HƠI ĐÂU MẸ! 🤱💛\n\n💬 Nghe người xung quanh bảo bế nhiều con hư, con bén hơi làm nhiều mẹ mệt mỏi mà vẫn xót con khóc mỗi lần đặt xuống giường.\n\n💡 Thực chất, khi bế đứng nhịp bước đi êm ái giống môi trường trong bụng mẹ, lại giúp trọng lực giữ sữa và hơi đỡ dội ngược. Nếu đặt lúc bé còn ngủ nông hoặc bụng đang căng hơi, bé sẽ giật mình ngay.\n\n🌿 Mẹ hãy chờ tay bé thả lỏng vào giấc sâu 15 đến 20 phút, hạ mông chạm nệm trước và giữ bàn tay ấm áp nhẹ lên ngực bé 30 giây rồi mới rút tay nhé.\n\n#benhoi #giacngube #dayhoi #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Sự thật:", "text": "Không phải con bén hơi làm nũng đâu mẹ; khi bế đứng hơi bụng đỡ chèn ép hơn, còn đặt nằm phẳng phần khí tích căng lên làm bé giật mình khóc.", "hi": "phần khí tích căng lên làm bé giật mình", "color": "pink"},
+            {"tag": "Mẹ thử làm:", "text": "Chủ động xử lý phần khí tích trong bụng trước ngủ, đợi bé vào giấc sâu tay thả lỏng rồi đặt mông xuống trước và áp nhẹ tay ấm lên ngực.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "phuong-phap-5s-va-tieng-on-trang-do-khoc-da-de",
@@ -225,6 +245,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm peaceful evening photograph of a calm Vietnamese newborn baby sleeping safely on his back in a minimalist wooden crib with soft warm lamp glow in background, clean uncluttered bedroom wall occupying upper 38 percent of frame",
         "title_hashtag": "Cách áp dụng 5S và tiếng ồn trắng dỗ bé khóc dạ đề an toàn #khocdade #5s #mevabe #shorts",
         "fb_reels_caption": "MẸO 5S VÀ TIẾNG ỒN TRẮNG DỖ BÉ KHÓC DẠ ĐỀ AN TOÀN! 🌙✨\n\n💬 Những tối con khóc dạ đề căng thẳng, phương pháp 5S của bác sĩ nhi khoa giúp tái hiện cảm giác ấm áp như trong bụng mẹ để bé bình tĩnh lại nhanh hơn.\n\n💡 Mẹ kết hợp nhẹ nhàng: quấn kén thoáng bụng, bế nghiêng trên cánh tay, tạo tiếng suỵt êm hoặc tiếng ồn trắng, đung đưa cực nhẹ và cho bé mút ti giả nếu hợp tác.\n\n🌿 Lưu ý đặt loa tiếng ồn trắng cách bé trên 1 mét ở âm lượng dịu nhỏ dưới 50 dB, và khi bé ngủ luôn đặt nằm ngửa trên nệm phẳng an toàn nhé.\n\n#khocdade #phuongphap5s #tiengontrang #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên lý 5S:", "text": "Phương pháp 5S mô phỏng cảm giác ấm áp trong bụng mẹ gồm quấn kén nhẹ, bế nằm nghiêng trên tay, tiếng ồn trắng êm và đung đưa thật nhẹ.", "hi": "quấn kén nhẹ, bế nằm nghiêng trên tay", "color": "cyan"},
+            {"tag": "Lưu ý an toàn:", "text": "Mẹ nhớ xử lý phần khí tích trong bụng trước khi dỗ, để tiếng ồn trắng nhỏ xa trên 1 mét và luôn đặt bé nằm ngửa trên nệm phẳng khi ngủ.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "me-an-do-lanh-ca-phe-co-lam-con-khoc-dem",
@@ -253,6 +277,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm refreshing outdoor daylight photograph of a relaxed Vietnamese mother smiling warmly outdoors in a sunlit green park with her peaceful baby, soft bright sky and leaves filling upper 40 percent of frame",
         "title_hashtag": "Mẹ uống cà phê, ăn đồ lạnh có làm con đau bụng khóc đêm? #suame #khocdem #mevabe #shorts",
         "fb_reels_caption": "MẸ ĂN ĐỒ LẠNH, UỐNG CÀ PHÊ CÓ LÀM CON KHÓC ĐÊM KHÔNG? ☕🍼\n\n💬 Ở cữ đã mệt mà nhiều mẹ còn bị cấm ăn đủ thứ vì sợ con lạnh bụng khóc đêm. Thực hư khoa học ra sao để mẹ vừa khỏe vừa đỡ áp lực?\n\n✨ Sữa mẹ luôn giữ mức thân nhiệt ấm khoảng 37 độ nên mẹ uống nước mát không làm lạnh sữa. Tuy nhiên, nếu mẹ dùng nhiều cà phê hoặc trà đậm đặc vào chiều tối, lượng caffeine qua sữa có thể làm trẻ sơ sinh khó vào giấc.\n\n🌿 Mẹ cứ ăn uống đa dạng, chín sạch cho tinh thần vui vẻ và chỉ cần giữ cà phê ở mức tối đa 1 ly nhỏ buổi sáng thôi nhé.\n\n#suame #dinhduongmesausinh #khocdem #mevabe #chamsocbe #reels",
+        "rich_answers": [
+            {"tag": "Sự thật khoa học:", "text": "Mẹ uống đồ lạnh hoàn toàn không làm lạnh sữa mẹ, nhưng caffeine từ cà phê hay trà đậm có thể qua sữa làm bé tỉnh táo, trằn trọc khó ngủ đêm.", "hi": "caffeine từ cà phê hay trà đậm", "color": "amber"},
+            {"tag": "Mẹ nên áp dụng:", "text": "Ăn uống đa dạng chín sạch không kiêng khem cực đoan, giới hạn cà phê tối đa một ly nhỏ buổi sáng và chỉ theo dõi món nghi ngờ trong 3 đến 5 ngày.", "hi": "không kiêng khem cực đoan", "color": "mint"},
+        ],
     },
     {
         "slug": "dang-ngu-ngon-tu-nhien-khoc-thet-co-chan",
@@ -281,6 +309,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "",
         "title_hashtag": "Bé đang ngủ bỗng khóc thét, co chân sát bụng là bị sao? #dayhoi #khocdem #comil #shorts",
         "fb_reels_caption": "ĐANG NGỦ SAY BỖNG KHÓC THÉT, CO CHÂN SÁT BỤNG: THỦ PHẠM LÀ GÌ? 🌙👶\n\n💬 Nửa đêm đang yên ắng bỗng con khóc thét làm mẹ giật bắn mình, sờ thấy bụng bé hơi căng và hai chân cứ co rút lên sát ngực.\n\n💡 Đây là phản xạ rất đặc trưng khi những túi bọt khí di chuyển trong đường ruột non nớt gây co thắt nhẹ. Thường ngay sau khi được xả hơi hoặc xì hơi, bé sẽ dịu xuống và ngủ lại.\n\n💧 Mẹ hãy gập nhẹ hai đầu gối bé về phía bụng giúp đẩy hơi ra, đồng thời kết hợp sản phẩm Comil chứa thành phần Simethicone cùng men Saccharomyces boulardii trước giấc tối để bụng con nhẹ êm hơn nhé.\n\n#comil #khocdem #dayhoi #chamsocbe #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Bé đang ngủ ngon bỗng khóc ré và co chân đạp bụng là phản xạ tự ép bụng xả hơi khi các bóng khí di chuyển làm căng quặn ruột.", "hi": "bóng khí di chuyển làm căng quặn ruột", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Mẹ gập nhẹ hai gối bé về phía bụng giúp hơi thoát ra, kết hợp dùng Comil xử lý phần khí tích trong bụng trước giấc ngủ tối cho bé ngủ sâu.", "hi": "dùng Comil xử lý phần khí tích", "color": "mint"},
+        ],
     },
     {
         "slug": "be-rung-lac-manh-do-khoc-nguy-hiem-the-nao",
@@ -309,6 +341,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm natural daylight photograph of a caring Vietnamese mother and smiling grandmother taking turns calmly comforting their peaceful newborn baby beside a sunlit window, clean neutral wall occupying upper 40 percent of frame",
         "title_hashtag": "Bế nhún nhảy, rung lắc mạnh dỗ bé khóc: lưu ý an toàn #chamsocbe #khocdade #mevabe #shorts",
         "fb_reels_caption": "BẾ NHÚN NHẢY, RUNG LẮC MẠNH DỖ BÉ KHÓC: LƯU Ý AN TOÀN CHO CẢ NHÀ! 🤱💛\n\n💬 Những lúc con khóc đêm không dỗ được, nhiều bố mẹ hoặc ông bà theo thói quen bế xốc lên nhún mạnh hay đung đưa thật nhanh mong con mau nín.\n\n✨ Động tác rung lắc mạnh không chỉ xóc dạ dày khiến sữa vừa bú dễ trào ngược mà còn tiềm ẩn nguy cơ tổn thương vùng đầu cổ còn rất non yếu của trẻ sơ sinh.\n\n🌿 Khi dỗ bé, cả nhà nhớ luôn nâng đỡ chắc phần đầu gáy, chỉ đi lại nhẹ nhàng nhịp chậm; nếu quá căng thẳng hãy đặt con an toàn trong cũi vài phút và nhờ người thân hỗ trợ nhé.\n\n#chamsocbesosinh #antoanchobe #khocdade #mevabe #kynangchambesosinh #reels",
+        "rich_answers": [
+            {"tag": "Cảnh báo quan trọng:", "text": "Vùng đầu và cổ của trẻ sơ sinh còn cực kỳ non yếu; rung lắc hoặc nhún nhảy mạnh để dỗ khóc rất nguy hiểm cho vùng đầu cổ và dễ làm sữa trào ngược.", "hi": "rất nguy hiểm cho vùng đầu cổ", "color": "pink"},
+            {"tag": "Cách dỗ an toàn:", "text": "Luôn đỡ chắc đầu gáy bé, chỉ đung đưa biên độ nhỏ thật chậm và đều nhịp; nếu mẹ quá mệt hãy đặt con an toàn vào cũi rồi nhờ người thân phụ chăm.", "hi": "chỉ đung đưa biên độ nhỏ thật chậm", "color": "mint"},
+        ],
     },
     {
         "slug": "vi-sao-cang-ve-toi-bung-be-cang-cang-hon",
@@ -337,6 +373,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm bright natural daylight photograph of a smiling Vietnamese mother gently doing playful bicycle leg exercises with her relaxed baby on a soft mint playroom mat, uncluttered clean pale wall filling upper 40 percent of frame",
         "title_hashtag": "Sáng bụng mềm mà tối lại căng cứng? Do hơi cộng dồn! #dayhoi #chuongbung #mevabe #shorts",
         "fb_reels_caption": "SÁNG BỤNG CON MỀM ÊM, SAO CÀNG VỀ TỐI LẠI CÀNG CĂNG CỨNG? 🌅🌙\n\n💬 Rất nhiều mẹ để ý thấy buổi sáng con bú ngoan, bụng mềm rụt, nhưng cứ sang chiều tối là bụng bé phồng căng tròn và bắt đầu khó ở.\n\n💡 Trẻ sơ sinh bú tới 8 đến 10 cữ mỗi ngày. Nếu mỗi cữ còn sót lại một phần bọt khí nhỏ không thoát hết, lượng khí sẽ cộng dồn suốt cả ngày và đạt đỉnh căng tức vào buổi tối.\n\n🌿 Để cắt đứt vòng cộng dồn này, mẹ hãy vỗ ợ kỹ từ các cữ sáng trưa, tập đạp xe và massage chữ I-L-U trước bữa chiều và tránh để bé khóc quá lâu trước khi bú nhé.\n\n#dayhoi #chuongbung #khocdade #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Trẻ sơ sinh bú 8 đến 10 cữ mỗi ngày, mỗi cữ sót một ít hơi không tự hết mà cộng dồn từ sáng đến tối làm bụng căng tròn gõ bộp bộp.", "hi": "cộng dồn từ sáng đến tối", "color": "amber"},
+            {"tag": "Mẹ nên làm:", "text": "Chủ động xử lý phần khí tích trong bụng đều đặn từng cữ từ sáng đến trưa, kết hợp tập đạp xe và massage bụng trước bữa chiều để tối bé ngủ êm.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "be-gat-ngu-hay-bi-day-hoi-khoc-dem",
@@ -365,6 +405,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm cozy soft-lit bedroom photograph of a serene Vietnamese newborn drifting off peacefully to sleep on a soft neutral crib sheet as curtains block harsh light, clean beige wall in upper 38 percent of frame",
         "title_hashtag": "Bé khóc chiều tối do gắt ngủ hay do đầy hơi? Cách nhận biết #gatngu #dayhoi #mevabe #shorts",
         "fb_reels_caption": "BÉ KHÓC CHIỀU TỐI DO GẮT NGỦ HAY DO ĐẦY HƠI? CÁCH PHÂN BIỆT NHANH! 😴👶\n\n💬 Buổi chiều tối là lúc mẹ dễ rối nhất vì không rõ con đang cáu gắt do quá giấc hay do bụng đầy hơi khó chịu.\n\n✨ Mẹ để ý tín hiệu đi kèm: gắt ngủ thường xuất hiện sau khi bé thức quá lâu với biểu hiện ngáp, dụi mắt, nhìn đờ đẫn; còn đầy hơi đi kèm bụng căng, co chân đạp bụng và hay xì hơi.\n\n🌿 Mẹ nhớ canh thời gian thức phù hợp theo tháng tuổi để ru ngủ sớm ngay khi con mới chớm buồn ngủ, tránh để bé quá mệt càng khó vào giấc nhé.\n\n#gatngu #giacngutresosinh #dayhoi #mevabe #chamsocbe #reels",
+        "rich_answers": [
+            {"tag": "Cách phân biệt:", "text": "Gắt ngủ bé sẽ ngáp, dụi mắt, đờ đẫn vì quá giờ thức; còn đầy hơi bé hay căng bụng, xì hơi nhiều, co chân ưỡn lưng — đôi khi cả hai xảy ra cùng lúc.", "hi": "căng bụng, xì hơi nhiều, co chân", "color": "pink"},
+            {"tag": "Mẹ nên làm:", "text": "Canh đúng thời gian thức chuẩn 45 đến 90 phút để cho ngủ sớm, kết hợp massage và xử lý phần khí tích trong bụng nhẹ nhàng trước giờ ngủ tối.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "be-ngu-ngay-cay-dem-co-lien-quan-day-bung",
@@ -393,6 +437,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm outdoor morning daylight photograph of a gentle Vietnamese mother enjoying fresh morning light outdoors in a quiet green neighborhood park with her relaxed baby, airy soft sky and leaves filling upper 40 percent of frame",
         "title_hashtag": "Bé ngủ ngày cày đêm, vặn vẹo lúc 2h sáng: cách chỉnh #ngungaycaydem #giacngube #mevabe #shorts",
         "fb_reels_caption": "BÉ NGỦ NGÀY CÀY ĐÊM, VẶN VẸO LÚC 2H SÁNG: CHỈNH NHỊP NGAY MẸ NHÉ! ☀️🌙\n\n💬 Ban ngày bé ngủ say sưa không gọi dậy nổi nhưng cứ quá nửa đêm lại mở mắt thao láo vặn mình khiến mẹ thức trắng kiệt sức.\n\n💡 Trẻ dưới 2 tháng chưa hoàn thiện đồng hồ sinh học phân biệt ngày đêm; thiếu ánh sáng tự nhiên ban ngày kèm bụng hơi ấm ách càng khiến con khó ngủ sâu ban đêm.\n\n🌿 Mẹ hãy mở rèm đón nắng sáng và trò chuyện cùng con lúc thức ban ngày, còn ban đêm giữ đèn mờ yên tĩnh và không đùa giỡn trong cữ bú đêm để bé nhanh phân biệt ngày đêm nhé.\n\n#ngungaycaydem #giacngube #tresosinh #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Nguyên nhân:", "text": "Bé dưới 2 tháng chưa phân biệt được nhịp ngày đêm, cộng thêm phần khí tích căng bụng về khuya làm con ấm ách nên càng dễ thức giấc vặn mình.", "hi": "phần khí tích căng bụng về khuya", "color": "pink"},
+            {"tag": "Cách điều chỉnh:", "text": "Ban ngày mở rèm đón nắng tự nhiên và trò chuyện vui vẻ; buổi tối tắt đèn sớm, chủ động xử lý phần khí tích trong bụng để con ngủ xuyên đêm êm hơn.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "be-2-tuan-tuoi-bong-kho-tinh-quay-khoc-hon",
@@ -421,6 +469,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a calm Vietnamese mother resting comfortably beside her sleeping newborn in a bright sunlit home bedroom, clean soft neutral wall occupying upper 38 percent of vertical frame, gentle documentary feel",
         "title_hashtag": "Tuần đầu ngoan lắm, sang tuần 2 con bỗng quấy hơn là sao? #tresosinh #khocdem #mevabe #shorts",
         "fb_reels_caption": "TUẦN ĐẦU NGOAN LẮM, SANG TUẦN 2 CON BỖNG QUẤY HƠN: MẸ ĐỪNG LO! 👶💛\n\n💬 Rất nhiều mẹ kể tuần đầu từ viện về con ăn rồi ngủ rất ngoan, nhưng bước sang tuần thứ hai thứ ba bé bỗng quấy khóc, khó đặt hơn hẳn.\n\n✨ Đây là bước chuyển sinh lý rất bình thường: tuần đầu bé vẫn ngủ nhiều để thích nghi sau sinh, sang tuần thứ hai con bắt đầu tỉnh táo hơn, lượng sữa tăng nhanh nên dạ dày dễ nuốt hơi và dễ gắt giấc hơn.\n\n🌿 Mẹ cứ bình tĩnh vỗ ợ kỹ sau từng cữ bú, canh giấc sớm và nhớ nhờ người nhà san sẻ để mẹ được nghỉ ngơi giữ sữa nhé.\n\n#tresosinh #chamsocbesosinh #khocdade #mevabe #sausinh #reels",
+        "rich_answers": [
+            {"tag": "Vì sao thay đổi:", "text": "Tuần đầu bé còn ngủ bù nhiều sau sinh; sang tuần thứ 2 đến thứ 3 bé tỉnh táo hơn, bú lượng sữa tăng nhanh nên dạ dày cũng bắt đầu dễ tích khí hơn.", "hi": "dạ dày cũng bắt đầu dễ tích khí hơn", "color": "amber"},
+            {"tag": "Mẹ thích nghi sớm:", "text": "Tăng cường xử lý phần khí tích trong bụng sau mỗi cữ bú, canh dấu hiệu buồn ngủ sớm tránh gắt giấc và nhớ tranh thủ ngủ khi con ngủ mẹ nhé.", "hi": "xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "bung-be-cang-go-bop-bop-ban-dem-la-gi",
@@ -449,6 +501,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "",
         "title_hashtag": "Sờ bụng bé căng tròn, gõ kêu bộp bộp lúc đêm: xử lý sao? #chuongbung #dayhoi #comil #shorts",
         "fb_reels_caption": "BỤNG BÉ CĂNG TRÒN GÕ KÊU BỘP BỘP LÚC ĐÊM: XỬ LÝ SAO CHO NHANH ÊM? 🌙💧\n\n💬 Đặt tay lên bụng con thấy căng bóng, gõ nhẹ nghe tiếng bộp bộp kèm bé co chân khóc ngặt nghẽo là dấu hiệu rõ ràng nhất của tình trạng ứ khí đường tiêu hóa.\n\n💡 Lượng khí căng cứng chiếm gần hết không gian dạ dày non nớt khiến bé rất khó chịu, không thể nằm yên ngủ ngon và dễ bị đẩy sữa trào ngược.\n\n🌿 Mẹ hãy xoa ấm tay massage chữ I-L-U kết hợp đạp xe nhẹ nhàng, đồng thời dùng sản phẩm Comil chứa thành phần Simethicone làm xẹp bọt khí vật lý cùng men Saccharomyces boulardii giúp bụng con sớm mềm êm nhé.\n\n#comil #chuongbung #dayhoi #khocdem #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Dấu hiệu rõ ràng:", "text": "Bụng căng tròn gõ kêu bộp bộp báo hiệu lượng khí tích ứ đầy bên trong; khí này không tự hết mà làm bé tức bụng, khó nằm yên và dễ khóc đêm.", "hi": "lượng khí tích ứ đầy bên trong", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Mẹ kết hợp massage bụng chữ I-L-U, tập đạp xe nhẹ và dùng Comil chứa Simethicone phá bọt khí vật lý giúp xử lý phần khí tích cho bụng bé mềm êm.", "hi": "dùng Comil chứa Simethicone phá bọt khí", "color": "mint"},
+        ],
     },
     {
         "slug": "quan-nhong-qua-long-hay-qua-chat-khien-be-khoc",
@@ -477,6 +533,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a gentle Vietnamese mother softly touching the back of her sleeping baby's neck to check warmth and comfort in a bright airy nursery, uncluttered warm beige wall in upper 38 percent of frame",
         "title_hashtag": "Mặc nhộng chũn rồi mà bé vẫn giật mình khóc đêm? Kiểm tra ngay #nhongchun #giacngube #mevabe #shorts",
         "fb_reels_caption": "MẶC NHỘNG CHŨN RỒI MÀ BÉ VẪN GIẬT MÌNH KHÓC ĐÊM? CHECK NGAY 3 ĐIỂM! 🌙👶\n\n💬 Nhiều mẹ mua nhộng chũn về nhưng mặc vào bé vẫn gắt gỏng, giật mình liên tục nên tưởng con không hợp.\n\n✨ Mẹ thử kiểm tra lại 3 chi tiết nhỏ: chọn đúng size theo cân nặng để không quá rộng hay bó bụng; giữ nhiệt độ phòng khoảng 25 đến 26 độ tránh bé nóng bí đổ mồ hôi gáy; và luôn vỗ ợ hết hơi trước khi kéo khóa nhộng.\n\n🌿 Khi bé bắt đầu có dấu hiệu tập lật, mẹ nhớ ngưng quấn tay để đảm bảo an toàn tối đa cho con nhé.\n\n#nhongchun #giacngube #giatminh #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "3 lý do hay gặp:", "text": "Nhộng rộng quá làm tay bé vẫn giật nảy dễ tỉnh, mặc dày nóng làm đổ mồ hôi gáy bức bối, hoặc bụng bé vẫn còn khí tích chưa được xử lý hết trước khi mặc.", "hi": "bụng bé vẫn còn khí tích chưa được xử lý", "color": "pink"},
+            {"tag": "Mẹ kiểm tra lại:", "text": "Chọn đúng size nhộng theo cân nặng chất thoáng mát, giữ phòng 25 đến 26 độ, luôn xử lý khí tích trong bụng trước ngủ và bỏ nhộng khi bé biết lật.", "hi": "xử lý khí tích trong bụng trước ngủ", "color": "mint"},
+        ],
     },
     {
         "slug": "khoc-da-de-co-anh-huong-su-phat-trien-cua-be",
@@ -505,6 +565,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm bright sunlit modern apartment photograph of a relaxed Vietnamese mother smiling warmly while cuddling her peaceful sleeping newborn on a clean cool-gray sofa, uncluttered white wall filling upper 40 percent of vertical frame",
         "title_hashtag": "Khóc dạ đề kéo dài dễ tạo vòng xoáy nuốt khí: cách gỡ sớm #khocdade #dayhoi #mevabe #shorts",
         "fb_reels_caption": "KHÓC DẠ ĐỀ KÉO DÀI TẠO VÒNG XOÁY TÍCH KHÍ: MẸ XỬ LÝ SỚM CHO CON NHÉ! 💛👶\n\n💬 Để con khóc thét hàng giờ mỗi tối kéo dài khiến bé gián đoạn giấc ngủ sâu, mệt mỏi còn mẹ thì dễ kiệt sức.\n\n💡 Điều ít mẹ để ý là càng khóc lớn, bé lại càng nuốt thêm nhiều không khí vào bụng, tạo thành vòng xoáy tích khí căng bụng rồi lại khó chịu khóc tiếp. Mẹ đừng thụ động chờ đợi mà cần chủ động xử lý phần khí tích trong bụng bé.\n\n🌿 Mẹ hãy chủ động vỗ ợ xả khí từ các cữ chiều, massage bụng nhẹ nhàng, giảm ánh sáng tiếng ồn từ 17 giờ, ôm da kề da kết hợp 5S và nhớ chia sẻ việc chăm bé với người thân để giữ sức nhé.\n\n#khocdade #giacngube #dayhoi #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Vòng xoáy cần gỡ sớm:", "text": "Khóc dạ đề kéo dài làm bé mất giấc ngủ sâu, mệt mỏi và càng khóc to bé lại càng nuốt thêm nhiều không khí vào bụng, tạo thành vòng xoáy tích khí.", "hi": "vòng xoáy tích khí", "color": "pink"},
+            {"tag": "Cách xử lý:", "text": "Mẹ đừng thụ động chờ đợi mà hãy chủ động xử lý phần khí tích trong bụng từ các cữ chiều, giảm ánh sáng ồn từ 17 giờ và ôm da kề da dỗ dịu sớm.", "hi": "chủ động xử lý phần khí tích trong bụng", "color": "mint"},
+        ],
     },
     {
         "slug": "me-stress-mat-ngu-co-lam-sua-me-giam-chat-luong",
@@ -533,6 +597,10 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm daylight photograph of a peaceful young Vietnamese mother smiling softly while holding a glass of warm water by a bright window in a calm clean bedroom, uncluttered pastel beige wall filling upper 38 percent of vertical frame",
         "title_hashtag": "Mẹ thức đêm chăm con stress có làm tụt sữa không? #suame #mesausinh #mevabe #shorts",
         "fb_reels_caption": "MẸ THỨC ĐÊM CHĂM CON STRESS CÓ LÀM TỤT SỮA KHÔNG? 💛🤱\n\n💬 Thức đêm dỗ con khóc dạ đề triền miên, nhiều mẹ thấy ngực xẹp dần lại càng lo lắng tự trách khiến lượng sữa giảm nhanh hơn.\n\n✨ Khi căng thẳng và thiếu ngủ kéo dài, hormone stress sẽ ức chế trực tiếp phản xạ tiết và xuống sữa của mẹ. Tuy vậy, dưỡng chất trong sữa mẹ vẫn luôn tuyệt vời nên mẹ đừng tự ti nhé.\n\n🌿 Điều mẹ cần nhất lúc này là chia ca trực đêm cùng bố để có ít nhất một giấc ngủ liền mạch, uống đủ 2,5 đến 3 lít nước ấm mỗi ngày và ưu tiên nghỉ ngơi cùng bé.\n\n#suame #mesausinh #chamconkhocdem #mevabe #giusuame #reels",
+        "rich_answers": [
+            {"tag": "Thực tế:", "text": "Căng thẳng và thức đêm kéo dài làm tăng hormone stress gây chậm phản xạ xuống sữa và giảm lượng sữa, nhưng chất lượng sữa mẹ vẫn luôn rất quý cho con.", "hi": "chậm phản xạ xuống sữa và giảm lượng sữa", "color": "pink"},
+            {"tag": "Cách giữ sức mẹ:", "text": "Mẹ nhớ uống đủ 2,5 đến 3 lít nước ấm mỗi ngày, chợp mắt cùng giấc ngắn ban ngày của bé và chủ động chia ca trực đêm cùng người thân để hồi sức nhé.", "hi": "chia ca trực đêm cùng người thân", "color": "mint"},
+        ],
     },
     {
         "slug": "be-ngu-hay-keu-e-e-ren-ri-co-phai-dau-bung",
@@ -561,5 +629,9 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_photo_prompt": "Candid 35mm macro daylight photograph of tiny curled Vietnamese baby hands and peaceful feet tucked cozily under crisp white cotton crib sheets, calm spacious minimalist background in upper 40 percent of frame",
         "title_hashtag": "Bé nhắm mắt ngủ mà cứ rên è è: đừng vội bế lên ngay mẹ nhé #giacngube #tresosinh #mevabe #shorts",
         "fb_reels_caption": "BÉ NHẮM MẮT NGỦ MÀ CỨ RÊN È È: ĐỪNG VỘI BẾ LÊN NGAY MẸ NHÉ! 🌙👶\n\n💬 Nửa đêm nghe con rên è è, cựa quậy liên tục, nhiều mẹ sợ con đau bụng nên lập tức bế thốc lên dỗ, vô tình làm bé tỉnh hẳn giấc.\n\n💡 Thực tế, trẻ sơ sinh có giai đoạn ngủ động rất ồn ào dù vẫn đang nhắm mắt ngủ sâu. Chỉ khi bé rên kèm bụng căng cứng, co chân đỏ mặt hoặc mở mắt khóc thật mới cần can thiệp.\n\n🌿 Mẹ hãy dừng lại quan sát 1 đến 2 phút, đặt nhẹ bàn tay ấm lên ngực con trấn an trước khi quyết định bế bé lên nhé.\n\n#giacngube #ngudong #tresosinh #chamsocbesosinh #mevabe #reels",
+        "rich_answers": [
+            {"tag": "Cách phân biệt:", "text": "Trẻ sơ sinh ngủ động rất hay kêu è è, vặn vẹo trong khi vẫn đang ngủ say; chỉ khi nào bụng căng cứng, khó xì hơi kèm quấy khóc mới là bé đang tích khí.", "hi": "ngủ động rất hay kêu è è", "color": "cyan"},
+            {"tag": "Mẹ nên làm:", "text": "Đừng vội bế lên ngay kẻo đánh thức con, hãy quan sát 1 đến 2 phút và đặt tay ấm lên ngực; nếu thấy bụng căng khí thì mới bế lên xử lý khí tích bụng nhé.", "hi": "xử lý khí tích bụng", "color": "mint"},
+        ],
     },
 ]

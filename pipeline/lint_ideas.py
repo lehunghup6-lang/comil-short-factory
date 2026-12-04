@@ -147,13 +147,17 @@ def lint_idea(idea: dict) -> list[str]:
             for ai, tup in enumerate(idea.get(sc_chk, []), 1):
                 if "comil" in "".join(tup[:3]).lower():
                     errs.append(f"include_comil=False nhưng {sc_chk}[{ai}] vẫn nhắc 'comil'")
+        for ri, blk in enumerate(idea.get("rich_answers", []), 1):
+            if "comil" in f"{blk.get('tag','')} {blk.get('text','')}".lower():
+                errs.append(f"include_comil=False nhưng rich_answers[{ri}] vẫn nhắc 'comil'")
 
     # 4c. Medical Gas Rule (CS-011+): Never say 'tự hết / tự giảm / tự khỏi' on gas/burp/hiccup/colic/spitup topics!
     if int(idea.get("order", 999)) >= 11:
         topic_blob = f"{idea.get('q1_audio','')} {idea.get('s1_comment_text','')} {idea.get('slug','')}"
         if GAS_TOPIC_RE.search(topic_blob):
             s1_blob = " ".join("".join(t[:3]) for t in idea.get("s1_answers", []))
-            for fld_name, fld_txt in (("s1_answers", s1_blob), ("fb_reels_caption", idea.get("fb_reels_caption", ""))):
+            rich_blob = " ".join(f"{b.get('tag','')} {b.get('text','')}" for b in idea.get("rich_answers", []))
+            for fld_name, fld_txt in (("s1_answers", s1_blob), ("rich_answers", rich_blob), ("fb_reels_caption", idea.get("fb_reels_caption", ""))):
                 bad_auto = AUTO_RESOLVE_RE.findall(fld_txt)
                 if bad_auto:
                     errs.append(
@@ -162,12 +166,16 @@ def lint_idea(idea: dict) -> list[str]:
 
     # 4d. Platform Censorship Safety Rule (CS-013+): Ban sensitive organ/blood/graphic/clinical words (máu, gan, thận, não, viêm, chết, diệt...)
     if int(idea.get("order", 999)) >= 13:
+        rich_blob = " ".join(f"{b.get('tag','')} {b.get('text','')}" for b in idea.get("rich_answers", []))
+        for ri, blk in enumerate(idea.get("rich_answers", []), 1):
+            check_text_compliance(f"{blk.get('tag','')} {blk.get('text','')}", f"rich_answers[{ri}]", errs)
         chk_fields = [
             ("cover", f"{idea.get('cover_l1','')} {idea.get('cover_l2','')} {idea.get('cover_l3','')}"),
             ("q1_audio", idea.get("q1_audio", "")),
             ("s1_comment_text", idea.get("s1_comment_text", "")),
             ("s1_answers", " ".join("".join(t[:3]) for t in idea.get("s1_answers", []))),
             ("s2_answers", " ".join("".join(t[:3]) for t in idea.get("s2_answers", []))),
+            ("rich_answers", rich_blob),
             ("title_hashtag", idea.get("title_hashtag", "")),
             ("fb_reels_caption", idea.get("fb_reels_caption", "")),
         ]
