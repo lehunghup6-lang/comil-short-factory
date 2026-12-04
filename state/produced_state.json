@@ -129,10 +129,23 @@
       "sheet_row": 11,
       "title_hashtag": "Vỗ ợ hơi mãi không thấy bé ợ: vỗ bao lâu thì nên dừng? #voohoi #chamsocbe #mevabe #shorts",
       "produced_at_vn": "2026-12-04 09:47:57 GMT+7"
+    },
+    "CS-011": {
+      "slug": "be-nac-cut-lien-hoan-sau-bu-co-can-dan-giay-tran",
+      "pillar": "day_hoi_tieu_hoa",
+      "include_comil": false,
+      "duration_s": 10.4,
+      "size_mb": 10.52,
+      "lufs": -14.8,
+      "drive_file_id": "19DF8Rlg2ePgCx_ymf8R9mEIlm3uwbJs1",
+      "drive_view_link": "https://drive.google.com/file/d/19DF8Rlg2ePgCx_ymf8R9mEIlm3uwbJs1/view?usp=drivesdk",
+      "sheet_row": 12,
+      "title_hashtag": "Bé nấc cụt sau bú: đừng dán giấy lên trán, làm cách này! #naccut #dayhoi #mevabe #shorts",
+      "produced_at_vn": "2026-12-04 11:03:39 GMT+7"
     }
   },
-  "total_produced": 10,
-  "last_run_vn": "2026-12-04 09:47:57 GMT+7",
+  "total_produced": 11,
+  "last_run_vn": "2026-12-04 11:03:39 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -151,7 +164,17 @@
     "pexels:11116576",
     "pexels:18533096",
     "pexels:18649620",
-    "pexels:34526539"
+    "pexels:34526539",
+    "pexels:33321453",
+    "pexels:31987551"
   ],
-  "last_used_scenes": []
+  "last_used_scenes": [],
+  "last_palettes": [
+    "cool_white",
+    "warm_daylight"
+  ],
+  "last_shot_types": [
+    "over_shoulder",
+    "macro_detail"
+  ]
 }
