@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from .config import IDEAS_JSON, JOBS_DIR, STATE_FILE, WORKSHEET_NAME
+from .config import IDEAS_JSON, JOBS_DIR, SPREADSHEET_ID, STATE_FILE, WORKSHEET_NAME
 from .lint_ideas import lint_idea
 from .publish_drive_sheet import (
     record_row_to_comil_short_sheet,
@@ -142,16 +142,7 @@ def main() -> None:
             state["last_used_scenes"] = list(recent_local)
             save_state(state)
 
-            msg = (
-                f"✅ COMIL SHORT [{iid}] ({len(state['produced'])}/{len(ideas)})\n"
-                f"📌 Cột K (Tiêu đề + Hashtag):\n{idea['title_hashtag']}\n\n"
-                f"⏱ {qc['duration_s']}s | {qc['size_mb']} MB | {qc['lufs']} LUFS\n"
-                f"📊 Sheet '{WORKSHEET_NAME}' dòng #{sheet_row}\n"
-                f"📁 Drive: {drive_res['view_link']}"
-            )
-            summary_lines.append(f"• {iid} (Row #{sheet_row}): {idea['title_hashtag']}")
-            if not args.skip_telegram:
-                send_telegram_report(msg, files=[cover_path, mp4_path])
+            summary_lines.append(f"• {iid} (#{sheet_row}): {idea['title_hashtag']}")
 
         except Exception as exc:
             print(f"[factory] ERROR processing {iid}: {exc}")
@@ -160,6 +151,20 @@ def main() -> None:
     print("\n=== FACTORY RUN SUMMARY ===")
     for ln in summary_lines:
         print(ln)
+
+    # Send ONLY ONE concise text-only summary message to Telegram at the end of the batch (zero spam!)
+    if not args.dry_run and not args.skip_telegram and summary_lines:
+        sheet_url = f"https://docs.google.com/spreadsheets/d/{SPREADSHEET_ID}"
+        batch_msg = (
+            f"✅ COMIL SHORT — Hoàn tất {len(summary_lines)}/{len(selected)} video "
+            f"(Tổng tiến độ: {len(state.get('produced', {}))}/{len(ideas)})\n"
+            f"📊 Sheet '{WORKSHEET_NAME}': {sheet_url}\n\n"
+            + "\n".join(summary_lines[:15])
+        )
+        if failures > 0:
+            batch_msg += f"\n\n⚠️ Lỗi bỏ qua: {failures} video"
+        send_telegram_report(batch_msg, files=None)
+
     if failures > 0:
         sys.exit(1)
 

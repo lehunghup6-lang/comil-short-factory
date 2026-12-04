@@ -26,6 +26,7 @@ STATE_FILE = STATE_DIR / "produced_state.json"
 
 PIANO_BGM_PATH = AUDIO_DIR / "warm_acoustic_piano_bgm.wav"
 BGM_DIR = AUDIO_DIR / "bgm"
+COMIL_TRIO_ALPHA_PNG = COMIL_REAL_DIR / "comil_trio_alpha.png"
 COMIL_STUDIO_PHOTOS = [
     COMIL_REAL_DIR / "comil_studio_clean_white.jpg",
     COMIL_REAL_DIR / "comil_studio_pink_blue.jpg",

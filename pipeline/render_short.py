@@ -29,6 +29,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 from .config import (
     BGM_DIR,
     COMIL_STUDIO_PHOTOS,
+    COMIL_TRIO_ALPHA_PNG,
     COVER_DURATION_S,
     COVER_FRAMES,
     COVER_THEMES,
@@ -492,14 +493,23 @@ def build_natural_editorial_cover(s1_photo_path: Path, idea: dict[str, Any]) -> 
 
 
 def load_real_comil_studio_stage(surface_id: int) -> tuple[Image.Image, str]:
-    """Load official high-resolution Vietnamese-box Comil studio photography (ZERO floodfill cutout!)."""
+    """Load official high-resolution Vietnamese-box Comil studio photography (ZERO floodfill cutout!).
+    Shifts product gently upward ~125px so the box & dropper sit cleanly ABOVE the compact bottom tagline pill
+    and well above TikTok's Y=1470 bottom UI Safe Zone!
+    """
     existing = [p for p in COMIL_STUDIO_PHOTOS if p.exists()]
     if not existing:
         raise FileNotFoundError(f"Thiếu ảnh studio Comil chính hãng trong {COMIL_STUDIO_PHOTOS}")
     chosen = existing[int(surface_id) % len(existing)]
-    im = Image.open(chosen).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
-    print(f"[render] Using official Comil studio photo (ZERO cutout): {chosen.name}")
-    return im, chosen.name
+    raw = Image.open(chosen).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
+    # Shift up 125px and seamlessly extend the clean solid studio tabletop surface at bottom
+    shift_up = 125
+    out = Image.new("RGB", (W, H))
+    out.paste(raw.crop((0, shift_up, W, H)), (0, 0))
+    bot_strip = raw.crop((0, H - 140, W, H)).resize((W, shift_up), Image.Resampling.BILINEAR).filter(ImageFilter.GaussianBlur(radius=6))
+    out.paste(bot_strip, (0, H - shift_up))
+    print(f"[render] Using official Comil studio photo (ZERO cutout, safe-lifted): {chosen.name}")
+    return out, chosen.name
 
 
 # ==============================================================================
@@ -601,6 +611,129 @@ def build_capcut_answer_line(pre: str, hi: str, post: str, color_name: str) -> I
         cur_x += w_hi
     if post:
         d.text((cur_x, text_y), post, font=f_reg, fill=(44, 40, 44, 255))
+    return im
+
+
+def build_m2_section_badge(meta_txt: str) -> Image.Image:
+    """Subtle pastel pill header separating Màn 1 (Cause) -> Màn 2 (Action) under the SAME pinned Question Sticker."""
+    raw = (meta_txt or "").strip()
+    low = raw.lower()
+    if "chọn comil" in low:
+        txt = "Lý do mẹ tin chọn Comil"
+    elif (not raw) or ("?" in raw) or any(q in low for q in ("sao", "khi nào", "làm gì", "thế nào", "được không", "nên không")):
+        txt = "Cách mẹ xử lý & lưu ý"
+    else:
+        txt = raw.rstrip("?:.")
+    if len(txt) > 30:
+        txt = "Cách mẹ xử lý & lưu ý"
+
+    f_b = load_font("BeVietnamPro_Bold.ttf", 23)
+    dummy = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    tw = int(round(dummy.textlength(txt, font=f_b)))
+    bw, bh = tw + 56, 42
+    pad = 8
+    im = Image.new("RGBA", (bw + pad * 2, bh + pad * 2), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 3, pad + bw, pad + bh + 3], radius=bh // 2, fill=(18, 36, 46, 70))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=4)))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([pad, pad, pad + bw, pad + bh], radius=bh // 2, fill=(18, 92, 104, 242))
+    # Pure drawn mint dot (zero missing-glyph tofu box risk across Windows/Linux fonts!)
+    cx, cy_d = pad + 21, pad + bh // 2
+    d.ellipse([cx - 5, cy_d - 5, cx + 5, cy_d + 5], fill=(154, 244, 214, 255))
+    d.text((pad + 34, pad + 7), txt, font=f_b, fill=(255, 252, 246, 255))
+    return im
+
+
+def build_comil_brand_footer(include_packshot: bool = True) -> Image.Image:
+    """Sleek Safe-Zone Comil Brand Footer Card for Màn 2 (sits cleanly at Y=1265..1435, X=56..884).
+
+    - On TOFU videos (`include_packshot=True`): Frosted pearl-white card with official native-transparent
+      Comil Trio PNG (`comil_trio_alpha.png`) popping cleanly on left + 'COMIL · Hỗ trợ giảm nôn trớ, đầy hơi & khóc dạ đề'.
+    - On Comil Studio videos (`include_packshot=False`, full studio photo already behind): Compact text-only
+      frosted pill so we NEVER stack two product boxes on top of each other!
+    """
+    if not include_packshot or not COMIL_TRIO_ALPHA_PNG.exists():
+        # Compact frosted brand tagline pill (for 25% Comil full-studio videos)
+        pill_w, pill_h = 776, 66
+        pad = 16
+        im = Image.new("RGBA", (pill_w + pad * 2, pill_h + pad * 2), (0, 0, 0, 0))
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + pill_w, pad + pill_h + 5], radius=33, fill=(22, 18, 28, 72))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=8)))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([pad, pad, pad + pill_w, pad + pill_h], radius=33, fill=(255, 252, 250, 240), outline=(233, 30, 99, 75), width=2)
+        f_brand = load_font("BeVietnamPro_Black.ttf", 28)
+        f_sub = load_font("BeVietnamPro_Bold.ttf", 24)
+        b_txt = "COMIL"
+        s_txt = "  •  Hỗ trợ giảm nôn trớ, đầy hơi & khóc dạ đề"
+        wb = int(round(d.textlength(b_txt, font=f_brand)))
+        ws = int(round(d.textlength(s_txt, font=f_sub)))
+        sx = pad + (pill_w - (wb + ws)) // 2
+        d.text((sx, pad + 17), b_txt, font=f_brand, fill=(202, 24, 86, 255))
+        d.text((sx + wb, pad + 20), s_txt, font=f_sub, fill=(32, 36, 46, 255))
+        return im
+
+    # Full Frosted Brand Footer Card with Official Native-Transparent Comil Trio PNG (for 75% TOFU videos!)
+    card_w, card_h = 824, 146
+    top_pop = 38  # Packshot rises 38px cleanly above the card top border for crisp 3D editorial pop!
+    pad = 18
+    im = Image.new("RGBA", (card_w + pad * 2, card_h + top_pop + pad * 2), (0, 0, 0, 0))
+
+    cy = pad + top_pop
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([pad, cy + 7, pad + card_w, cy + card_h + 7], radius=26, fill=(24, 20, 30, 92))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=11)))
+
+    d = ImageDraw.Draw(im)
+    # Frosted pearl-white card with subtle rose-pink left accent & crisp border
+    d.rounded_rectangle([pad, cy, pad + card_w, cy + card_h], radius=26, fill=(255, 253, 251, 242), outline=(232, 224, 228, 255), width=2)
+    # Subtle soft pastel-teal wash strip on bottom edge
+    d.rounded_rectangle([pad + 2, cy + card_h - 8, pad + card_w - 2, cy + card_h - 1], radius=4, fill=(0, 168, 181, 165))
+
+    # Load native-transparent Comil Trio PNG (ZERO floodfill!)
+    prod = Image.open(COMIL_TRIO_ALPHA_PNG).convert("RGBA")
+    target_h = 166
+    target_w = int(round(prod.width * (target_h / float(prod.height))))
+    prod_res = prod.resize((target_w, target_h), Image.Resampling.LANCZOS)
+
+    px = pad + 18
+    py = cy + card_h - target_h - 10
+
+    # Soft grounded shadow under the packshot inside the card
+    psh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(psh).ellipse([px + 12, py + target_h - 14, px + target_w - 8, py + target_h + 6], fill=(32, 24, 28, 72))
+    im.alpha_composite(psh.filter(ImageFilter.GaussianBlur(radius=7)))
+    im.alpha_composite(prod_res, (px, py))
+
+    # Right text column (auto-fit safely inside remaining card width)
+    tx = px + target_w + 18
+    avail_w = (pad + card_w - 20) - tx
+
+    f_brand = load_font("BeVietnamPro_Black.ttf", 36)
+    f_tag = load_font("BeVietnamPro_Bold.ttf", 19)
+    d.text((tx, cy + 20), "COMIL", font=f_brand, fill=(202, 24, 86, 255))
+    bw_brand = int(round(d.textlength("COMIL", font=f_brand)))
+
+    # Small clean capsule pill beside COMIL
+    pill_txt = "Từ 0 tháng tuổi"
+    pw = int(round(d.textlength(pill_txt, font=f_tag))) + 24
+    pill_x = tx + bw_brand + 14
+    pill_y = cy + 27
+    if pill_x + pw <= pad + card_w - 18:
+        d.rounded_rectangle([pill_x, pill_y, pill_x + pw, pill_y + 30], radius=15, fill=(0, 152, 168, 242))
+        d.text((pill_x + 12, pill_y + 4), pill_txt, font=f_tag, fill=(255, 255, 255, 255))
+
+    # 2 clean lines of benefit copy (100% compliant with comil_global_rules!)
+    line1 = "Hỗ trợ giảm nôn trớ, đầy hơi"
+    line2 = "& khóc dạ đề cho bé êm bụng"
+    f_l1 = load_font("BeVietnamPro_Bold.ttf", 27)
+    for sz in range(28, 21, -1):
+        f_l1 = load_font("BeVietnamPro_Bold.ttf", sz)
+        if d.textlength(line1, font=f_l1) <= avail_w and d.textlength(line2, font=f_l1) <= avail_w:
+            break
+    d.text((tx, cy + 68), line1, font=f_l1, fill=(28, 32, 42, 255))
+    d.text((tx, cy + 102), line2, font=f_l1, fill=(0, 124, 138, 255))
     return im
 
 
@@ -790,12 +923,11 @@ def render_idea_to_video(
         s2_rgb = Image.open(s2_photo_path).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
     over_s2 = prepare_oversized_rgb(s2_rgb, margin=1.06)
 
-    # 3. Pre-build Native Comment Stickers, Auto-fit Answer Lines, Scrim & Film Grain
+    # 3. Pre-build SINGLE Pinned Question Sticker + Màn-2 Section Badge + Auto-fit Answer Lines + Comil Brand Footer
     p_col = PILLAR_META.get(idea["pillar"], {}).get("avatar_col", (236, 112, 146))
-    stickers = [
-        build_native_comment_sticker(idea["s1_comment_meta"], idea["s1_comment_text"], p_col, tilt=-1.2),
-        build_native_comment_sticker(idea["s2_comment_meta"], idea["s2_comment_text"], (72, 178, 188), tilt=1.1),
-    ]
+    pinned_sticker = build_native_comment_sticker(idea["s1_comment_meta"], idea["s1_comment_text"], p_col, tilt=-1.0)
+    m2_badge = build_m2_section_badge(idea.get("s2_comment_meta", "Cách xử lý cho mẹ"))
+    comil_footer = build_comil_brand_footer(include_packshot=not bool(idea.get("include_comil")))
     ans_lines = [
         [build_capcut_answer_line(pre, hi, post, col) for pre, hi, post, col in idea["s1_answers"]],
         [build_capcut_answer_line(pre, hi, post, col) for pre, hi, post, col in idea["s2_answers"]],
@@ -822,29 +954,44 @@ def render_idea_to_video(
         prog = max(0.0, min(1.0, lt / max(0.1, sc["dur_s"])))
 
         stage = handheld_camera_crop(over_s1 if s_idx == 0 else over_s2, prog, gt, zoom_in=(s_idx == 0))
-        if s_idx > 0 and lt < 0.22:
+        if s_idx > 0 and lt < 0.25:
             prev_st = handheld_camera_crop(over_s1, 1.0, gt, zoom_in=True)
-            stage = Image.blend(prev_st, stage, lt / 0.22)
+            stage = Image.blend(prev_st, stage, lt / 0.25)
 
         g_idx = (f_idx // 3) % len(grain_pool)
         st_arr = np.clip(np.asarray(stage, dtype=np.int16) + grain_pool[g_idx], 0, 255).astype(np.uint8)
         canvas = Image.fromarray(st_arr).convert("RGBA")
 
-        # Bottom scrim & CapCut subtitle ONLY on Màn 1 (Màn 2 stays 100% pure & uncluttered!)
+        # Bottom scrim & CapCut subtitle ONLY on Màn 1 (Màn 2 keeps background bright & clean for Comil Footer!)
         if sc["res"] is not None:
             canvas.alpha_composite(bot_scrim)
 
-        # Native TikTok Comment Sticker at Top Safe Zone (Y = 198)
-        p_st = ease_out_cubic(lt / 0.28)
-        dy_st = int(round(-16 * (1.0 - p_st)))
-        st_im = stickers[s_idx]
-        canvas.alpha_composite(st_im, (SAFE_CX - st_im.width // 2, 198 + dy_st))
+        # SINGLE Pinned TikTok Question Sticker stays steady across BOTH Màn 1 & Màn 2 (slides in once at Màn 1!)
+        if s_idx == 0:
+            p_st = ease_out_cubic(lt / 0.28)
+            dy_st = int(round(-16 * (1.0 - p_st)))
+        else:
+            dy_st = 0
+        canvas.alpha_composite(pinned_sticker, (SAFE_CX - pinned_sticker.width // 2, 198 + dy_st))
+
+        # On Màn 2, show crisp section transition pill ('✦ Cách làm chuẩn' / '✦ Lưu ý cho mẹ') under the same question
+        base_ay = 198 + pinned_sticker.height + 14
+        if s_idx == 1:
+            p_b = ease_out_cubic(lt / 0.22)
+            bx = SAFE_CX - m2_badge.width // 2
+            by = base_ay + int(round(8 * (1.0 - p_b)))
+            if p_b < 0.99:
+                fb = m2_badge.copy()
+                fb.putalpha(fb.split()[3].point(lambda v: int(v * p_b)))
+                canvas.alpha_composite(fb, (bx, by))
+            else:
+                canvas.alpha_composite(m2_badge, (bx, by))
+            base_ay += m2_badge.height + 6
 
         # 3 airy CapCut pastel-highlighted answer notes fading in smoothly
-        base_ay = 198 + st_im.height + 16
-        step_ay = 70
+        step_ay = 68
         for ai, al_im in enumerate(ans_lines[s_idx]):
-            t_on = (0.28 if s_idx == 0 else 0.24) + ai * 0.40
+            t_on = (0.28 if s_idx == 0 else 0.18) + ai * 0.36
             if lt < t_on:
                 continue
             p_a = ease_out_cubic((lt - t_on) / 0.26)
@@ -857,6 +1004,20 @@ def render_idea_to_video(
                 canvas.alpha_composite(faded, (ax, ay))
             else:
                 canvas.alpha_composite(al_im, (ax, ay))
+
+        # On Màn 2, glide in sleek Comil Brand Footer Card inside lower Safe Zone (strictly above Y=1460!)
+        if s_idx == 1 and lt >= 0.30:
+            p_ft = ease_out_cubic((lt - 0.30) / 0.35)
+            dy_ft = int(round(22 * (1.0 - p_ft)))
+            fx = SAFE_CX - comil_footer.width // 2
+            # Align bottom edge cleanly at Y=1456 (above TikTok's Y=1470 safe line!)
+            fy = 1456 - comil_footer.height + dy_ft
+            if p_ft < 0.99:
+                ff = comil_footer.copy()
+                ff.putalpha(ff.split()[3].point(lambda v: int(v * p_ft)))
+                canvas.alpha_composite(ff, (fx, fy))
+            else:
+                canvas.alpha_composite(comil_footer, (fx, fy))
 
         if sc["res"] is not None:
             speech_t = lt - 0.10
