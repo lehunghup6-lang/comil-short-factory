@@ -155,10 +155,23 @@
       "sheet_row": 13,
       "title_hashtag": "Simethicone phá bọt khí có ngấm vào máu trẻ sơ sinh không? #simethicone #comil #mevabe #shorts",
       "produced_at_vn": "2026-12-04 11:34:48 GMT+7"
+    },
+    "CS-013": {
+      "slug": "quen-1-cu-comil-co-can-uong-bu-gap-doi-khong",
+      "pillar": "comil_giai_phap",
+      "include_comil": false,
+      "duration_s": 10.67,
+      "size_mb": 9.49,
+      "lufs": -14.5,
+      "drive_file_id": "18Gzy_0mQJtgcU1_6lFeM3Ca-i_VzvxnK",
+      "drive_view_link": "https://drive.google.com/file/d/18Gzy_0mQJtgcU1_6lFeM3Ca-i_VzvxnK/view?usp=drivesdk",
+      "sheet_row": 14,
+      "title_hashtag": "Lỡ quên 1 cữ uống của bé có nên bù gấp đôi liều sau? #chamsocbe #kynangmevabe #mevabe #shorts",
+      "produced_at_vn": "2026-12-04 11:57:44 GMT+7"
     }
   },
-  "total_produced": 12,
-  "last_run_vn": "2026-12-04 11:34:48 GMT+7",
+  "total_produced": 13,
+  "last_run_vn": "2026-12-04 11:57:44 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -180,15 +193,17 @@
     "pexels:34526539",
     "pexels:33321453",
     "pexels:31987551",
-    "pexels:39557086"
+    "pexels:39557086",
+    "pexels:4964350",
+    "vn:scene_mom_gray_sofa.jpg"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "warm_daylight",
-    "sage_linen"
+    "pastel_mint",
+    "gray_modern"
   ],
   "last_shot_types": [
-    "macro_detail",
-    "overhead_flatlay"
+    "overhead_flatlay",
+    "portrait_lower"
   ]
 }
