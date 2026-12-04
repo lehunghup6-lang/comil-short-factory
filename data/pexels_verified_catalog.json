@@ -8,7 +8,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Asian baby drinking bottle, clean bokeh top",
-      "bucket": "bottle_feeding"
+      "bucket": "bottle_feeding",
+      "shot_type": "portrait_lower",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 7282255,
@@ -18,7 +21,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Mother feeding baby bottle on white bed, huge clean top",
-      "bucket": "bottle_feeding"
+      "bucket": "bottle_feeding",
+      "shot_type": "wide_room",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 7282742,
@@ -28,7 +34,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Baby crying beside bottle on crisp white, clean top",
-      "bucket": "bottle_feeding"
+      "bucket": "bottle_feeding",
+      "shot_type": "portrait_lower",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 7282240,
@@ -38,7 +47,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Close-up newborn drinking bottle, clean top",
-      "bucket": "bottle_feeding"
+      "bucket": "bottle_feeding",
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 7282258,
@@ -48,7 +60,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Overhead mother hands feeding bottle, clean framing",
-      "bucket": "bottle_feeding"
+      "bucket": "bottle_feeding",
+      "shot_type": "macro_detail",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 7282910,
@@ -58,7 +73,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Cozy mother feeding calm baby bottle",
-      "bucket": "bottle_feeding"
+      "bucket": "bottle_feeding",
+      "shot_type": "wide_room",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 7282619,
@@ -68,7 +86,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Newborn bottle feed close-up in arms",
-      "bucket": "bottle_feeding"
+      "bucket": "bottle_feeding",
+      "shot_type": "macro_detail",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 7282330,
@@ -78,7 +99,10 @@
       "top_clean": false,
       "score": 8,
       "reason": "Smiling baby with bottle in mother arms",
-      "bucket": "bottle_feeding"
+      "bucket": "bottle_feeding",
+      "shot_type": "wide_room",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 7282920,
@@ -88,7 +112,10 @@
       "top_clean": false,
       "score": 8,
       "reason": "Mother soothing baby with milk bottle on sofa",
-      "bucket": "bottle_feeding"
+      "bucket": "bottle_feeding",
+      "shot_type": "wide_room",
+      "palette": "warm_daylight",
+      "source": "pexels"
     }
   ],
   "sleeping_crib": [
@@ -100,7 +127,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "East-Asian newborn on quilted bed, huge clean top",
-      "bucket": "sleeping_crib"
+      "bucket": "sleeping_crib",
+      "shot_type": "wide_room",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 35422467,
@@ -110,7 +140,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Peaceful sleeping newborn in white crib, huge clean top",
-      "bucket": "sleeping_crib"
+      "bucket": "sleeping_crib",
+      "shot_type": "wide_room",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 11116576,
@@ -120,7 +153,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Serene baby sleeping in pastel crib, airy top",
-      "bucket": "sleeping_crib"
+      "bucket": "sleeping_crib",
+      "shot_type": "wide_room",
+      "palette": "pastel_mint",
+      "source": "pexels"
     },
     {
       "id": 39536571,
@@ -130,7 +166,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Close-up sleeping newborn in white knit cap",
-      "bucket": "sleeping_crib"
+      "bucket": "sleeping_crib",
+      "shot_type": "macro_detail",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 4964222,
@@ -140,7 +179,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Baby sleeping under gray blanket in white crib",
-      "bucket": "sleeping_crib"
+      "bucket": "sleeping_crib",
+      "shot_type": "wide_room",
+      "palette": "gray_modern",
+      "source": "pexels"
     },
     {
       "id": 32195927,
@@ -150,7 +192,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Peaceful newborn sleeping warm neutral tone",
-      "bucket": "sleeping_crib"
+      "bucket": "sleeping_crib",
+      "shot_type": "wide_room",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 19532666,
@@ -160,7 +205,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Sweet newborn sleeping in peach onesie",
-      "bucket": "sleeping_crib"
+      "bucket": "sleeping_crib",
+      "shot_type": "wide_room",
+      "palette": "soft_pink",
+      "source": "pexels"
     },
     {
       "id": 4964220,
@@ -170,7 +218,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Baby feet and white plush bunny in crib",
-      "bucket": "sleeping_crib"
+      "bucket": "sleeping_crib",
+      "shot_type": "macro_detail",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 34030510,
@@ -180,7 +231,10 @@
       "top_clean": true,
       "score": 8,
       "reason": "Baby awake in starry blanket evening light",
-      "bucket": "sleeping_crib"
+      "bucket": "sleeping_crib",
+      "shot_type": "wide_room",
+      "palette": "evening_lamp",
+      "source": "pexels"
     },
     {
       "id": 19314763,
@@ -190,7 +244,10 @@
       "top_clean": false,
       "score": 8,
       "reason": "Swaddled newborn sleeping in white crib",
-      "bucket": "sleeping_crib"
+      "bucket": "sleeping_crib",
+      "shot_type": "wide_room",
+      "palette": "cool_white",
+      "source": "pexels"
     }
   ],
   "baby_feet_hands": [
@@ -202,7 +259,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Tiny newborn feet neutral wall, huge clean top",
-      "bucket": "baby_feet_hands"
+      "bucket": "baby_feet_hands",
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 326545,
@@ -212,7 +272,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Baby feet in soft pink blanket, clean top",
-      "bucket": "baby_feet_hands"
+      "bucket": "baby_feet_hands",
+      "shot_type": "macro_detail",
+      "palette": "soft_pink",
+      "source": "pexels"
     },
     {
       "id": 28680700,
@@ -222,7 +285,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Mother hands cupping tiny baby feet, bright white",
-      "bucket": "baby_feet_hands"
+      "bucket": "baby_feet_hands",
+      "shot_type": "macro_detail",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 32195922,
@@ -232,7 +298,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Newborn feet on crisp white cotton sheets",
-      "bucket": "baby_feet_hands"
+      "bucket": "baby_feet_hands",
+      "shot_type": "macro_detail",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 31987551,
@@ -242,7 +311,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Macro baby foot on soft cream blanket",
-      "bucket": "baby_feet_hands"
+      "bucket": "baby_feet_hands",
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 16683539,
@@ -252,7 +324,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Chubby baby legs and feet on white linen",
-      "bucket": "baby_feet_hands"
+      "bucket": "baby_feet_hands",
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 9157524,
@@ -262,7 +337,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Cozy baby feet on soft beige fleece",
-      "bucket": "baby_feet_hands"
+      "bucket": "baby_feet_hands",
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 18533096,
@@ -272,7 +350,10 @@
       "top_clean": true,
       "score": 8,
       "reason": "Baby feet with soft pink floral bokeh",
-      "bucket": "baby_feet_hands"
+      "bucket": "baby_feet_hands",
+      "shot_type": "macro_detail",
+      "palette": "soft_pink",
+      "source": "pexels"
     },
     {
       "id": 34889334,
@@ -282,10 +363,26 @@
       "top_clean": false,
       "score": 8,
       "reason": "Asian newborn wrapped in blue blanket showing feet",
-      "bucket": "baby_feet_hands"
+      "bucket": "baby_feet_hands",
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "source": "pexels"
     }
   ],
   "mom_cradle_home": [
+    {
+      "id": 18428857,
+      "pexels_key": "pexels:18428857",
+      "url": "https://images.pexels.com/photos/18428857/pexels-photo-18428857.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A mother lovingly holds her newborn close outdoors, symbolizing warmth and care.",
+      "top_clean": true,
+      "score": 9,
+      "reason": "Tender profile mother kissing newborn outdoors bokeh",
+      "bucket": "mom_cradle_home",
+      "shot_type": "outdoor_candid",
+      "palette": "warm_daylight",
+      "source": "pexels"
+    },
     {
       "id": 7499569,
       "pexels_key": "pexels:7499569",
@@ -294,7 +391,10 @@
       "top_clean": false,
       "score": 10,
       "reason": "Vietnamese/Asian mother lifting happy baby, clean white wall",
-      "bucket": "mom_cradle_home"
+      "bucket": "mom_cradle_home",
+      "shot_type": "portrait_lower",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 7499564,
@@ -304,17 +404,10 @@
       "top_clean": false,
       "score": 10,
       "reason": "Vietnamese/Asian mother holding baby, clean white studio",
-      "bucket": "mom_cradle_home"
-    },
-    {
-      "id": 18428857,
-      "pexels_key": "pexels:18428857",
-      "url": "https://images.pexels.com/photos/18428857/pexels-photo-18428857.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-      "alt": "A mother lovingly holds her newborn close outdoors, symbolizing warmth and care.",
-      "top_clean": true,
-      "score": 9,
-      "reason": "Tender profile mother kissing newborn outdoors bokeh",
-      "bucket": "mom_cradle_home"
+      "bucket": "mom_cradle_home",
+      "shot_type": "over_shoulder",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 34315496,
@@ -324,7 +417,10 @@
       "top_clean": false,
       "score": 9,
       "reason": "East-Asian mother holding baby in sunlit green park",
-      "bucket": "mom_cradle_home"
+      "bucket": "mom_cradle_home",
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "source": "pexels"
     },
     {
       "id": 30918369,
@@ -334,7 +430,10 @@
       "top_clean": false,
       "score": 9,
       "reason": "Vietnamese mother holding bundled baby in bright street",
-      "bucket": "mom_cradle_home"
+      "bucket": "mom_cradle_home",
+      "shot_type": "portrait_lower",
+      "palette": "green_outdoor",
+      "source": "pexels"
     },
     {
       "id": 34526539,
@@ -344,7 +443,10 @@
       "top_clean": false,
       "score": 8,
       "reason": "Close-up adorable baby held warmly in mother arms",
-      "bucket": "mom_cradle_home"
+      "bucket": "mom_cradle_home",
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "source": "pexels"
     }
   ],
   "mom_burp_soothe": [
@@ -356,7 +458,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Mother cradling baby in calm modern room, huge clean gray top",
-      "bucket": "mom_burp_soothe"
+      "bucket": "mom_burp_soothe",
+      "shot_type": "over_shoulder",
+      "palette": "gray_modern",
+      "source": "pexels"
     },
     {
       "id": 18649620,
@@ -366,7 +471,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Sleeping newborn resting on mother shoulder, clean top",
-      "bucket": "mom_burp_soothe"
+      "bucket": "mom_burp_soothe",
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 39931476,
@@ -376,7 +484,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Macro tiny baby hand holding mother finger, clean top",
-      "bucket": "mom_burp_soothe"
+      "bucket": "mom_burp_soothe",
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 3398675,
@@ -386,7 +497,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Mother cradling newborn by bright sunlit sheer curtains",
-      "bucket": "mom_burp_soothe"
+      "bucket": "mom_burp_soothe",
+      "shot_type": "over_shoulder",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 6671010,
@@ -396,7 +510,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Mother hands soothing/patting baby back",
-      "bucket": "mom_burp_soothe"
+      "bucket": "mom_burp_soothe",
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 7282769,
@@ -406,7 +523,10 @@
       "top_clean": false,
       "score": 8,
       "reason": "Mother cuddling newborn over shoulder in pastel room",
-      "bucket": "mom_burp_soothe"
+      "bucket": "mom_burp_soothe",
+      "shot_type": "over_shoulder",
+      "palette": "pastel_mint",
+      "source": "pexels"
     },
     {
       "id": 17693506,
@@ -416,7 +536,10 @@
       "top_clean": false,
       "score": 8,
       "reason": "Mother holding baby over shoulder outdoors",
-      "bucket": "mom_burp_soothe"
+      "bucket": "mom_burp_soothe",
+      "shot_type": "outdoor_candid",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 33321453,
@@ -426,7 +549,10 @@
       "top_clean": false,
       "score": 8,
       "reason": "Warm cozy mother cradling newborn indoors",
-      "bucket": "mom_burp_soothe"
+      "bucket": "mom_burp_soothe",
+      "shot_type": "over_shoulder",
+      "palette": "cool_white",
+      "source": "pexels"
     }
   ],
   "evening_colic": [
@@ -438,7 +564,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Mother cradling newborn on white bed, huge clean white top",
-      "bucket": "evening_colic"
+      "bucket": "evening_colic",
+      "shot_type": "portrait_lower",
+      "palette": "evening_lamp",
+      "source": "pexels"
     },
     {
       "id": 6849431,
@@ -448,7 +577,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Warm golden bedroom mother leaning tenderly over baby, clean top",
-      "bucket": "evening_colic"
+      "bucket": "evening_colic",
+      "shot_type": "portrait_lower",
+      "palette": "evening_lamp",
+      "source": "pexels"
     },
     {
       "id": 3875203,
@@ -458,7 +590,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Mother soothing baby on white sheets by crib, clean cool top",
-      "bucket": "evening_colic"
+      "bucket": "evening_colic",
+      "shot_type": "wide_room",
+      "palette": "evening_lamp",
+      "source": "pexels"
     },
     {
       "id": 20776873,
@@ -468,7 +603,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Asian mother holding baby at night, huge clean dark sky top",
-      "bucket": "evening_colic"
+      "bucket": "evening_colic",
+      "shot_type": "portrait_lower",
+      "palette": "evening_lamp",
+      "source": "pexels"
     },
     {
       "id": 7282829,
@@ -478,7 +616,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Newborn gazing up warmly at mother on white bed",
-      "bucket": "evening_colic"
+      "bucket": "evening_colic",
+      "shot_type": "portrait_lower",
+      "palette": "evening_lamp",
+      "source": "pexels"
     },
     {
       "id": 6849541,
@@ -488,7 +629,25 @@
       "top_clean": true,
       "score": 9,
       "reason": "Mother cradling newborn in cozy evening armchair",
-      "bucket": "evening_colic"
+      "bucket": "evening_colic",
+      "shot_type": "portrait_lower",
+      "palette": "evening_lamp",
+      "source": "pexels"
+    },
+    {
+      "id": 39007829,
+      "pexels_key": "pexels:39007829",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/39007829/pexels-photo-39007829.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Joyful moment of a mother holding her baby under a clear blue sky in Kolkata.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 89,
+      "shot_type": "portrait_lower",
+      "palette": "warm_daylight",
+      "reason": "Top zone above red line is completely clear blue sky. Excellent for Q&A sticker. Zero men,",
+      "bucket": "evening_colic",
+      "added_at": "2026-12-04"
     }
   ],
   "tummy_massage_care": [
@@ -500,7 +659,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Mother hands massaging baby foot on white bed, clean top",
-      "bucket": "tummy_massage_care"
+      "bucket": "tummy_massage_care",
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 6340571,
@@ -510,7 +672,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Gentle baby foot massage on crisp white background",
-      "bucket": "tummy_massage_care"
+      "bucket": "tummy_massage_care",
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 5889971,
@@ -520,7 +685,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Mother hands massaging baby back on pink blanket",
-      "bucket": "tummy_massage_care"
+      "bucket": "tummy_massage_care",
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 5889958,
@@ -530,7 +698,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Adorable tummy-time baby getting back massage",
-      "bucket": "tummy_massage_care"
+      "bucket": "tummy_massage_care",
+      "shot_type": "over_shoulder",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 6671008,
@@ -540,7 +711,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Tender hands massaging newborn back gently",
-      "bucket": "tummy_massage_care"
+      "bucket": "tummy_massage_care",
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 6671020,
@@ -550,7 +724,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Gentle calf and leg massage for baby",
-      "bucket": "tummy_massage_care"
+      "bucket": "tummy_massage_care",
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 6671023,
@@ -560,7 +737,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Both hands cradling baby tiny feet on white",
-      "bucket": "tummy_massage_care"
+      "bucket": "tummy_massage_care",
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 5889986,
@@ -570,7 +750,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Tender fingers massaging tiny baby foot",
-      "bucket": "tummy_massage_care"
+      "bucket": "tummy_massage_care",
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 6340494,
@@ -580,7 +763,10 @@
       "top_clean": true,
       "score": 8,
       "reason": "Gentle baby arm and hand massage on white sheet",
-      "bucket": "tummy_massage_care"
+      "bucket": "tummy_massage_care",
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "source": "pexels"
     }
   ],
   "baby_play_smile": [
@@ -592,7 +778,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Laughing Asian baby in bright sunlit room, huge clean top",
-      "bucket": "baby_play_smile"
+      "bucket": "baby_play_smile",
+      "shot_type": "portrait_lower",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 20430354,
@@ -602,7 +791,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Joyful giggling Asian baby in bright white room, huge clean top",
-      "bucket": "baby_play_smile"
+      "bucket": "baby_play_smile",
+      "shot_type": "portrait_lower",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 7499575,
@@ -612,7 +804,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Cute Asian baby lying on light gray couch, huge clean gray top",
-      "bucket": "baby_play_smile"
+      "bucket": "baby_play_smile",
+      "shot_type": "portrait_lower",
+      "palette": "gray_modern",
+      "source": "pexels"
     },
     {
       "id": 16478518,
@@ -622,7 +817,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Happy Asian baby sitting on knit rug, huge clean mauve top",
-      "bucket": "baby_play_smile"
+      "bucket": "baby_play_smile",
+      "shot_type": "portrait_lower",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 17690514,
@@ -632,7 +830,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Cute Asian baby standing in sunlit yellow blossom park",
-      "bucket": "baby_play_smile"
+      "bucket": "baby_play_smile",
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "source": "pexels"
     },
     {
       "id": 36746428,
@@ -642,7 +843,10 @@
       "top_clean": false,
       "score": 9,
       "reason": "Laughing Asian baby in cozy pastel yellow sweater",
-      "bucket": "baby_play_smile"
+      "bucket": "baby_play_smile",
+      "shot_type": "outdoor_candid",
+      "palette": "pastel_mint",
+      "source": "pexels"
     }
   ],
   "outdoor_park": [
@@ -654,7 +858,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Asian mother holding baby beside stroller in green meadow, huge clean top",
-      "bucket": "outdoor_park"
+      "bucket": "outdoor_park",
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "source": "pexels"
     },
     {
       "id": 6849365,
@@ -664,7 +871,25 @@
       "top_clean": true,
       "score": 10,
       "reason": "Mother holding baby in bear knit hat outdoors, clean pale sky top",
-      "bucket": "outdoor_park"
+      "bucket": "outdoor_park",
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "source": "pexels"
+    },
+    {
+      "id": 30918379,
+      "pexels_key": "pexels:30918379",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/30918379/pexels-photo-30918379.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A tender moment as a mother kisses her child in a spring garden.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "portrait_lower",
+      "palette": "warm_daylight",
+      "reason": "Excellent cultural fit for Vietnamese mother and baby outdoors, clean props, top-safe comp",
+      "bucket": "outdoor_park",
+      "added_at": "2026-12-04"
     },
     {
       "id": 19101036,
@@ -674,7 +899,40 @@
       "top_clean": true,
       "score": 9,
       "reason": "Asian mother pushing baby stroller along green park path",
-      "bucket": "outdoor_park"
+      "bucket": "outdoor_park",
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "source": "pexels"
+    },
+    {
+      "id": 38409254,
+      "pexels_key": "pexels:38409254",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/38409254/pexels-photo-38409254.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Mother joyfully lifts her baby in a serene outdoor setting, surrounded by greenery.",
+      "top_clean": true,
+      "score": 8,
+      "ai_judge_score": 85,
+      "shot_type": "portrait_lower",
+      "palette": "warm_daylight",
+      "reason": "Passed all checks. Clean props, subjects safely below the 36% red line, good lighting, and",
+      "bucket": "outdoor_park",
+      "added_at": "2026-12-04"
+    },
+    {
+      "id": 39127413,
+      "pexels_key": "pexels:39127413",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/39127413/pexels-photo-39127413.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Mother lovingly holds her baby outdoors, surrounded by nature.",
+      "top_clean": true,
+      "score": 8,
+      "ai_judge_score": 83,
+      "shot_type": "portrait_lower",
+      "palette": "warm_daylight",
+      "reason": "Passed all quality checks. Zero men, clean props, subjects below the 36% line, and natural",
+      "bucket": "outdoor_park",
+      "added_at": "2026-12-04"
     },
     {
       "id": 5301095,
@@ -684,7 +942,10 @@
       "top_clean": false,
       "score": 9,
       "reason": "Asian mother holding adorable baby in golden sunset park",
-      "bucket": "outdoor_park"
+      "bucket": "outdoor_park",
+      "shot_type": "macro_detail",
+      "palette": "green_outdoor",
+      "source": "pexels"
     }
   ],
   "nursery_flatlay": [
@@ -696,7 +957,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Baby in white minimalist crib, huge clean gray wall top",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "gray_modern",
+      "source": "pexels"
     },
     {
       "id": 4964287,
@@ -706,7 +970,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Minimalist sage-gray nursery room & white crib, clean top",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 37787816,
@@ -716,7 +983,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Warm wooden round crib with wall light, clean top",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 7938053,
@@ -726,7 +996,10 @@
       "top_clean": true,
       "score": 10,
       "reason": "Cozy white crib with soft warm fairy lights for evening sleep",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "evening_lamp",
+      "source": "pexels"
     },
     {
       "id": 4964275,
@@ -736,7 +1009,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "White crib with cute baby clothes in airy sage room",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "sage_linen",
+      "source": "pexels"
     },
     {
       "id": 4964273,
@@ -746,7 +1022,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Bright mint-gray nursery room with white crib & teddy",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "pastel_mint",
+      "source": "pexels"
     },
     {
       "id": 37185821,
@@ -756,7 +1035,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Bright white crib & nursery shelf, clean wall top",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 12603180,
@@ -766,7 +1048,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Wooden crib with tiny white baby onesie, clean top",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 37185810,
@@ -776,7 +1061,10 @@
       "top_clean": true,
       "score": 9,
       "reason": "Classic white baby crib in sunlit bedroom",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "cool_white",
+      "source": "pexels"
     },
     {
       "id": 32794993,
@@ -786,7 +1074,10 @@
       "top_clean": true,
       "score": 8,
       "reason": "Modern wooden nursery corner with pastel cushions",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "pastel_mint",
+      "source": "pexels"
     },
     {
       "id": 32794992,
@@ -796,7 +1087,10 @@
       "top_clean": true,
       "score": 8,
       "reason": "Minimalist wooden nursery cushion rack",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "warm_daylight",
+      "source": "pexels"
     },
     {
       "id": 32794989,
@@ -806,7 +1100,10 @@
       "top_clean": true,
       "score": 8,
       "reason": "Woven nursery basket beside wooden crib",
-      "bucket": "nursery_flatlay"
+      "bucket": "nursery_flatlay",
+      "shot_type": "overhead_flatlay",
+      "palette": "pastel_mint",
+      "source": "pexels"
     }
   ]
 }

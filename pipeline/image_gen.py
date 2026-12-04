@@ -27,7 +27,7 @@ import numpy as np
 import requests
 from PIL import Image, ImageEnhance, ImageFilter, ImageOps
 
-from .config import PEXELS_CATALOG_JSON, SCENES_DIR, STATE_DIR
+from .config import PEXELS_CATALOG_JSON, ROOT_DIR, SCENES_DIR, STATE_DIR
 
 USER_AGENT = "ComilShortFactory/2.2 (https://github.com/lehunghup6-lang/comil-short-factory)"
 LOCAL_CF_CREDS = Path.home() / ".gemini" / "config" / "cloudflare" / "credentials.json"
@@ -139,6 +139,11 @@ SCENE_KEYWORDS: list[tuple[str, list[tuple[str, int]]]] = [
 
 GRANDMA_SCENES = {"scene_mom_grandma.jpg"}
 _CATALOG_CACHE: dict[str, list[dict]] | None = None
+
+
+def reload_catalog() -> None:
+    global _CATALOG_CACHE
+    _CATALOG_CACHE = None
 
 
 def _load_pexels_catalog() -> dict[str, list[dict]]:
@@ -274,8 +279,11 @@ def _fetch_from_verified_pexels_catalog(
     height: int,
     exclude_names: set[str] | None = None,
     exclude_buckets: set[str] | None = None,
+    exclude_palettes: set[str] | None = None,
+    exclude_shot_types: set[str] | None = None,
+    meta_out: dict | None = None,
 ) -> tuple[Path, str, str] | None:
-    """Tier 1: Download a Vision-Audited, topic-matched, never-repeated real online photo from Pexels CDN."""
+    """Tier 1: Fetch an 8-Criteria AI-Judged, topic-matched, never-repeated photo (Online Pexels OR AI-Judged local)."""
     low = (prompt or "").lower()
     if any(k in low for k in ("grandmother", "mother-in-law")):
         return None  # Keep Vietnamese Mom + Grandma scenes on our authentic Vietnamese grandma photo
@@ -286,6 +294,8 @@ def _fetch_from_verified_pexels_catalog(
 
     excl = exclude_names or set()
     excl_b = exclude_buckets or set()
+    excl_p = exclude_palettes or set()
+    excl_s = exclude_shot_types or set()
     buckets, _ = _match_topic_buckets(prompt)
     # Prioritize buckets NOT already used in Screen 1 of the same video!
     ordered_buckets = [b for b in buckets if b not in excl_b] + [b for b in buckets if b in excl_b]
@@ -296,33 +306,63 @@ def _fetch_from_verified_pexels_catalog(
         fresh = [it for it in items if it.get("pexels_key") not in excl]
         if not fresh:
             continue
-        top_tier = [it for it in fresh if it.get("top_clean") and int(it.get("score", 0)) >= 8]
-        pool = top_tier[:5] if top_tier else fresh[:5]
+
+        # Score each unused candidate by visual diversity (different shot_type + different palette + clean top + high AI score!)
+        def _div_rank(it: dict) -> tuple[int, int, int, int]:
+            shot = str(it.get("shot_type") or "")
+            pal = str(it.get("palette") or "")
+            diff_shot = 1 if (shot and shot not in excl_s) else 0
+            diff_pal = 1 if (pal and pal not in excl_p) else 0
+            top_ok = 1 if it.get("top_clean", True) else 0
+            sc = int(it.get("ai_judge_score", int(it.get("score", 8)) * 10))
+            return (diff_shot + diff_pal, top_ok, sc // 5, 1 if it.get("source") == "cloudflare_ai" else 0)
+
+        ranked = sorted(fresh, key=_div_rank, reverse=True)
+        pool = ranked[:6]
         start_i = h_seed % len(pool)
         ordered = pool[start_i:] + pool[:start_i]
         for chosen in ordered:
-            url = str(chosen.get("url") or "")
-            if not url:
-                continue
-            try:
-                ir = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=14)
-                if ir.status_code != 200 or len(ir.content) < 20_000:
+            src_type = str(chosen.get("source") or "pexels")
+            im: Image.Image | None = None
+            if src_type == "cloudflare_ai" and chosen.get("local_rel"):
+                lp = ROOT_DIR / str(chosen["local_rel"])
+                if not lp.exists():
                     continue
-                im = Image.open(io.BytesIO(ir.content)).convert("RGB")
-                need_shift = not bool(chosen.get("top_clean", True))
-                final_im = _fit_portrait_with_safe_headroom(im, width, height, need_shift=need_shift)
-                final_im = ImageEnhance.Color(final_im).enhance(1.03)
-                out_path.parent.mkdir(parents=True, exist_ok=True)
-                final_im.save(out_path, format="JPEG", quality=92)
-                pkey = str(chosen["pexels_key"])
-                print(
-                    f"[image_gen] OK (Vision-Verified Pexels online [{bname}] {pkey}, "
-                    f"sc={chosen.get('score')}, top_clean={chosen.get('top_clean')}): {out_path.name} | {chosen.get('reason', '')}"
-                )
-                return out_path, pkey, bname
-            except Exception as exc:
-                print(f"[image_gen] Catalog CDN retry ({chosen.get('pexels_key')}): {str(exc)[:80]}")
+                try:
+                    im = Image.open(lp).convert("RGB")
+                except Exception:
+                    continue
+            else:
+                url = str(chosen.get("url") or "")
+                if not url:
+                    continue
+                try:
+                    ir = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=14)
+                    if ir.status_code != 200 or len(ir.content) < 20_000:
+                        continue
+                    im = Image.open(io.BytesIO(ir.content)).convert("RGB")
+                except Exception as exc:
+                    print(f"[image_gen] Catalog CDN retry ({chosen.get('pexels_key')}): {str(exc)[:80]}")
+                    continue
+
+            if im is None:
                 continue
+            need_shift = not bool(chosen.get("top_clean", True))
+            final_im = _fit_portrait_with_safe_headroom(im, width, height, need_shift=need_shift)
+            final_im = ImageEnhance.Color(final_im).enhance(1.03)
+            out_path.parent.mkdir(parents=True, exist_ok=True)
+            final_im.save(out_path, format="JPEG", quality=92)
+            pkey = str(chosen["pexels_key"])
+            if meta_out is not None:
+                meta_out["shot_type"] = str(chosen.get("shot_type") or "")
+                meta_out["palette"] = str(chosen.get("palette") or "")
+                meta_out["source"] = src_type
+            print(
+                f"[image_gen] OK (Verified Catalog [{bname}] {pkey}, src={src_type}, "
+                f"shot={chosen.get('shot_type')}, pal={chosen.get('palette')}, top={chosen.get('top_clean')}): "
+                f"{out_path.name} | {chosen.get('reason', '')}"
+            )
+            return out_path, pkey, bname
     return None
 
 
@@ -504,17 +544,28 @@ def generate_candid_photo(
     height: int = 1920,
     exclude_names: set[str] | None = None,
     exclude_buckets: set[str] | None = None,
+    exclude_palettes: set[str] | None = None,
+    exclude_shot_types: set[str] | None = None,
+    meta_out: dict | None = None,
 ) -> tuple[Path, str, str]:
     """Fetch a unique, topic-matched 9:16 photo:
-    Tier 1: Vision-Audited Online Pexels Catalog -> Tier 2: Live Pexels API -> Tier 3: Cloudflare AI -> Tier 4: Curated 15-Scene VN Gallery.
+    Tier 1: Vision-Audited Online + AI-Judged Catalog -> Tier 2: Live Pexels API -> Tier 3: Cloudflare AI -> Tier 4: Curated 15-Scene VN Gallery.
     Returns (saved_path, used_asset_id, used_bucket_name).
     """
     if out_path.exists() and out_path.stat().st_size > 20_000:
         return out_path, "", ""
 
-    # 1. Primary: Vision-Audited Real Online Photography from Pexels CDN (79 eye-checked zero-men photos!)
+    # 1. Primary: 8-Criteria AI-Judged Catalog (Online Pexels + Multi-Angle/Multi-BG AI Bank!)
     cat_hit = _fetch_from_verified_pexels_catalog(
-        prompt, out_path, width, height, exclude_names=exclude_names, exclude_buckets=exclude_buckets
+        prompt,
+        out_path,
+        width,
+        height,
+        exclude_names=exclude_names,
+        exclude_buckets=exclude_buckets,
+        exclude_palettes=exclude_palettes,
+        exclude_shot_types=exclude_shot_types,
+        meta_out=meta_out,
     )
     if cat_hit:
         return cat_hit

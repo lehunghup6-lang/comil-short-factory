@@ -1,0 +1,85 @@
+name: Expand Comil Photo Bank (Online Pexels + Multi-Angle AI + 8-Criteria Vision Judge)
+
+on:
+  # Tự động bổ sung kho ảnh mỗi sáng Chủ Nhật (09:00 giờ VN = 02:00 UTC)
+  schedule:
+    - cron: '0 2 * * 0'
+
+  # Cho phép kích hoạt thủ công bất cứ lúc nào trên GitHub Actions
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'Tổng số ảnh ĐẠT CHUẨN (>= 82/100 AI Judge) muốn bổ sung thêm (mặc định 16)'
+        required: false
+        default: '16'
+      ai_count:
+        description: 'Số ảnh AI đa góc máy/đa bối cảnh tạo bằng Cloudflare AI (mặc định 4)'
+        required: false
+        default: '4'
+      source:
+        description: 'Nguồn bổ sung ảnh (hybrid = Pexels + AI, pexels = chỉ online, ai = chỉ AI)'
+        required: false
+        default: 'hybrid'
+        type: choice
+        options:
+          - 'hybrid'
+          - 'pexels'
+          - 'ai'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comil-short-state-sync
+  cancel-in-progress: false
+
+jobs:
+  expand-photo-bank:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Ensure latest origin/main
+        run: git pull --ff-only origin main
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Expand Photo Bank & Run 8-Criteria Gemini Vision Quality Judge
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          TARGET="${{ github.event.inputs.target || '16' }}"
+          AI_CNT="${{ github.event.inputs.ai_count || '4' }}"
+          SRC="${{ github.event.inputs.source || 'hybrid' }}"
+          echo "Running: python -u -m pipeline.expand_photo_bank --target $TARGET --ai-count $AI_CNT --source $SRC"
+          python -u -m pipeline.expand_photo_bank --target "$TARGET" --ai-count "$AI_CNT" --source "$SRC"
+
+      - name: Commit newly AI-judged photos & catalog back to GitHub
+        run: |
+          git config user.name "Comil Short Factory Bot"
+          git config user.email "bot@comilshort.local"
+          git add data/pexels_verified_catalog.json
+          if [ -d assets/scenes_ai ]; then git add assets/scenes_ai; fi
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(photos): expand AI-judged multi-angle photo bank [skip ci]"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 3
+            done
+          fi

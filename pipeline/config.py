@@ -10,6 +10,7 @@ ASSETS_DIR = ROOT_DIR / "assets"
 FONTS_DIR = ASSETS_DIR / "fonts"
 AUDIO_DIR = ASSETS_DIR / "audio"
 SCENES_DIR = ASSETS_DIR / "scenes"
+SCENES_AI_DIR = ASSETS_DIR / "scenes_ai"
 COMIL_REAL_DIR = ASSETS_DIR / "comil_real"
 DATA_DIR = ROOT_DIR / "data"
 STATE_DIR = ROOT_DIR / "state"
@@ -59,11 +60,11 @@ COVER_DURATION_S = 0.40
 COVER_FRAMES = int(round(COVER_DURATION_S * FPS))  # 12 crisp locked frames @ 0:00
 TTS_VOICE = os.environ.get("COMIL_TTS_VOICE", "vi-VN-HoaiMyNeural")
 
-# Safe Zone geometry (1080x1920 TikTok / Reels / Shorts)
-SAFE_CX = 524
-SUB_X = 115
+# Safe Zone geometry (1080x1920 TikTok / Reels / Shorts: right buttons >= X=910, bottom UI >= Y=1470)
+SAFE_CX = 472
+SUB_X = 67
 SUB_W = 810
-SUB_Y = 1362
+SUB_Y = 1356
 SUB_H = 148
 
 # 3 warm editorial cover accent palettes (rotated subtly across videos)

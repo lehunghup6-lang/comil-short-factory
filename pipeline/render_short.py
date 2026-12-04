@@ -513,63 +513,78 @@ def load_real_comil_studio_stage(surface_id: int) -> tuple[Image.Image, str]:
 
 
 # ==============================================================================
-# 3. NATIVE TIKTOK COMMENT STICKER + AUTO-FIT CAPCUT ANSWER LINES + SUBTITLES
+# 3. BIG MOBILE TIKTOK COMMENT STICKER + BIG AUTO-WRAP ANSWERS + COMPACT PRO CORNER LOCKUPS
 # ==============================================================================
-def build_native_comment_sticker(meta_txt: str, comment_txt: str, avatar_col: tuple[int, int, int], tilt: float) -> Image.Image:
-    card_w = 680
-    f_meta = load_font("BeVietnamPro_Medium.ttf", 22)
-    f_body = load_font("BeVietnamPro_Bold.ttf", 30)
+def build_native_comment_sticker(meta_txt: str, comment_txt: str, avatar_col: tuple[int, int, int], tilt: float = -0.5) -> Image.Image:
+    """Large mobile-first TikTok Q&A Sticker (820px wide, 40px Bold body) guaranteed inside X=62..882 Safe Zone."""
+    card_w = 820
+    f_meta = load_font("BeVietnamPro_SemiBold.ttf", 24)
     dummy = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
 
-    words = comment_txt.split()
-    lines, cur = [], ""
-    max_tw = card_w - 116
-    for w in words:
-        cand = f"{cur} {w}".strip()
-        if cur and dummy.textlength(cand, font=f_body) > max_tw:
-            lines.append(cur)
-            cur = w
-        else:
-            cur = cand
-    if cur:
-        lines.append(cur)
+    # Pick largest clean body font (40px -> 36px) so question wraps neatly in <= 3 crisp lines
+    chosen_body_sz = 40
+    lines: list[str] = []
+    max_tw = card_w - 134
+    for sz in (40, 38, 36):
+        f_try = load_font("BeVietnamPro_Bold.ttf", sz)
+        words = comment_txt.split()
+        cand_lines, cur = [], ""
+        for w in words:
+            cand = f"{cur} {w}".strip()
+            if cur and dummy.textlength(cand, font=f_try) > max_tw:
+                cand_lines.append(cur)
+                cur = w
+            else:
+                cur = cand
+        if cur:
+            cand_lines.append(cur)
+        chosen_body_sz = sz
+        lines = cand_lines
+        if len(cand_lines) <= 3:
+            break
     lines = lines[:3]
+    f_body = load_font("BeVietnamPro_Bold.ttf", chosen_body_sz)
 
-    line_h = 40
-    card_h = 54 + len(lines) * line_h + 18
-    pad = 26
+    line_h = int(round(chosen_body_sz * 1.32))
+    card_h = 62 + len(lines) * line_h + 22
+    pad = 24
     im = Image.new("RGBA", (card_w + pad * 2, card_h + pad * 2), (0, 0, 0, 0))
 
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 8, pad + card_w, pad + card_h + 8], radius=24, fill=(28, 22, 18, 90))
+    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 8, pad + card_w, pad + card_h + 8], radius=28, fill=(24, 20, 18, 96))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=12)))
 
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([pad, pad, pad + card_w, pad + card_h], radius=24, fill=(255, 253, 250, 248))
+    d.rounded_rectangle([pad, pad, pad + card_w, pad + card_h], radius=28, fill=(255, 253, 250, 250))
 
-    ax, ay, ar = pad + 44, pad + 44, 24
+    ax, ay, ar = pad + 52, pad + 50, 29
     d.ellipse([ax - ar, ay - ar, ax + ar, ay + ar], fill=avatar_col + (255,))
-    f_av = load_font("BeVietnamPro_Bold.ttf", 24)
+    f_av = load_font("BeVietnamPro_Bold.ttf", 28)
     abb = d.textbbox((0, 0), "M", font=f_av)
     d.text((ax - (abb[2] - abb[0]) // 2 - abb[0], ay - (abb[3] - abb[1]) // 2 - abb[1]), "M", font=f_av, fill=(255, 255, 255, 255))
 
-    d.text((pad + 82, pad + 19), meta_txt, font=f_meta, fill=(118, 114, 110, 255))
-    ty = pad + 50
+    d.text((pad + 98, pad + 20), meta_txt, font=f_meta, fill=(116, 112, 108, 255))
+    ty = pad + 56
     for ln in lines:
-        d.text((pad + 82, ty), ln, font=f_body, fill=(28, 26, 30, 255))
+        d.text((pad + 98, ty), ln, font=f_body, fill=(24, 22, 28, 255))
         ty += line_h
 
-    return im.rotate(tilt, resample=Image.Resampling.BICUBIC, expand=True)
+    if abs(tilt) > 0.05:
+        return im.rotate(tilt, resample=Image.Resampling.BICUBIC, expand=True)
+    return im
 
 
 def build_capcut_answer_line(pre: str, hi: str, post: str, color_name: str) -> Image.Image:
-    """Auto-fit CapCut pastel-highlighted note line guaranteed <= 780px wide (100% Safe Zone)."""
+    """BIG mobile-first CapCut pastel-highlighted answer pill (38-40px Bold, auto-wraps cleanly onto 2 lines if needed).
+    Strictly <= 824px wide so centered at SAFE_CX=472 it stays 100% inside X=60..884 (clear of TikTok right icons!).
+    """
     hi_rgb = PASTEL_HIGHLIGHTS.get(color_name, PASTEL_HIGHLIGHTS["cyan"])
     dummy = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    max_inner = 772  # +48px horizontal padding = 820px max pill width!
 
-    # Dynamic shrink-to-fit font so long Vietnamese lines never clip or enter right TikTok buttons!
-    chosen_sz = 31
-    for sz in range(32, 23, -1):
+    # Try single-line BIG font first (39px down to 33px)
+    chosen_sz = 0
+    for sz in range(39, 32, -1):
         f_r = load_font("BeVietnamPro_SemiBold.ttf", sz)
         f_h = load_font("BeVietnamPro_Bold.ttf", sz + 1)
         tot = (
@@ -577,164 +592,301 @@ def build_capcut_answer_line(pre: str, hi: str, post: str, color_name: str) -> I
             + (dummy.textlength(hi, font=f_h) if hi else 0)
             + (dummy.textlength(post, font=f_r) if post else 0)
         )
-        if tot + 46 <= 776:
+        if tot <= max_inner:
             chosen_sz = sz
             break
 
-    f_reg = load_font("BeVietnamPro_SemiBold.ttf", chosen_sz)
-    f_hi = load_font("BeVietnamPro_Bold.ttf", chosen_sz + 1)
+    if chosen_sz > 0:
+        f_reg = load_font("BeVietnamPro_SemiBold.ttf", chosen_sz)
+        f_hi = load_font("BeVietnamPro_Bold.ttf", chosen_sz + 1)
+        w_pre = int(round(dummy.textlength(pre, font=f_reg))) if pre else 0
+        w_hi = int(round(dummy.textlength(hi, font=f_hi))) if hi else 0
+        w_post = int(round(dummy.textlength(post, font=f_reg))) if post else 0
+        tot_w = w_pre + w_hi + w_post
+        box_w = min(822, tot_w + 48)
+        box_h = max(64, int(round(chosen_sz * 1.72)))
+        pad = 14
+        im = Image.new("RGBA", (box_w + pad * 2, box_h + pad * 2), (0, 0, 0, 0))
 
-    w_pre = int(round(dummy.textlength(pre, font=f_reg))) if pre else 0
-    w_hi = int(round(dummy.textlength(hi, font=f_hi))) if hi else 0
-    w_post = int(round(dummy.textlength(post, font=f_reg))) if post else 0
-    tot_w = w_pre + w_hi + w_post
-    box_w = tot_w + 44
-    box_h = max(50, int(chosen_sz * 1.75))
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + box_w, pad + box_h + 5], radius=16, fill=(28, 22, 18, 66))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=7)))
+
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=16, fill=(255, 252, 248, 238))
+
+        cur_x = pad + (box_w - tot_w) // 2
+        text_y = pad + (box_h - chosen_sz) // 2 - 4
+        if pre:
+            d.text((cur_x, text_y), pre, font=f_reg, fill=(40, 36, 42, 255))
+            cur_x += w_pre
+        if hi:
+            d.rounded_rectangle([cur_x - 6, pad + 8, cur_x + w_hi + 6, pad + box_h - 8], radius=10, fill=hi_rgb + (242,))
+            d.text((cur_x, text_y - 1), hi, font=f_hi, fill=(20, 18, 24, 255))
+            cur_x += w_hi
+        if post:
+            d.text((cur_x, text_y), post, font=f_reg, fill=(40, 36, 42, 255))
+        return im
+
+    # Fallback: clean 2-line auto-wrap at BIG 36px (never shrinks tiny, preserves pastel highlight on highlighted tokens!)
+    wrap_sz = 36
+    f_reg = load_font("BeVietnamPro_SemiBold.ttf", wrap_sz)
+    f_hi = load_font("BeVietnamPro_Bold.ttf", wrap_sz + 1)
+
+    # Tokenize preserving whether each token belongs to pre/hi/post
+    tokens: list[tuple[str, bool]] = []
+    for seg_txt, is_h in ((pre, False), (hi, True), (post, False)):
+        if not seg_txt:
+            continue
+        for tok in seg_txt.split():
+            tokens.append((tok, is_h))
+
+    sp_w = int(round(dummy.textlength(" ", font=f_reg)))
+    wrapped_lines: list[list[tuple[str, bool, int]]] = []
+    cur_line: list[tuple[str, bool, int]] = []
+    cur_w = 0
+    for tok, is_h in tokens:
+        tw = int(round(dummy.textlength(tok, font=f_hi if is_h else f_reg)))
+        add_w = tw + (sp_w if cur_line else 0)
+        if cur_line and (cur_w + add_w) > max_inner:
+            wrapped_lines.append(cur_line)
+            cur_line = [(tok, is_h, tw)]
+            cur_w = tw
+        else:
+            cur_line.append((tok, is_h, tw))
+            cur_w += add_w
+    if cur_line:
+        wrapped_lines.append(cur_line)
+    wrapped_lines = wrapped_lines[:2]
+
+    line_widths = [sum(it[2] for it in ln) + sp_w * max(0, len(ln) - 1) for ln in wrapped_lines]
+    box_w = min(822, max(line_widths) + 52)
+    row_h = int(round(wrap_sz * 1.44))
+    box_h = 22 + len(wrapped_lines) * row_h + 12
     pad = 14
     im = Image.new("RGBA", (box_w + pad * 2, box_h + pad * 2), (0, 0, 0, 0))
 
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 4, pad + box_w, pad + box_h + 4], radius=14, fill=(32, 24, 18, 56))
-    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=6)))
+    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + box_w, pad + box_h + 5], radius=18, fill=(28, 22, 18, 66))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=7)))
 
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=14, fill=(255, 252, 248, 230))
+    d.rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=18, fill=(255, 252, 248, 238))
 
-    cur_x = pad + 22
-    text_y = pad + (box_h - chosen_sz) // 2 - 2
-    if pre:
-        d.text((cur_x, text_y), pre, font=f_reg, fill=(44, 40, 44, 255))
-        cur_x += w_pre
-    if hi:
-        d.rounded_rectangle([cur_x - 6, pad + 7, cur_x + w_hi + 6, pad + box_h - 7], radius=9, fill=hi_rgb + (236,))
-        d.text((cur_x, text_y - 1), hi, font=f_hi, fill=(24, 20, 26, 255))
-        cur_x += w_hi
-    if post:
-        d.text((cur_x, text_y), post, font=f_reg, fill=(44, 40, 44, 255))
+    for li, ln in enumerate(wrapped_lines):
+        lw = line_widths[li]
+        cx = pad + (box_w - lw) // 2
+        ty = pad + 14 + li * row_h
+        # Group consecutive highlighted tokens into continuous pastel pill spans
+        idx = 0
+        while idx < len(ln):
+            tok, is_h, tw = ln[idx]
+            if is_h:
+                j = idx
+                span_w = 0
+                span_toks = []
+                while j < len(ln) and ln[j][1]:
+                    span_toks.append(ln[j])
+                    span_w += ln[j][2] + (sp_w if j > idx else 0)
+                    j += 1
+                d.rounded_rectangle([cx - 5, ty - 2, cx + span_w + 5, ty + wrap_sz + 10], radius=9, fill=hi_rgb + (242,))
+                tx = cx
+                for st_tok, _, st_w in span_toks:
+                    d.text((tx, ty - 1), st_tok, font=f_hi, fill=(20, 18, 24, 255))
+                    tx += st_w + sp_w
+                cx += span_w + sp_w
+                idx = j
+            else:
+                d.text((cx, ty), tok, font=f_reg, fill=(40, 36, 42, 255))
+                cx += tw + sp_w
+                idx += 1
     return im
 
 
-def build_m2_section_badge(meta_txt: str) -> Image.Image:
-    """Subtle pastel pill header separating Màn 1 (Cause) -> Màn 2 (Action) under the SAME pinned Question Sticker."""
-    raw = (meta_txt or "").strip()
-    low = raw.lower()
-    if "chọn comil" in low:
-        txt = "Lý do mẹ tin chọn Comil"
-    elif (not raw) or ("?" in raw) or any(q in low for q in ("sao", "khi nào", "làm gì", "thế nào", "được không", "nên không")):
-        txt = "Cách mẹ xử lý & lưu ý"
-    else:
-        txt = raw.rstrip("?:.")
-    if len(txt) > 30:
-        txt = "Cách mẹ xử lý & lưu ý"
+def build_compact_comil_corner_lockup(
+    s2_bg_rgb: Image.Image,
+    style_idx: int,
+    corner_idx: int,
+    include_packshot: bool = True,
+) -> tuple[Image.Image, int, int, str]:
+    """Build a SMALL, pro agency-grade Comil corner lockup rotating cleanly across 3 distinct styles & 2 Safe Corners!
 
-    f_b = load_font("BeVietnamPro_Bold.ttf", 23)
-    dummy = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
-    tw = int(round(dummy.textlength(txt, font=f_b)))
-    bw, bh = tw + 56, 42
-    pad = 8
-    im = Image.new("RGBA", (bw + pad * 2, bh + pad * 2), (0, 0, 0, 0))
-    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 3, pad + bw, pad + bh + 3], radius=bh // 2, fill=(18, 36, 46, 70))
-    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=4)))
-    d = ImageDraw.Draw(im)
-    d.rounded_rectangle([pad, pad, pad + bw, pad + bh], radius=bh // 2, fill=(18, 92, 104, 242))
-    # Pure drawn mint dot (zero missing-glyph tofu box risk across Windows/Linux fonts!)
-    cx, cy_d = pad + 21, pad + bh // 2
-    d.ellipse([cx - 5, cy_d - 5, cx + 5, cy_d + 5], fill=(154, 244, 214, 255))
-    d.text((pad + 34, pad + 7), txt, font=f_b, fill=(255, 252, 246, 255))
-    return im
+    Styles (randomized/rotated per video):
+      - style_idx 0 = Style A (Seamless Dark Velvet Mist — zero hard box, feathered shadow glow)
+      - style_idx 1 = Style B (True Frosted Apple Glassmorphism — live Gaussian-blurred backdrop crop + specular rim)
+      - style_idx 2 = Style C (Seamless Pearl-White Editorial Veil — zero hard box, soft luminous mist)
 
+    Safe Corners on Màn 2 (strictly above Y=1470 TikTok bottom bar & strictly left of X=910 TikTok right buttons!):
+      - corner_idx 0 = Safe Bottom-Left Corner  (X = 48 .. 568, Y = 1318 .. 1450)
+      - corner_idx 1 = Safe Bottom-Right-Inner  (X = 368 .. 888, Y = 1318 .. 1450)
 
-def build_comil_brand_footer(include_packshot: bool = True) -> Image.Image:
-    """Sleek Safe-Zone Comil Brand Footer Card for Màn 2 (sits cleanly at Y=1265..1435, X=56..884).
-
-    - On TOFU videos (`include_packshot=True`): Frosted pearl-white card with official native-transparent
-      Comil Trio PNG (`comil_trio_alpha.png`) popping cleanly on left + 'COMIL · Hỗ trợ giảm nôn trớ, đầy hơi & khóc dạ đề'.
-    - On Comil Studio videos (`include_packshot=False`, full studio photo already behind): Compact text-only
-      frosted pill so we NEVER stack two product boxes on top of each other!
+    Returns (rgba_overlay, paste_x, paste_y, label_desc).
     """
+    style = int(style_idx) % 3
+    corner = int(corner_idx) % 2
+    style_names = ["A_DarkVelvetMist", "B_AppleGlass", "C_PearlEditorialVeil"]
+    corner_names = ["BottomLeft", "BottomRightSafe"]
+
+    # ── Case 1: Compact Text-Only Corner Badge (for 25% Comil Full-Studio videos so we NEVER duplicate product box!)
     if not include_packshot or not COMIL_TRIO_ALPHA_PNG.exists():
-        # Compact frosted brand tagline pill (for 25% Comil full-studio videos)
-        pill_w, pill_h = 776, 66
-        pad = 16
-        im = Image.new("RGBA", (pill_w + pad * 2, pill_h + pad * 2), (0, 0, 0, 0))
-        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-        ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 5, pad + pill_w, pad + pill_h + 5], radius=33, fill=(22, 18, 28, 72))
-        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=8)))
+        box_w, box_h = 418, 86
+        pad = 24
+        cw, ch = box_w + pad * 2, box_h + pad * 2
+        paste_x = (48 - pad) if corner == 0 else (888 - box_w - pad)
+        paste_y = 1448 - box_h - pad
+
+        im = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+        if style == 0:  # Dark Velvet Mist (soft Gaussian pill cloud, zero hard box, readable corner-to-corner!)
+            cloud = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+            ImageDraw.Draw(cloud).rounded_rectangle([pad + 2, pad + 2, pad + box_w - 2, pad + box_h - 2], radius=34, fill=(18, 14, 28, 224))
+            im.alpha_composite(cloud.filter(ImageFilter.GaussianBlur(radius=16)))
+            brand_col, line_col, sep_col = (255, 138, 178, 255), (255, 253, 250, 255), (144, 240, 232, 245)
+        elif style == 1:  # True Apple Glassmorphism
+            crop_x0 = max(0, min(W - cw, paste_x))
+            crop_y0 = max(0, min(H - ch, paste_y))
+            bg_crop = s2_bg_rgb.crop((crop_x0, crop_y0, crop_x0 + cw, crop_y0 + ch)).filter(ImageFilter.GaussianBlur(radius=16))
+            bg_crop = ImageEnhance.Brightness(bg_crop).enhance(1.08)
+            glass_rgba = bg_crop.convert("RGBA")
+            glass_rgba.alpha_composite(Image.new("RGBA", (cw, ch), (255, 253, 252, 135)))
+            mask = Image.new("L", (cw, ch), 0)
+            ImageDraw.Draw(mask).rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=24, fill=255)
+            sh = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+            ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 6, pad + box_w, pad + box_h + 6], radius=24, fill=(18, 22, 32, 68))
+            im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=9)))
+            glass_masked = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+            glass_masked.paste(glass_rgba, (0, 0), mask)
+            im.alpha_composite(glass_masked)
+            d_rim = ImageDraw.Draw(im)
+            d_rim.rounded_rectangle([pad, pad, pad + box_w, pad + box_h], radius=24, outline=(255, 255, 255, 220), width=2)
+            brand_col, line_col, sep_col = (204, 22, 86, 255), (24, 30, 42, 255), (0, 128, 140, 255)
+        else:  # Seamless Pearl-White Editorial Veil (soft Gaussian luminous cloud, zero hard box!)
+            cloud = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+            ImageDraw.Draw(cloud).rounded_rectangle([pad + 2, pad + 2, pad + box_w - 2, pad + box_h - 2], radius=34, fill=(255, 253, 250, 236))
+            im.alpha_composite(cloud.filter(ImageFilter.GaussianBlur(radius=15)))
+            brand_col, line_col, sep_col = (204, 22, 86, 255), (24, 28, 40, 255), (0, 120, 134, 255)
+
         d = ImageDraw.Draw(im)
-        d.rounded_rectangle([pad, pad, pad + pill_w, pad + pill_h], radius=33, fill=(255, 252, 250, 240), outline=(233, 30, 99, 75), width=2)
-        f_brand = load_font("BeVietnamPro_Black.ttf", 28)
-        f_sub = load_font("BeVietnamPro_Bold.ttf", 24)
-        b_txt = "COMIL"
-        s_txt = "  •  Hỗ trợ giảm nôn trớ, đầy hơi & khóc dạ đề"
-        wb = int(round(d.textlength(b_txt, font=f_brand)))
-        ws = int(round(d.textlength(s_txt, font=f_sub)))
-        sx = pad + (pill_w - (wb + ws)) // 2
-        d.text((sx, pad + 17), b_txt, font=f_brand, fill=(202, 24, 86, 255))
-        d.text((sx + wb, pad + 20), s_txt, font=f_sub, fill=(32, 36, 46, 255))
-        return im
+        f_br = load_font("BeVietnamPro_Black.ttf", 28)
+        f_tag = load_font("BeVietnamPro_Bold.ttf", 15)
+        f_ln = load_font("BeVietnamPro_Bold.ttf", 19)
+        tx = pad + 22
+        d.text((tx, pad + 12), "COMIL", font=f_br, fill=brand_col)
+        wb = int(round(d.textlength("COMIL", font=f_br)))
+        d.text((tx + wb + 10, pad + 21), "•  TỪ 0 THÁNG TUỔI", font=f_tag, fill=sep_col)
+        d.text((tx, pad + 48), "Giảm nôn trớ, đầy hơi & khóc dạ đề", font=f_ln, fill=line_col)
+        return im, paste_x, paste_y, f"{style_names[style]}@{corner_names[corner]}(TextOnly)"
 
-    # Full Frosted Brand Footer Card with Official Native-Transparent Comil Trio PNG (for 75% TOFU videos!)
-    card_w, card_h = 824, 146
-    top_pop = 38  # Packshot rises 38px cleanly above the card top border for crisp 3D editorial pop!
-    pad = 18
-    im = Image.new("RGBA", (card_w + pad * 2, card_h + top_pop + pad * 2), (0, 0, 0, 0))
+    # ── Case 2: Compact Corner Packshot Lockup (~35% smaller than full-width footer: 516px wide, 118px packshot!)
+    box_w, box_h = 516, 108
+    top_pop = 24
+    pad = 26
+    cw, ch = box_w + pad * 2, box_h + top_pop + pad * 2
 
+    paste_x = (48 - pad) if corner == 0 else (888 - box_w - pad)
+    paste_y = 1448 - (box_h + top_pop) - pad
     cy = pad + top_pop
-    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([pad, cy + 7, pad + card_w, cy + card_h + 7], radius=26, fill=(24, 20, 30, 92))
-    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=11)))
 
-    d = ImageDraw.Draw(im)
-    # Frosted pearl-white card with subtle rose-pink left accent & crisp border
-    d.rounded_rectangle([pad, cy, pad + card_w, cy + card_h], radius=26, fill=(255, 253, 251, 242), outline=(232, 224, 228, 255), width=2)
-    # Subtle soft pastel-teal wash strip on bottom edge
-    d.rounded_rectangle([pad + 2, cy + card_h - 8, pad + card_w - 2, cy + card_h - 1], radius=4, fill=(0, 168, 181, 165))
+    im = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
 
-    # Load native-transparent Comil Trio PNG (ZERO floodfill!)
+    if style == 0:
+        # STYLE A: Seamless Dark Velvet Mist (ZERO hard box — soft feathered Gaussian pill cloud for 100% legibility!)
+        cloud = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+        ImageDraw.Draw(cloud).rounded_rectangle([pad - 2, cy - 2, pad + box_w + 2, cy + box_h + 2], radius=38, fill=(20, 14, 30, 224))
+        im.alpha_composite(cloud.filter(ImageFilter.GaussianBlur(radius=18)))
+        brand_col = (255, 136, 178, 255)
+        pill_bg = (0, 168, 181, 236)
+        pill_fg = (255, 255, 255, 255)
+        l1_col = (255, 253, 250, 255)
+        l2_col = (158, 244, 236, 255)
+        txt_shadow = (10, 8, 16, 210)
+    elif style == 1:
+        # STYLE B: True Frosted Apple Glassmorphism (real Gaussian-blurred live backdrop + specular border)
+        crop_x0 = max(0, min(W - cw, paste_x))
+        crop_y0 = max(0, min(H - ch, paste_y))
+        bg_crop = s2_bg_rgb.crop((crop_x0, crop_y0, crop_x0 + cw, crop_y0 + ch)).filter(ImageFilter.GaussianBlur(radius=18))
+        bg_crop = ImageEnhance.Brightness(bg_crop).enhance(1.10)
+        glass_rgba = bg_crop.convert("RGBA")
+        glass_rgba.alpha_composite(Image.new("RGBA", (cw, ch), (255, 253, 252, 138)))
+
+        mask = Image.new("L", (cw, ch), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([pad, cy, pad + box_w, cy + box_h], radius=26, fill=255)
+
+        sh = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle([pad, cy + 7, pad + box_w, cy + box_h + 7], radius=26, fill=(18, 22, 34, 72))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=10)))
+
+        glass_masked = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+        glass_masked.paste(glass_rgba, (0, 0), mask)
+        im.alpha_composite(glass_masked)
+
+        d_rim = ImageDraw.Draw(im)
+        d_rim.rounded_rectangle([pad, cy, pad + box_w, cy + box_h], radius=26, outline=(255, 255, 255, 225), width=2)
+        d_rim.line([(pad + 28, cy + 2), (pad + box_w - 28, cy + 2)], fill=(255, 255, 255, 248), width=2)
+
+        brand_col = (204, 22, 86, 255)
+        pill_bg = (0, 148, 164, 232)
+        pill_fg = (255, 255, 255, 255)
+        l1_col = (22, 26, 36, 255)
+        l2_col = (0, 114, 128, 255)
+        txt_shadow = None
+    else:
+        # STYLE C: Seamless Pearl-White Editorial Veil (ZERO hard box — luminous feathered Gaussian pill veil!)
+        cloud = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+        ImageDraw.Draw(cloud).rounded_rectangle([pad - 2, cy - 2, pad + box_w + 2, cy + box_h + 2], radius=38, fill=(255, 253, 250, 238))
+        im.alpha_composite(cloud.filter(ImageFilter.GaussianBlur(radius=17)))
+        brand_col = (204, 22, 86, 255)
+        pill_bg = (0, 148, 164, 236)
+        pill_fg = (255, 255, 255, 255)
+        l1_col = (24, 28, 40, 255)
+        l2_col = (0, 114, 128, 255)
+        txt_shadow = None
+
+    # Compact official native-transparent Comil Trio PNG (~118px tall — refined, never overpowering!)
     prod = Image.open(COMIL_TRIO_ALPHA_PNG).convert("RGBA")
-    target_h = 166
+    target_h = 122
     target_w = int(round(prod.width * (target_h / float(prod.height))))
     prod_res = prod.resize((target_w, target_h), Image.Resampling.LANCZOS)
 
-    px = pad + 18
-    py = cy + card_h - target_h - 10
+    px = pad + 10
+    py = cy + box_h - target_h - 4
 
-    # Soft grounded shadow under the packshot inside the card
-    psh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(psh).ellipse([px + 12, py + target_h - 14, px + target_w - 8, py + target_h + 6], fill=(32, 24, 28, 72))
-    im.alpha_composite(psh.filter(ImageFilter.GaussianBlur(radius=7)))
+    # Grounded soft shadow under packshot
+    psh = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+    ImageDraw.Draw(psh).ellipse([px + 10, py + target_h - 12, px + target_w - 8, py + target_h + 6], fill=(18, 14, 22, 86))
+    im.alpha_composite(psh.filter(ImageFilter.GaussianBlur(radius=6)))
     im.alpha_composite(prod_res, (px, py))
 
-    # Right text column (auto-fit safely inside remaining card width)
-    tx = px + target_w + 18
-    avail_w = (pad + card_w - 20) - tx
+    # Compact crisp typography column
+    d = ImageDraw.Draw(im)
+    tx = px + target_w + 14
+    avail_w = (pad + box_w - 14) - tx
 
-    f_brand = load_font("BeVietnamPro_Black.ttf", 36)
-    f_tag = load_font("BeVietnamPro_Bold.ttf", 19)
-    d.text((tx, cy + 20), "COMIL", font=f_brand, fill=(202, 24, 86, 255))
-    bw_brand = int(round(d.textlength("COMIL", font=f_brand)))
+    f_br = load_font("BeVietnamPro_Black.ttf", 30)
+    f_pill = load_font("BeVietnamPro_Bold.ttf", 14)
+    if txt_shadow:
+        d.text((tx + 1, cy + 12), "COMIL", font=f_br, fill=txt_shadow)
+    d.text((tx, cy + 11), "COMIL", font=f_br, fill=brand_col)
+    wb = int(round(d.textlength("COMIL", font=f_br)))
 
-    # Small clean capsule pill beside COMIL
-    pill_txt = "Từ 0 tháng tuổi"
-    pw = int(round(d.textlength(pill_txt, font=f_tag))) + 24
-    pill_x = tx + bw_brand + 14
-    pill_y = cy + 27
-    if pill_x + pw <= pad + card_w - 18:
-        d.rounded_rectangle([pill_x, pill_y, pill_x + pw, pill_y + 30], radius=15, fill=(0, 152, 168, 242))
-        d.text((pill_x + 12, pill_y + 4), pill_txt, font=f_tag, fill=(255, 255, 255, 255))
+    p_txt = "Từ 0 tháng"
+    pw = int(round(d.textlength(p_txt, font=f_pill))) + 18
+    if tx + wb + 10 + pw <= pad + box_w - 10:
+        d.rounded_rectangle([tx + wb + 10, cy + 17, tx + wb + 10 + pw, cy + 39], radius=11, fill=pill_bg)
+        d.text((tx + wb + 19, cy + 19), p_txt, font=f_pill, fill=pill_fg)
 
-    # 2 clean lines of benefit copy (100% compliant with comil_global_rules!)
-    line1 = "Hỗ trợ giảm nôn trớ, đầy hơi"
-    line2 = "& khóc dạ đề cho bé êm bụng"
-    f_l1 = load_font("BeVietnamPro_Bold.ttf", 27)
-    for sz in range(28, 21, -1):
-        f_l1 = load_font("BeVietnamPro_Bold.ttf", sz)
-        if d.textlength(line1, font=f_l1) <= avail_w and d.textlength(line2, font=f_l1) <= avail_w:
+    line1 = "Giảm nôn trớ, đầy hơi"
+    line2 = "& khóc dạ đề cho bé"
+    f_l = load_font("BeVietnamPro_Bold.ttf", 20)
+    for sz in range(21, 16, -1):
+        f_l = load_font("BeVietnamPro_Bold.ttf", sz)
+        if d.textlength(line1, font=f_l) <= avail_w and d.textlength(line2, font=f_l) <= avail_w:
             break
-    d.text((tx, cy + 68), line1, font=f_l1, fill=(28, 32, 42, 255))
-    d.text((tx, cy + 102), line2, font=f_l1, fill=(0, 124, 138, 255))
-    return im
+    if txt_shadow:
+        d.text((tx + 1, cy + 50), line1, font=f_l, fill=txt_shadow)
+        d.text((tx + 1, cy + 76), line2, font=f_l, fill=txt_shadow)
+    d.text((tx, cy + 49), line1, font=f_l, fill=l1_col)
+    d.text((tx, cy + 75), line2, font=f_l, fill=l2_col)
+    return im, paste_x, paste_y, f"{style_names[style]}@{corner_names[corner]}"
 
 
 def build_subtle_bottom_scrim() -> Image.Image:
@@ -879,6 +1031,8 @@ def render_idea_to_video(
     idea: dict[str, Any],
     job_dir: Path,
     exclude_scenes: set[str] | None = None,
+    exclude_palettes: set[str] | None = None,
+    exclude_shot_types: set[str] | None = None,
 ) -> dict[str, Any]:
     job_dir.mkdir(parents=True, exist_ok=True)
     audio_dir = job_dir / "audio"
@@ -891,20 +1045,30 @@ def render_idea_to_video(
     mp4_path = job_dir / f"{iid}_{slug}.mp4"
     cover_path = job_dir / f"{iid}_{slug}_cover.png"
 
-    # 1. Voice Q1 ONLY + Master Organic Audio (Màn 2 pure solo acoustic piano)
+    # 1. Voice Q1 ONLY + Master Organic Audio (Màn 2 pure rotating royalty-free BGM)
     q1_res = asyncio.run(synthesize_q1_voice(idea["q1_audio"], audio_dir))
     total_s, scenes_meta, norm_wav = build_organic_master_audio(q1_res, audio_dir, seed_int=seed_int)
 
-    # 2. Generate bespoke candid 35mm daylight photo for Screen 1 (and Screen 2 if Pure TOFU)
+    # 2. Fetch bespoke 35mm photo for Screen 1 & Screen 2 with palette + camera-angle anti-repetition
     excl_s1 = set(exclude_scenes or set())
+    excl_p1 = set(exclude_palettes or set())
+    excl_st1 = set(exclude_shot_types or set())
+    s1_meta: dict[str, str] = {}
     s1_photo_path, s1_used_scene, s1_bucket = generate_candid_photo(
-        idea["s1_photo_prompt"], visuals_dir / "s1_daylight.jpg", exclude_names=excl_s1
+        idea["s1_photo_prompt"],
+        visuals_dir / "s1_daylight.jpg",
+        exclude_names=excl_s1,
+        exclude_palettes=excl_p1,
+        exclude_shot_types=excl_st1,
+        meta_out=s1_meta,
     )
     cover_rgb = build_natural_editorial_cover(s1_photo_path, idea)
     cover_rgb.save(cover_path)
 
     over_s1 = prepare_oversized_rgb(Image.open(s1_photo_path).convert("RGB"), margin=1.06)
     used_scenes: list[str] = [s for s in (s1_used_scene,) if s]
+    used_palettes: list[str] = [p for p in (s1_meta.get("palette"),) if p]
+    used_shot_types: list[str] = [st for st in (s1_meta.get("shot_type"),) if st]
     if idea.get("include_comil"):
         s2_rgb, _ = load_real_comil_studio_stage(int(idea.get("surface_id", 0)))
     else:
@@ -912,26 +1076,41 @@ def render_idea_to_video(
         if s1_used_scene:
             excl_s2.add(s1_used_scene)
         excl_b = {s1_bucket} if s1_bucket else None
+        excl_p2 = set(excl_p1) | ({s1_meta["palette"]} if s1_meta.get("palette") else set())
+        excl_st2 = set(excl_st1) | ({s1_meta["shot_type"]} if s1_meta.get("shot_type") else set())
+        s2_meta: dict[str, str] = {}
         s2_photo_path, s2_used_scene, _ = generate_candid_photo(
             idea["s2_photo_prompt"],
             visuals_dir / "s2_daylight.jpg",
             exclude_names=excl_s2,
             exclude_buckets=excl_b,
+            exclude_palettes=excl_p2,
+            exclude_shot_types=excl_st2,
+            meta_out=s2_meta,
         )
         if s2_used_scene:
             used_scenes.append(s2_used_scene)
+        if s2_meta.get("palette"):
+            used_palettes.append(s2_meta["palette"])
+        if s2_meta.get("shot_type"):
+            used_shot_types.append(s2_meta["shot_type"])
         s2_rgb = Image.open(s2_photo_path).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
     over_s2 = prepare_oversized_rgb(s2_rgb, margin=1.06)
 
-    # 3. Pre-build SINGLE Pinned Question Sticker + Màn-2 Section Badge + Auto-fit Answer Lines + Comil Brand Footer
+    # 3. Pre-build SINGLE BIG Question Sticker + SINGLE Unified Set of BIG Answer Lines (ZERO new text on Màn 2!)
+    #    + Compact Pro Agency Comil Corner Lockup rotating across 3 Styles (A/B/C) & 2 Safe Corners!
     p_col = PILLAR_META.get(idea["pillar"], {}).get("avatar_col", (236, 112, 146))
-    pinned_sticker = build_native_comment_sticker(idea["s1_comment_meta"], idea["s1_comment_text"], p_col, tilt=-1.0)
-    m2_badge = build_m2_section_badge(idea.get("s2_comment_meta", "Cách xử lý cho mẹ"))
-    comil_footer = build_comil_brand_footer(include_packshot=not bool(idea.get("include_comil")))
-    ans_lines = [
-        [build_capcut_answer_line(pre, hi, post, col) for pre, hi, post, col in idea["s1_answers"]],
-        [build_capcut_answer_line(pre, hi, post, col) for pre, hi, post, col in idea["s2_answers"]],
-    ]
+    pinned_sticker = build_native_comment_sticker(idea["s1_comment_meta"], idea["s1_comment_text"], p_col, tilt=-0.5)
+    ans_lines_unified = [build_capcut_answer_line(pre, hi, post, col) for pre, hi, post, col in idea["s1_answers"]]
+    style_idx = (seed_int - 1) % 3
+    corner_idx = ((seed_int - 1) // 3) % 2
+    comil_corner, corner_x, corner_y, corner_desc = build_compact_comil_corner_lockup(
+        s2_rgb,
+        style_idx=style_idx,
+        corner_idx=corner_idx,
+        include_packshot=not bool(idea.get("include_comil")),
+    )
+    print(f"[render] Lockup {iid}: {corner_desc} @ ({corner_x}, {corner_y}), size={comil_corner.size}")
     bot_scrim = build_subtle_bottom_scrim()
     grain_pool = precompute_film_grain_pool(seed=2026 + seed_int, n_patterns=12, sigma=4.0)
 
@@ -954,70 +1133,59 @@ def render_idea_to_video(
         prog = max(0.0, min(1.0, lt / max(0.1, sc["dur_s"])))
 
         stage = handheld_camera_crop(over_s1 if s_idx == 0 else over_s2, prog, gt, zoom_in=(s_idx == 0))
-        if s_idx > 0 and lt < 0.25:
+        if s_idx > 0 and lt < 0.28:
             prev_st = handheld_camera_crop(over_s1, 1.0, gt, zoom_in=True)
-            stage = Image.blend(prev_st, stage, lt / 0.25)
+            stage = Image.blend(prev_st, stage, lt / 0.28)
 
         g_idx = (f_idx // 3) % len(grain_pool)
         st_arr = np.clip(np.asarray(stage, dtype=np.int16) + grain_pool[g_idx], 0, 255).astype(np.uint8)
         canvas = Image.fromarray(st_arr).convert("RGBA")
 
-        # Bottom scrim & CapCut subtitle ONLY on Màn 1 (Màn 2 keeps background bright & clean for Comil Footer!)
+        # Bottom scrim & CapCut subtitle ONLY on Màn 1 (Màn 2 keeps background bright & clean for Comil Corner Lockup!)
         if sc["res"] is not None:
             canvas.alpha_composite(bot_scrim)
 
-        # SINGLE Pinned TikTok Question Sticker stays steady across BOTH Màn 1 & Màn 2 (slides in once at Màn 1!)
+        # SINGLE BIG Pinned Question Sticker stays steady across BOTH Màn 1 & Màn 2 (slides in once at Màn 1!)
         if s_idx == 0:
             p_st = ease_out_cubic(lt / 0.28)
             dy_st = int(round(-16 * (1.0 - p_st)))
         else:
             dy_st = 0
-        canvas.alpha_composite(pinned_sticker, (SAFE_CX - pinned_sticker.width // 2, 198 + dy_st))
+        canvas.alpha_composite(pinned_sticker, (SAFE_CX - pinned_sticker.width // 2, 194 + dy_st))
 
-        # On Màn 2, show crisp section transition pill ('✦ Cách làm chuẩn' / '✦ Lưu ý cho mẹ') under the same question
-        base_ay = 198 + pinned_sticker.height + 14
-        if s_idx == 1:
-            p_b = ease_out_cubic(lt / 0.22)
-            bx = SAFE_CX - m2_badge.width // 2
-            by = base_ay + int(round(8 * (1.0 - p_b)))
-            if p_b < 0.99:
-                fb = m2_badge.copy()
-                fb.putalpha(fb.split()[3].point(lambda v: int(v * p_b)))
-                canvas.alpha_composite(fb, (bx, by))
+        # SINGLE Unified Set of 3 BIG Answer Lines (fade in smoothly during Màn 1, stay 100% steady on Màn 2 — ZERO new text on Màn 2!)
+        cur_ay = 194 + pinned_sticker.height + 8
+        for ai, al_im in enumerate(ans_lines_unified):
+            if s_idx == 0:
+                t_on = 0.26 + ai * 0.36
+                if lt < t_on:
+                    cur_ay += al_im.height - 14
+                    continue
+                p_a = ease_out_cubic((lt - t_on) / 0.26)
+                dy_a = int(round(14 * (1.0 - p_a)))
             else:
-                canvas.alpha_composite(m2_badge, (bx, by))
-            base_ay += m2_badge.height + 6
-
-        # 3 airy CapCut pastel-highlighted answer notes fading in smoothly
-        step_ay = 68
-        for ai, al_im in enumerate(ans_lines[s_idx]):
-            t_on = (0.28 if s_idx == 0 else 0.18) + ai * 0.36
-            if lt < t_on:
-                continue
-            p_a = ease_out_cubic((lt - t_on) / 0.26)
-            dy_a = int(round(14 * (1.0 - p_a)))
+                p_a = 1.0
+                dy_a = 0
             ax = SAFE_CX - al_im.width // 2
-            ay = base_ay + ai * step_ay + dy_a
+            ay = cur_ay + dy_a
             if p_a < 0.99:
                 faded = al_im.copy()
                 faded.putalpha(faded.split()[3].point(lambda v: int(v * p_a)))
                 canvas.alpha_composite(faded, (ax, ay))
             else:
                 canvas.alpha_composite(al_im, (ax, ay))
+            cur_ay += al_im.height - 14
 
-        # On Màn 2, glide in sleek Comil Brand Footer Card inside lower Safe Zone (strictly above Y=1460!)
-        if s_idx == 1 and lt >= 0.30:
-            p_ft = ease_out_cubic((lt - 0.30) / 0.35)
-            dy_ft = int(round(22 * (1.0 - p_ft)))
-            fx = SAFE_CX - comil_footer.width // 2
-            # Align bottom edge cleanly at Y=1456 (above TikTok's Y=1470 safe line!)
-            fy = 1456 - comil_footer.height + dy_ft
+        # On Màn 2, glide in SMALL Compact Pro Agency Comil Corner Lockup inside Safe Corner!
+        if s_idx == 1 and lt >= 0.26:
+            p_ft = ease_out_cubic((lt - 0.26) / 0.34)
+            dy_ft = int(round(18 * (1.0 - p_ft)))
             if p_ft < 0.99:
-                ff = comil_footer.copy()
+                ff = comil_corner.copy()
                 ff.putalpha(ff.split()[3].point(lambda v: int(v * p_ft)))
-                canvas.alpha_composite(ff, (fx, fy))
+                canvas.alpha_composite(ff, (corner_x, corner_y + dy_ft))
             else:
-                canvas.alpha_composite(comil_footer, (fx, fy))
+                canvas.alpha_composite(comil_corner, (corner_x, corner_y))
 
         if sc["res"] is not None:
             speech_t = lt - 0.10
@@ -1072,4 +1240,6 @@ def render_idea_to_video(
         "cover_path": cover_path,
         "duration_s": round(total_s, 1),
         "used_scenes": used_scenes,
+        "used_palettes": used_palettes,
+        "used_shot_types": used_shot_types,
     }

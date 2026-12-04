@@ -16,7 +16,10 @@ from pathlib import Path
 from typing import Any
 
 from .config import IDEAS_JSON, JOBS_DIR, SPREADSHEET_ID, STATE_FILE, WORKSHEET_NAME
+from .expand_photo_bank import count_unused_catalog_photos, expand_photo_bank
+from .image_gen import reload_catalog
 from .lint_ideas import lint_idea
+from .photo_judge import load_gemini_vision_keys
 from .publish_drive_sheet import (
     record_row_to_comil_short_sheet,
     send_telegram_report,
@@ -78,9 +81,22 @@ def main() -> None:
     print(f"[factory] Starting batch: {len(selected)} video(s) | dry_run={args.dry_run} | done_so_far={len(state.get('produced', {}))}/{len(ideas)}")
     summary_lines: list[str] = []
     failures = 0
-    # Track up to 240 globally-used Pexels IDs (zero repeats across all 100 videos!) + rolling 8 local fallback scenes
-    used_pexels: list[str] = list(state.get("used_pexels_ids", [])[-240:])
+    # Track up to 260 globally-used catalog IDs (pexels:* and ai:*) + rolling local scenes + rolling palette/shot diversity
+    used_pexels: list[str] = list(state.get("used_pexels_ids", [])[-260:])
     recent_local: deque[str] = deque(state.get("last_used_scenes", [])[-8:], maxlen=8)
+    recent_palettes: deque[str] = deque(state.get("last_palettes", [])[-2:], maxlen=2)
+    recent_shots: deque[str] = deque(state.get("last_shot_types", [])[-2:], maxlen=2)
+
+    # Auto-refill photo bank via 8-Criteria AI Vision Judge whenever unused catalog drops < 25!
+    unused_cnt, total_cnt = count_unused_catalog_photos(set(used_pexels))
+    print(f"[factory] Verified photo bank status: {unused_cnt} unused / {total_cnt} total")
+    if not args.dry_run and unused_cnt < 25 and load_gemini_vision_keys():
+        print(f"[factory] Photo bank running low ({unused_cnt} < 25) -> Auto-expanding with 8-Criteria AI Vision Judge...")
+        try:
+            expand_photo_bank(target_add=16, ai_count=4, source="hybrid")
+            reload_catalog()
+        except Exception as exc:
+            print(f"[factory] WARN: Auto photo bank refill skipped ({exc})")
 
     for idea in selected:
         iid = idea["id"]
@@ -94,13 +110,25 @@ def main() -> None:
         job_dir = JOBS_DIR / f"{iid}_{idea['slug']}"
         try:
             excl_set = set(used_pexels) | set(recent_local)
-            res = render_idea_to_video(idea, job_dir, exclude_scenes=excl_set)
+            res = render_idea_to_video(
+                idea,
+                job_dir,
+                exclude_scenes=excl_set,
+                exclude_palettes=set(recent_palettes),
+                exclude_shot_types=set(recent_shots),
+            )
             for sc_name in res.get("used_scenes", []):
-                if sc_name.startswith("pexels:"):
+                if sc_name.startswith(("pexels:", "ai:")):
                     if sc_name not in used_pexels:
                         used_pexels.append(sc_name)
                 elif sc_name:
                     recent_local.append(sc_name)
+            for pal in res.get("used_palettes", []):
+                if pal:
+                    recent_palettes.append(pal)
+            for st in res.get("used_shot_types", []):
+                if st:
+                    recent_shots.append(st)
             mp4_path: Path = res["mp4_path"]
             cover_path: Path = res["cover_path"]
             qc_sheet = job_dir / f"qc_sheet_{iid}.png"
@@ -138,8 +166,10 @@ def main() -> None:
                 "title_hashtag": idea["title_hashtag"],
                 "produced_at_vn": datetime.now(VN_TZ).strftime("%Y-%m-%d %H:%M:%S GMT+7"),
             }
-            state["used_pexels_ids"] = used_pexels[-260:]
+            state["used_pexels_ids"] = used_pexels[-280:]
             state["last_used_scenes"] = list(recent_local)
+            state["last_palettes"] = list(recent_palettes)
+            state["last_shot_types"] = list(recent_shots)
             save_state(state)
 
             summary_lines.append(f"• {iid} (#{sheet_row}): {idea['title_hashtag']}")

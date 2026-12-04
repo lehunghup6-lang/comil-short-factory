@@ -75,6 +75,7 @@ jobs:
       - name: Run Comil Short 10s Production Pipeline (Render -> QC -> Drive -> Sheet Comil Short -> Telegram)
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           GDRIVE_TOKENS_B64: ${{ secrets.GDRIVE_TOKENS_B64 }}
@@ -118,14 +119,15 @@ jobs:
             jobs/*/title_hashtag.txt
           retention-days: 7
 
-      - name: Commit updated produced_state.json back to GitHub
+      - name: Commit updated produced_state.json (and auto-refilled photo bank if any) back to GitHub
         if: always()
         run: |
           git config user.name "Comil Short Factory Bot"
           git config user.email "bot@comilshort.local"
-          git add state/produced_state.json
+          git add state/produced_state.json data/pexels_verified_catalog.json
+          if [ -d assets/scenes_ai ]; then git add assets/scenes_ai; fi
           if ! git diff --staged --quiet; then
-            git commit -m "chore(state): sync produced Comil Shorts state [skip ci]"
+            git commit -m "chore(state): sync produced Comil Shorts state & photo bank [skip ci]"
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               sleep 3

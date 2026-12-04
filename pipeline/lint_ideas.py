@@ -35,6 +35,14 @@ BANNED_PHRASES = [
 
 PLASTIC_AI_TERMS = ["pixar", "blender", "3d render", "cyberpunk", "neon glow", "hyperrealistic 8k"]
 BANNED_MEN_RE = re.compile(r"\b(father|dad|husband|man|male|grandpa|grandfather)\b", re.IGNORECASE)
+GAS_TOPIC_RE = re.compile(
+    r"ợ hơi|nấc|tích khí|đầy hơi|chướng bụng|bọt khí|khóc dạ đề|ọc sữa|nôn trớ|trào ngược|sôi bụng|xì hơi",
+    re.IGNORECASE,
+)
+AUTO_RESOLVE_RE = re.compile(
+    r"(?<!không\s)(?<!chẳng\s)(?<!chưa\s)(tự hết|tự giảm|tự khỏi|tự biến mất|tự tiêu)",
+    re.IGNORECASE,
+)
 
 
 def strip_accents(s: str) -> str:
@@ -127,9 +135,22 @@ def lint_idea(idea: dict) -> list[str]:
     if not idea.get("include_comil"):
         if "comil" in idea.get("title_hashtag", "").lower():
             errs.append("include_comil=False nhưng title_hashtag vẫn chứa 'comil'")
-        for ai, tup in enumerate(idea.get("s2_answers", []), 1):
-            if "comil" in "".join(tup[:3]).lower():
-                errs.append(f"include_comil=False nhưng s2_answers[{ai}] vẫn nhắc 'comil'")
+        for sc_chk in ("s1_answers", "s2_answers"):
+            for ai, tup in enumerate(idea.get(sc_chk, []), 1):
+                if "comil" in "".join(tup[:3]).lower():
+                    errs.append(f"include_comil=False nhưng {sc_chk}[{ai}] vẫn nhắc 'comil'")
+
+    # 4c. Medical Gas Rule (CS-011+): Never say 'tự hết / tự giảm / tự khỏi' on gas/burp/hiccup/colic/spitup topics!
+    if int(idea.get("order", 999)) >= 11:
+        topic_blob = f"{idea.get('q1_audio','')} {idea.get('s1_comment_text','')} {idea.get('slug','')}"
+        if GAS_TOPIC_RE.search(topic_blob):
+            s1_blob = " ".join("".join(t[:3]) for t in idea.get("s1_answers", []))
+            for fld_name, fld_txt in (("s1_answers", s1_blob), ("fb_reels_caption", idea.get("fb_reels_caption", ""))):
+                bad_auto = AUTO_RESOLVE_RE.findall(fld_txt)
+                if bad_auto:
+                    errs.append(
+                        f"{fld_name}: chủ đề khí tích/ợ hơi/nấc cụt KHÔNG được nói '{bad_auto[0]}' — phải nhấn mạnh xử lý phần khí tích trong bụng!"
+                    )
 
     # 5. Column A: fb_reels_caption (legacy Make.com format)
     cap = idea["fb_reels_caption"].strip()
