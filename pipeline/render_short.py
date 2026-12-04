@@ -364,11 +364,11 @@ def build_organic_master_audio(q1_res: dict[str, Any], audio_dir: Path, seed_int
         if len(piano) < n_tot:
             piano = np.tile(piano_full, (n_tot // len(piano_full)) + 2)[:n_tot].copy()
         rms_p = float(np.sqrt(np.mean(piano ** 2)) + 1e-6)
-        piano *= (0.072 / rms_p)
+        piano *= (0.098 / rms_p)
 
         win = int(0.28 * SAMPLE_RATE)
         env = np.convolve(np.abs(voice_track), np.ones(win, dtype=np.float32) / win, mode="same")
-        duck = 1.0 - 0.64 * np.clip(env / 0.045, 0.0, 1.0)
+        duck = 1.0 - 0.68 * np.clip(env / 0.045, 0.0, 1.0)
         piano *= duck
         fi = min(n_tot, int(0.35 * SAMPLE_RATE))
         fo = min(n_tot, int(0.75 * SAMPLE_RATE))

@@ -106,7 +106,7 @@ IDEAS_P1_NON_TRO = [
         "s2_comment_text": "Gặp nôn vọt nhiều lần mẹ cần làm gì ngay?",
         "s2_answers": [
             ["1. Nghiêng đầu bé ", "sang 1 bên", " tránh sặc sữa", "cyan"],
-            ["2. Theo dõi ", "số tã ướt", " và dấu hiệu mất nước", "amber"],
+            ["2. Theo dõi ", "số tã ướt", " & độ tỉnh táo của bé", "amber"],
             ["3. Đưa bé ", "đi khám nhi ngay", " nếu nôn vọt liên tục", "pink"],
         ],
         "s1_photo_prompt": "Candid 35mm cool bright daylight photograph of an attentive young Vietnamese mother holding her newborn baby upright beside a bright modern white apartment balcony with airy blue-white curtains, uncluttered white wall in upper 40 percent of frame",
@@ -252,7 +252,7 @@ IDEAS_P1_NON_TRO = [
         "s1_photo_prompt": "Candid 35mm daylight photograph of a thoughtful young Vietnamese mother sitting at a wooden kitchen table holding a baby milk bottle gently while looking lovingly at her baby in a high chair or bouncer nearby, bright clean plaster wall filling upper 38 percent of vertical frame",
         "s2_photo_prompt": "",
         "title_hashtag": "Đổi đủ loại sữa mát mà con vẫn ọc sữa, vì sao vậy mẹ? #doisua #ocsua #comil #shorts",
-        "fb_reels_caption": "ĐỔI ĐỦ LOẠI SỮA MÁT MÀ CON VẪN ỌC SỮA: ĐỪNG VỘI ĐỔI TIẾP MẸ ƠI! 🍼💬\n\n💬 Thấy con hay trớ, phản xạ đầu tiên của nhiều mẹ là đổi ngay sang loại sữa công thức khác đắt tiền hơn, nhưng đổi đến hộp thứ ba con vẫn đầy hơi ọc sữa.\n\n💡 Việc thay đổi sữa liên tục khiến hệ tiêu hóa non nớt không kịp thích nghi. Trong khi đó, thủ phạm chính thường nằm ở lượng bọt khí tích tụ trong dạ dày đẩy ngược sữa lên.\n\n💧 Nếu bé không nổi mẩn hay đi phân nhầy máu do dị ứng đạm, mẹ hãy giữ ổn định sữa đang dùng và kết hợp sản phẩm Comil chứa thành phần Simethicone cùng men Saccharomyces boulardii để làm xẹp bọt khí cho bé nhé.\n\n#comil #doisua #ocsua #nontro #mevabe #reels",
+        "fb_reels_caption": "ĐỔI ĐỦ LOẠI SỮA MÁT MÀ CON VẪN ỌC SỮA: ĐỪNG VỘI ĐỔI TIẾP MẸ ƠI! 🍼💬\n\n💬 Thấy con hay trớ, phản xạ đầu tiên của nhiều mẹ là đổi ngay sang loại sữa công thức khác đắt tiền hơn, nhưng đổi đến hộp thứ ba con vẫn đầy hơi ọc sữa.\n\n💡 Việc thay đổi sữa liên tục khiến hệ tiêu hóa non nớt không kịp thích nghi. Trong khi đó, thủ phạm chính thường nằm ở lượng bọt khí tích tụ trong bụng đẩy ngược sữa lên.\n\n💧 Nếu bé không có dấu hiệu dị ứng đạm sữa, mẹ hãy giữ ổn định sữa đang dùng và kết hợp sản phẩm Comil chứa thành phần Simethicone cùng men Saccharomyces boulardii để xử lý phần khí tích trong bụng cho bé nhé.\n\n#comil #doisua #ocsua #nontro #mevabe #reels",
     },
     {
         "slug": "be-tro-sua-ra-mui-xu-tri-sao-cho-an-toan",
@@ -275,12 +275,12 @@ IDEAS_P1_NON_TRO = [
         "s2_answers": [
             ["1. Nghiêng đầu & thân bé ", "sang 1 bên", " cho sữa chảy ra", "mint"],
             ["2. Lau miệng trước, ", "hút nhẹ mũi", " bằng bóng hút", "cyan"],
-            ["3. Cho nghỉ ", "30 phút", " mới bú lại, khám nếu tím tái", "pink"],
+            ["3. Cho nghỉ ", "30 phút", " mới bú lại, khám nếu khó thở", "pink"],
         ],
         "s1_photo_prompt": "Candid 35mm overhead flatlay daylight photograph of clean folded sage-green baby muslin cloths, tiny sterile saline vials and soft white gauze neatly laid on bright linen, airy open space filling upper 40 percent of frame",
         "s2_photo_prompt": "Candid 35mm daylight photograph of a calm Vietnamese mother gently holding her comforted newborn upright against her shoulder after calming down in a bright airy bedroom, uncluttered soft beige wall occupying upper 38 percent of frame, authentic film warmth",
         "title_hashtag": "Bé trớ sữa trào ra mũi: 3 bước xử trí an toàn mẹ cần nhớ #ocsua #socuu #mevabe #shorts",
-        "fb_reels_caption": "BÉ TRỚ SỮA TRÀO RA MŨI: 3 BƯỚC XỬ TRÍ AN TOÀN MẸ NHỚ LƯU NGAY! 👶💧\n\n💬 Khoảnh khắc thấy sữa trào cả ra mũi con khiến mẹ nào cũng thót tim, nhưng phản xạ bế xốc đứng bé dậy ngay lúc đó lại rất dễ làm sữa sặc ngược vào đường thở.\n\n✨ Mẹ hãy hít sâu giữ bình tĩnh và làm đúng 3 bước: nghiêng ngay đầu và thân bé sang một bên để sữa chảy tự nhiên ra ngoài; lau sạch miệng trước rồi mới hút nhẹ mũi; cho bé nghỉ yên 30 phút trước khi bú lại.\n\n🌿 Nếu bé có biểu hiện ho sặc kéo dài, thở khò khè hoặc tím tái, mẹ cần đưa bé tới cơ sở y tế kiểm tra ngay nhé.\n\n#ocsua #trosuaramui #chamsocbesosinh #mevabe #kynangchambesosinh #reels",
+        "fb_reels_caption": "BÉ TRỚ SỮA TRÀO RA MŨI: 3 BƯỚC XỬ TRÍ AN TOÀN MẸ NHỚ LƯU NGAY! 👶💧\n\n💬 Khoảnh khắc thấy sữa trào cả ra mũi con khiến mẹ nào cũng thót tim, nhưng phản xạ bế xốc đứng bé dậy ngay lúc đó lại rất dễ làm sữa sặc ngược vào đường thở.\n\n✨ Mẹ hãy hít sâu giữ bình tĩnh và làm đúng 3 bước: nghiêng ngay đầu và thân bé sang một bên để sữa chảy tự nhiên ra ngoài; lau sạch miệng trước rồi mới hút nhẹ mũi; cho bé nghỉ yên 30 phút trước khi bú lại.\n\n🌿 Nếu bé có biểu hiện ho sặc kéo dài, thở khò khè hoặc bất thường, mẹ cần đưa bé tới bác sĩ nhi kiểm tra ngay nhé.\n\n#ocsua #trosuaramui #chamsocbesosinh #mevabe #kynangchambesosinh #reels",
     },
     {
         "slug": "sua-me-vat-ra-binh-hay-oc-sua-hon-ti-truc-tiep",
@@ -372,11 +372,11 @@ IDEAS_P1_NON_TRO = [
         "include_comil": False,
         "surface_id": 1,
         "cover_l1": "Cho Bé Bú Nằm",
-        "cover_l2": "CÓ DỄ TRỚ & VIÊM TAI?",
+        "cover_l2": "CÓ DỄ TRỚ & SẶC TAI?",
         "cover_l3": "SỰ THẬT MẸ CẦN BIẾT",
-        "q1_audio": "Đêm mệt quá mẹ hay cho con bú nằm, làm vậy có dễ gây ọc sữa và viêm tai không ạ?",
+        "q1_audio": "Đêm mệt quá mẹ hay cho con bú nằm, làm vậy có dễ gây ọc sữa và ảnh hưởng vùng tai của bé không ạ?",
         "s1_comment_meta": "Mẹ hỏi thật lòng",
-        "s1_comment_text": "Đêm cho con bú nằm có dễ bị trớ và viêm tai giữa không?",
+        "s1_comment_text": "Đêm cho con bú nằm có dễ bị trớ và ảnh hưởng vùng tai không?",
         "s1_answers": [
             ["Bú bình nằm ngang ", "sữa dễ tràn vòi nhĩ tai", "", "pink"],
             ["Cũng dễ ", "trào ngược lên mũi", " & sặc sữa", "amber"],
@@ -391,8 +391,8 @@ IDEAS_P1_NON_TRO = [
         ],
         "s1_photo_prompt": "Candid 35mm soft morning daylight photograph of a relaxed Vietnamese mother semi-reclined against pillows cradling her newborn baby with baby's head elevated comfortably during feeding on a cozy linen bed, clean warm cream wall occupying upper 38 percent of frame",
         "s2_photo_prompt": "Candid 35mm bright natural daylight photograph of a gentle Vietnamese mother sitting comfortably on a modern cool-gray living room sofa feeding her baby a milk bottle with baby's head elevated safely at 45 degrees, clean white wall filling upper 40 percent of frame",
-        "title_hashtag": "Cho bé bú nằm đêm có dễ gây ọc sữa và viêm tai giữa? #bunam #ocsua #mevabe #shorts",
-        "fb_reels_caption": "CHO BÉ BÚ NẰM CÓ DỄ GÂY ỌC SỮA VÀ VIÊM TAI GIỮA KHÔNG? 🌙👶\n\n💬 Đêm thức giấc nhiều lần mệt lả, nhiều mẹ chọn nằm cho con bú để đỡ đau lưng nhưng vẫn thấp thỏm lo bé bị trớ hoặc sữa tràn lên tai.\n\n✨ Nguy cơ cao nhất nằm ở việc cho bé nằm ngửa phẳng ngậm bình sữa, vì vòi nhĩ trẻ nhỏ ngắn và nằm ngang nên sữa dễ chảy ngược vào mũi và tai giữa. Bú mẹ nằm đúng tư thế an toàn hơn nhưng vẫn cần chú ý độ cao đầu.\n\n🌿 Khi bú bình mẹ luôn nâng đầu bé nghiêng 30 đến 45 độ, tuyệt đối không để con vừa nằm vừa ngậm bình ngủ quên nhé.\n\n#bunam #ocsua #viemtaigiua #chamsocbesosinh #mevabe #reels",
+        "title_hashtag": "Cho bé bú nằm đêm có dễ gây ọc sữa & ảnh hưởng vùng tai? #bunam #ocsua #mevabe #shorts",
+        "fb_reels_caption": "CHO BÉ BÚ NẰM CÓ DỄ GÂY ỌC SỮA VÀ ẢNH HƯỞNG VÙNG TAI KHÔNG? 🌙👶\n\n💬 Đêm thức giấc nhiều lần mệt lả, nhiều mẹ chọn nằm cho con bú để đỡ đau lưng nhưng vẫn thấp thỏm lo bé bị trớ hoặc sữa tràn lên tai.\n\n✨ Nguy cơ cao nhất nằm ở việc cho bé nằm ngửa phẳng ngậm bình sữa, vì cấu tạo vùng tai mũi họng trẻ nhỏ ngắn và nằm ngang nên sữa dễ chảy ngược sang tai và mũi. Bú mẹ nằm đúng tư thế an toàn hơn nhưng vẫn cần chú ý độ cao đầu.\n\n🌿 Khi bú bình mẹ luôn nâng đầu bé nghiêng 30 đến 45 độ, tuyệt đối không để con vừa nằm vừa ngậm bình ngủ quên nhé.\n\n#bunam #ocsua #chamsocbesosinh #mevabe #reels",
     },
     {
         "slug": "dang-bu-ngon-bong-nha-ti-uon-lung-khoc-thet",
@@ -491,7 +491,7 @@ IDEAS_P1_NON_TRO = [
         "s1_comment_text": "Pha sữa đặc thêm nửa muỗng để con mau lớn được không?",
         "s1_answers": [
             ["Cấm pha ", "đặc hơn hướng dẫn", " vỏ lon", "pink"],
-            ["Đạm vón khó tiêu, ", "tích khí bụng & hại thận", "", "amber"],
+            ["Đạm vón khó tiêu, ", "tích khí & quá tải bé", "", "amber"],
             ["Đong gạt ngang, ", "xoay tròn bình", " tránh bọt", "mint"],
         ],
         "s2_comment_meta": "Chuẩn 3 đúng khi pha",
@@ -504,7 +504,7 @@ IDEAS_P1_NON_TRO = [
         "s1_photo_prompt": "Candid 35mm crisp modern white-tile kitchen daylight photograph of a Vietnamese mother carefully measuring baby formula scoop level over a clear glass bottle on a clean white countertop, uncluttered bright white wall filling upper 40 percent of frame",
         "s2_photo_prompt": "Candid 35mm daylight photograph of a Vietnamese mother gently swirling a warm baby bottle in circular motion by a sunny kitchen window checking temperature on her wrist, clean neutral wall occupying upper 38 percent of frame, authentic everyday home scene",
         "title_hashtag": "Pha sữa đặc hơn để con mau lớn? Coi chừng đầy bụng, trớ #phasua #ocsua #mevabe #shorts",
-        "fb_reels_caption": "PHA SỮA ĐẶC HƠN ĐỂ CON MAU LỚN: LẦM TƯỞNG GÂY ĐẦY BỤNG, ỌC SỮA! 🍼💡\n\n💬 Sợ con còi nên nhiều mẹ hoặc ông bà hay đong thêm nửa muỗng sữa bột cho đậm đà, nhưng kết quả là bé vừa hay trớ vừa dễ táo bón.\n\n✨ Sữa pha quá đặc khiến đạm và khoáng chất quá tải so với dạ dày non nớt, sữa lưu lâu gây đầy bụng chướng hơi và còn tăng áp lực lên thận của bé.\n\n🌿 Mẹ nhớ luôn đong đúng tỷ lệ nước trước bột sau bằng muỗng gạt ngang, đúng nhiệt độ trên lon và xoay tròn bình nhẹ nhàng để sữa tan mịn ít bọt khí nhé.\n\n#phasua #suacongthuc #ocsua #dayhoi #mevabe #reels",
+        "fb_reels_caption": "PHA SỮA ĐẶC HƠN ĐỂ CON MAU LỚN: LẦM TƯỞNG GÂY ĐẦY BỤNG, ỌC SỮA! 🍼💡\n\n💬 Sợ con còi nên nhiều mẹ hoặc ông bà hay đong thêm nửa muỗng sữa bột cho đậm đà, nhưng kết quả là bé vừa hay trớ vừa dễ táo bón.\n\n✨ Sữa pha quá đặc khiến đạm và khoáng chất quá tải so với chiếc bụng non nớt, sữa lưu lâu gây đầy bụng chướng hơi và làm cơ thể bé phải làm việc vất vả hơn.\n\n🌿 Mẹ nhớ luôn đong đúng tỷ lệ nước trước bột sau bằng muỗng gạt ngang, đúng nhiệt độ trên lon và xoay tròn bình nhẹ nhàng để sữa tan mịn ít bọt khí nhé.\n\n#phasua #suacongthuc #ocsua #dayhoi #mevabe #reels",
     },
     {
         "slug": "be-non-tro-sinh-ly-den-may-thang-thi-do",

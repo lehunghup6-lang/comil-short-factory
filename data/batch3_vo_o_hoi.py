@@ -548,18 +548,18 @@ IDEAS_P3_VO_O_HOI = [
         "s1_answers": [
             ["Dễ do ", "khí tích đẩy sữa dội lên họng", "", "pink"],
             ["Vỗ ợ kỹ, ", "xử lý khí tích trong bụng", " & bế 20p", "mint"],
-            ["Vệ sinh mũi 0,9%, ", "khám nếu sốt hay rút lõm", "", "cyan"],
+            ["Vệ sinh mũi 0,9%, ", "khám nếu sốt hay thở mệt", "", "cyan"],
         ],
         "s2_comment_meta": "Xử lý đúng hướng",
         "s2_comment_text": "Mẹ chăm sóc sao để giảm khò khè sau cữ bú?",
         "s2_answers": [
             ["1. Vỗ ợ kỹ, ", "giữ thẳng 20 phút", " sau mỗi cữ bú", "mint"],
             ["2. Vệ sinh mũi họng bằng ", "nước muối sinh lý 0,9%", "", "cyan"],
-            ["3. Đi khám nhi ngay nếu ", "thở rút lõm ngực hoặc sốt", "", "pink"],
+            ["3. Đi khám nhi ngay nếu ", "bé sốt hoặc thở nhanh mệt", "", "pink"],
         ],
         "s1_photo_prompt": "Candid 35mm bright daylight photograph of an attentive Vietnamese mother holding her 3-month-old baby upright against her chest listening gently near a sunlit window in a clean cozy nursery, uncluttered cream wall occupying upper 38 percent of vertical frame",
         "s2_photo_prompt": "Candid 35mm overhead flatlay daylight photograph of clean folded sage-green baby muslin cloths, sterile tiny saline vials and soft baby bib on bright pale linen surface, open clean minimal upper 40 percent of frame",
         "title_hashtag": "Bé không sốt mà sau bú cứ ho húng hắng, khò khè là bị sao? #khokhe #ocsua #mevabe #shorts",
-        "fb_reels_caption": "BÉ KHÔNG SỐT MÀ SAU BÚ CỨ HO HÚNG HẮNG, KHÒ KHÈ: DO ĐÂU MẸ NHỈ? 👶💬\n\n💬 Thấy con không sổ mũi, không sốt nhưng cứ bú xong nằm xuống là húng hắng ho nhẹ và nghe khò khè ở cổ, nhiều mẹ vội lo bé bị viêm đường hô hấp.\n\n💡 Một nguyên nhân rất hay bị bỏ qua là bọt khí trong dạ dày đẩy nhẹ dịch sữa trào ngược lên chạm vùng hầu họng, gây kích ứng phản xạ ho và tạo tiếng khò khè vướng sữa.\n\n🌿 Mẹ nhớ vỗ ợ kỹ, giữ bé thẳng lưng 20 phút sau bú, vệ sinh mũi nhẹ bằng nước muối sinh lý 0,9% và đưa con đi khám ngay nếu bé sốt hoặc thở nhanh rút lõm ngực nhé.\n\n#khokhe #traonguoc #ocsua #chamsocbesosinh #mevabe #reels",
+        "fb_reels_caption": "BÉ KHÔNG SỐT MÀ SAU BÚ CỨ HO HÚNG HẮNG, KHÒ KHÈ: DO ĐÂU MẸ NHỈ? 👶💬\n\n💬 Thấy con không sổ mũi, không sốt nhưng cứ bú xong nằm xuống là húng hắng ho nhẹ và nghe khò khè ở cổ, nhiều mẹ vội lo con có vấn đề đường hô hấp.\n\n💡 Một nguyên nhân rất hay bị bỏ qua là phần khí tích trong bụng đẩy nhẹ dịch sữa trào ngược lên chạm vùng hầu họng, gây kích ứng phản xạ ho và tạo tiếng khò khè vướng sữa.\n\n🌿 Mẹ nhớ chủ động xử lý khí tích trong bụng, vỗ ợ kỹ, giữ bé thẳng lưng 20 phút sau bú, vệ sinh mũi nhẹ bằng nước muối sinh lý 0,9% và đưa con đi khám ngay nếu bé sốt hoặc thở nhanh mệt nhé.\n\n#khokhe #traonguoc #ocsua #chamsocbesosinh #mevabe #reels",
     },
 ]

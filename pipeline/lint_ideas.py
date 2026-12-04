@@ -43,6 +43,14 @@ AUTO_RESOLVE_RE = re.compile(
     r"(?<!không\s)(?<!chẳng\s)(?<!chưa\s)(tự hết|tự giảm|tự khỏi|tự biến mất|tự tiêu)",
     re.IGNORECASE,
 )
+# Platform-sensitive medical/organ/graphic words that trigger TikTok/FB Reels/YT Shorts reach suppression (enforced CS-013+)
+PLATFORM_SENSITIVE_RE = re.compile(
+    r"(?<!\w)(máu|gan|thận|phổi|não|hậu môn|bào tử|clostridium|ngộ độc|tím tái|tiêu chảy|đi viện|bệnh viện|cấp cứu|"
+    r"viêm tai|viêm mũi|viêm phổi|viêm ruột|viêm|chết|tiêu diệt|diệt|rách|trầy xước|bỏng|rút lõm|mất nước|axit|"
+    r"nhiễm trùng|xuất huyết|co giật|tử vong|bệnh lý|điều trị|chữa bệnh)(?!\w)",
+    re.IGNORECASE,
+)
+PLATFORM_SAFE_EXCEPTIONS_RE = re.compile(r"cẩn thận|não cá vàng", re.IGNORECASE)
 
 
 def strip_accents(s: str) -> str:
@@ -151,6 +159,23 @@ def lint_idea(idea: dict) -> list[str]:
                     errs.append(
                         f"{fld_name}: chủ đề khí tích/ợ hơi/nấc cụt KHÔNG được nói '{bad_auto[0]}' — phải nhấn mạnh xử lý phần khí tích trong bụng!"
                     )
+
+    # 4d. Platform Censorship Safety Rule (CS-013+): Ban sensitive organ/blood/graphic/clinical words (máu, gan, thận, não, viêm, chết, diệt...)
+    if int(idea.get("order", 999)) >= 13:
+        chk_fields = [
+            ("cover", f"{idea.get('cover_l1','')} {idea.get('cover_l2','')} {idea.get('cover_l3','')}"),
+            ("q1_audio", idea.get("q1_audio", "")),
+            ("s1_comment_text", idea.get("s1_comment_text", "")),
+            ("s1_answers", " ".join("".join(t[:3]) for t in idea.get("s1_answers", []))),
+            ("s2_answers", " ".join("".join(t[:3]) for t in idea.get("s2_answers", []))),
+            ("title_hashtag", idea.get("title_hashtag", "")),
+            ("fb_reels_caption", idea.get("fb_reels_caption", "")),
+        ]
+        for fld_name, fld_txt in chk_fields:
+            cleaned = PLATFORM_SAFE_EXCEPTIONS_RE.sub("", fld_txt or "")
+            bad_sens = sorted(set(m.group(0).lower() for m in PLATFORM_SENSITIVE_RE.finditer(cleaned)))
+            if bad_sens:
+                errs.append(f"{fld_name}: chứa từ nhạy cảm dễ bóp tương tác TikTok/FB/YT {bad_sens}")
 
     # 5. Column A: fb_reels_caption (legacy Make.com format)
     cap = idea["fb_reels_caption"].strip()

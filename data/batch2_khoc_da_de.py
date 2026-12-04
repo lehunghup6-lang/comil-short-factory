@@ -155,7 +155,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "s1_comment_text": "Hơ lá trầu không đắp bụng trẻ sơ sinh có nên làm không?",
         "s1_answers": [
             ["Lá trầu chỉ ấm da, ", "không hết khí bụng", "", "amber"],
-            ["Da sơ sinh mỏng ", "rất dễ bị bỏng rát", "", "pink"],
+            ["Da sơ sinh mỏng ", "rất dễ bị kích ứng nóng", "", "pink"],
             ["Hãy ", "xử lý khí tích trong bụng", " bằng xoa ấm", "mint"],
         ],
         "s2_comment_meta": "Cách làm ấm an toàn",
@@ -163,12 +163,12 @@ IDEAS_P2_KHOC_DA_DE = [
         "s2_answers": [
             ["1. Xoa ấm ", "hai lòng bàn tay mẹ", " rồi áp lên bụng bé", "mint"],
             ["2. Tắm nước ấm ", "37–38 độ", " & massage nhẹ chiều kim", "cyan"],
-            ["3. Tránh tuyệt đối ", "hơ than kín phòng", " dễ ngộ độc khí", "pink"],
+            ["3. Tránh tuyệt đối ", "hơ than kín phòng", " rất ngạt khí", "pink"],
         ],
         "s1_photo_prompt": "Candid 35mm daylight photograph of a young Vietnamese mother and gentle older Vietnamese grandmother talking warmly together near a sunny window while baby sleeps peacefully in a crib behind, clean warm ivory wall occupying upper 38 percent of frame, authentic family life",
         "s2_photo_prompt": "Candid 35mm natural daylight photograph of a Vietnamese mother gently rubbing her warm palms over her relaxed baby's soft belly on a clean quilted cotton bed in morning sunlight, clean uncluttered beige wall in upper 38 percent of frame",
         "title_hashtag": "Hơ lá trầu không đắp bụng cho bé đỡ khóc dạ đề: có an toàn? #khocdade #meodangian #mevabe #shorts",
-        "fb_reels_caption": "HƠ LÁ TRẦU KHÔNG ĐẮP BỤNG CHO BÉ ĐỠ KHÓC DẠ ĐỀ: MẸ CẦN LƯU Ý! 🌿👶\n\n💬 Ở nhiều gia đình Việt, khi bé hay khóc đêm hoặc đầy bụng, ông bà thường mách hơ lá trầu không đắp lên rốn và bụng con cho ấm.\n\n✨ Độ ấm nhẹ có thể giúp bé dễ chịu thoáng qua bên ngoài da, nhưng không giải quyết được bọt khí sâu trong ruột. Hơn nữa, da trẻ sơ sinh cực kỳ mỏng manh, rất dễ bị bỏng nhiệt hoặc kích ứng tinh dầu nếu lá quá nóng.\n\n💡 Cách an toàn nhất là mẹ xoa ấm hai lòng bàn tay mình để massage nhẹ bụng con theo chiều kim đồng hồ và tuyệt đối không hơ than trong phòng kín nhé.\n\n#khocdade #latraukhong #meodangian #chamsocbesosinh #mevabe #reels",
+        "fb_reels_caption": "HƠ LÁ TRẦU KHÔNG ĐẮP BỤNG CHO BÉ ĐỠ KHÓC DẠ ĐỀ: MẸ CẦN LƯU Ý! 🌿👶\n\n💬 Ở nhiều gia đình Việt, khi bé hay khóc đêm hoặc đầy bụng, ông bà thường mách hơ lá trầu không đắp lên rốn và bụng con cho ấm.\n\n✨ Độ ấm nhẹ có thể giúp bé dễ chịu thoáng qua bên ngoài da, nhưng không giải quyết được phần khí tích sâu trong bụng. Hơn nữa, da trẻ sơ sinh cực kỳ mỏng manh, rất dễ bị kích ứng nhiệt hoặc tinh dầu nếu lá quá nóng.\n\n💡 Cách an toàn nhất là mẹ xoa ấm hai lòng bàn tay mình để massage nhẹ bụng con theo chiều kim đồng hồ và tuyệt đối không hơ than trong phòng kín nhé.\n\n#khocdade #latraukhong #meodangian #chamsocbesosinh #mevabe #reels",
     },
     {
         "slug": "be-di-lai-thi-nin-dat-xuong-lai-khoc",
@@ -294,8 +294,8 @@ IDEAS_P2_KHOC_DA_DE = [
         "s1_comment_meta": "Cảnh báo chăm bé sơ sinh",
         "s1_comment_text": "Bế rung lắc, nhún mạnh để dỗ con khóc có nguy hiểm không?",
         "s1_answers": [
-            ["Cổ & não sơ sinh ", "cực kỳ non yếu", "", "pink"],
-            ["Rung lắc mạnh dễ ", "tổn thương não", " & ọc sữa", "amber"],
+            ["Vùng đầu cổ sơ sinh ", "cực kỳ non yếu", "", "pink"],
+            ["Rung lắc mạnh ", "rất nguy hiểm đầu cổ", " & dễ ọc", "amber"],
             ["Luôn đỡ chắc gáy, ", "chỉ đung đưa thật êm", "", "mint"],
         ],
         "s2_comment_meta": "Cách dỗ vừa êm vừa an toàn",
