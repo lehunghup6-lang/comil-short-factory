@@ -118,7 +118,7 @@ def main() -> None:
                 exclude_shot_types=set(recent_shots),
             )
             for sc_name in res.get("used_scenes", []):
-                if sc_name.startswith(("pexels:", "ai:")):
+                if sc_name.startswith(("pexels:", "ai:", "vn:")):
                     if sc_name not in used_pexels:
                         used_pexels.append(sc_name)
                 elif sc_name:

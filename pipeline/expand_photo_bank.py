@@ -48,67 +48,78 @@ from .photo_judge import judge_photo_batch, judge_single_photo
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
-# Deep diverse Pexels queries across all 10 buckets (zero men!)
+# Deep diverse Pexels queries across all 10 buckets:
+# STRICTLY East/Southeast Asian mothers & babies + universal baby feet/hands/crib/bottle/nursery details (ZERO Western faces, ZERO men!)
 EXPAND_PEXELS_QUERIES: dict[str, list[str]] = {
     "bottle_feeding": [
-        "mother feeding baby milk bottle",
-        "baby bottle warm milk nursery",
-        "newborn drinking milk bottle home",
+        "baby milk bottle close up",
         "asian mother feeding baby bottle",
+        "asian baby drinking milk bottle",
+        "clear baby bottle warm milk nursery",
+        "baby bottle pastel towel table",
     ],
     "baby_feet_hands": [
         "newborn baby feet white blanket",
         "tiny baby hand holding mother finger",
         "baby toes cotton bedsheet macro",
-        "mother holding newborn tiny feet",
+        "newborn tiny feet hands macro",
+        "baby feet knitted blanket close up",
     ],
     "tummy_massage_care": [
-        "mother gentle baby massage home",
-        "baby wrapped soft bath towel",
-        "mother caring newborn changing blanket",
-        "mother rubbing newborn tummy gentle",
+        "asian mother caring baby bed",
+        "newborn baby wrapped soft bath towel",
+        "baby feet massage gentle hands",
+        "asian baby lying soft towel care",
+        "newborn baby diaper blanket hands",
     ],
     "sleeping_crib": [
-        "asian baby sleeping crib peaceful",
-        "newborn sleeping white cotton crib",
-        "baby sleeping pastel nursery blanket",
-        "sleeping newborn baby close up bed",
+        "asian baby sleeping peaceful bed",
+        "asian newborn sleeping crib blanket",
+        "japanese baby sleeping white sheet",
+        "korean newborn baby sleeping cozy",
+        "baby sleeping swaddle blanket tucked",
     ],
     "evening_colic": [
-        "mother comforting baby warm lamp bedroom",
-        "mother hugging newborn cozy room evening",
-        "asian mother soothing baby dim light",
-        "mother rocking baby night bedroom",
+        "asian mother hugging baby indoor",
+        "asian mother comforting baby bedroom",
+        "asian baby sleeping night lamp",
+        "baby hands blanket cozy bedroom light",
+        "japanese mother holding baby home",
     ],
     "outdoor_park": [
         "asian mother baby green park outdoor",
-        "mother holding baby sunny garden trees",
-        "mother pushing baby stroller leafy park",
-        "asian woman smiling with baby outdoors",
+        "japanese mother baby sunny park",
+        "vietnamese mother baby garden outdoor",
+        "asian woman smiling holding baby outdoor",
+        "baby stroller sunny park path",
     ],
     "baby_play_smile": [
         "asian baby smiling lying on bed",
-        "happy baby tummy time playmat room",
-        "cute baby laughing pastel nursery",
-        "smiling infant sitting soft mat",
+        "asian cute baby laughing bed",
+        "japanese baby playing mat room",
+        "korean baby cute smiling indoor",
+        "asian toddler baby sitting bright bed",
     ],
     "nursery_flatlay": [
         "minimal wooden baby crib sunlit room",
-        "folded pastel baby clothes muslin flatlay",
-        "clean modern baby nursery corner",
-        "baby care towel cotton nursery minimal",
+        "folded pastel baby clothes flatlay",
+        "baby booties muslin blanket nursery",
+        "clean modern baby nursery crib room",
+        "baby socks pacifier blanket minimal",
     ],
     "mom_burp_soothe": [
-        "mother holding newborn baby on shoulder",
-        "mother gently patting baby back home",
-        "asian mother cuddling newborn shoulder",
-        "mother holding sleeping baby upright",
+        "asian mother holding newborn shoulder",
+        "japanese mother holding baby home",
+        "korean mother hugging baby indoor",
+        "asian mother soothing newborn bedroom",
+        "newborn baby resting blanket cozy",
     ],
     "mom_cradle_home": [
-        "asian mother cradling newborn window light",
-        "young asian mother smiling holding baby",
-        "mother holding newborn modern living room",
-        "vietnamese mother and baby home daylight",
+        "asian mother cradling newborn home",
+        "vietnamese mother baby home light",
+        "japanese mother smiling with baby",
+        "korean mother holding baby window",
+        "asian mother baby bed morning light",
     ],
 }
 
@@ -439,7 +450,7 @@ def _expand_pexels_photos(
         for q in queries:
             if len(batch_imgs) >= 6:
                 break
-            page = rng.randint(2, 6)
+            page = rng.randint(1, 5)
             try:
                 r = requests.get(
                     "https://api.pexels.com/v1/search",

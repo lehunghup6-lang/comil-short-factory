@@ -55,66 +55,67 @@ BAD_MISC_RE = re.compile(
 )
 OFF_DEMOGRAPHIC_RE = re.compile(
     r"\b(african|black woman|black mother|black baby|black child|blonde|blond|"
-    r"redhead|ginger|blue eyes|braids|dreadlocks|hijab|turban|indian|saree|sari)\b",
+    r"redhead|ginger|blue eyes|green eyes|caucasian|european|western|hispanic|"
+    r"latina|braids|dreadlocks|hijab|turban|indian|saree|sari|curly blonde|fair hair)\b",
     re.IGNORECASE,
 )
 ASIAN_OR_UNIVERSAL_RE = re.compile(
     r"\b(asian|vietnamese|japanese|korean|chinese|east asian|feet|foot|toes|hands|hand|"
-    r"bottle|milk|crib|bassinet|blanket|nursery|clothes|muslin|diaper|toy|pacifier|pillow|sheet)\b",
+    r"bottle|milk|crib|bassinet|blanket|nursery|clothes|muslin|diaper|toy|pacifier|pillow|sheet|socks|booties|stroller)\b",
     re.IGNORECASE,
 )
 
-# Maps prompt keywords -> (primary_catalog_bucket, live_pexels_queries)
+# Maps prompt keywords -> (primary_catalog_bucket, live_pexels_queries) — Strictly Asian OR universal baby detail!
 TOPIC_BUCKET_RULES: list[tuple[str, list[str], list[str]]] = [
     (
         "bottle_feeding",
         ["bottle", "formula", "scoop", "nipple", "drying", "swirl", "warming", "kitchen", "milk foam", "white-tile"],
-        ["baby milk bottle feeding", "mother feeding baby bottle", "baby bottle milk"],
+        ["baby milk bottle close up", "asian mother feeding baby bottle", "asian baby drinking milk bottle"],
     ),
     (
         "baby_feet_hands",
         ["feet", "toes", "macro", "kicking"],
-        ["newborn baby feet blanket", "baby feet white sheet", "baby tiny hands mother"],
+        ["newborn baby feet blanket", "baby feet white sheet", "baby tiny hands mother finger"],
     ),
     (
         "tummy_massage_care",
         ["massage", "tummy", "bicycle", "bath", "towel", "diaper", "changing"],
-        ["mother baby massage care", "baby bath towel care", "baby diaper care blanket"],
+        ["baby feet massage gentle hands", "newborn baby wrapped bath towel", "asian baby lying soft towel"],
     ),
     (
         "sleeping_crib",
         ["crib", "bassinet", "sleeping", "sleep sack", "swaddle", "mattress", "yawn", "stirring", "eyes closed"],
-        ["newborn baby sleeping crib", "baby sleeping white blanket", "peaceful sleeping newborn"],
+        ["asian baby sleeping peaceful bed", "asian newborn sleeping crib", "baby sleeping swaddle blanket"],
     ),
     (
         "evening_colic",
         ["evening", "night", "lamp", "bedside", "dim", "18h", "colic"],
-        ["mother holding baby bedroom night", "mother comforting baby bed", "mother hugging baby indoor"],
+        ["asian mother hugging baby indoor", "asian mother comforting baby bedroom", "baby hands blanket cozy bedroom"],
     ),
     (
         "outdoor_park",
         ["park", "outdoor", "leafy", "stroll", "outdoors", "sunlit park", "greenery"],
-        ["asian mother baby park", "asian mother holding baby outdoor", "mother baby stroller park"],
+        ["asian mother baby park", "japanese mother baby park", "baby stroller sunny park"],
     ),
     (
         "baby_play_smile",
         ["tummy time", "playmat", "playroom", "mint", "high chair", "puree", "6-month", "7-month", "5-month", "laughing", "clapping"],
-        ["asian baby smiling cute", "baby tummy time playmat", "happy baby sitting bed"],
+        ["asian baby smiling lying bed", "japanese baby playing mat", "korean baby smiling indoor"],
     ),
     (
         "nursery_flatlay",
         ["flatlay", "overhead", "gauze", "saline", "thermometer", "essentials", "notepad", "shelf", "unboxing", "book"],
-        ["baby nursery room wooden crib", "baby clothes folded minimal", "baby care essentials towel"],
+        ["minimal wooden baby crib room", "folded pastel baby clothes flatlay", "baby booties muslin blanket"],
     ),
     (
         "mom_burp_soothe",
         ["burp", "shoulder", "patting", "upright", "wiping"],
-        ["mother holding baby shoulder", "mother soothing newborn home", "mother cradling baby bedroom"],
+        ["asian mother holding newborn shoulder", "japanese mother holding baby home", "korean mother hugging baby"],
     ),
     (
         "mom_cradle_home",
         ["balcony", "curtains", "sofa", "living room", "cradling", "nursing", "hugging", "window", "morning", "mother"],
-        ["asian mother holding baby", "asian mother newborn home", "mother holding newborn white bed"],
+        ["asian mother holding baby", "vietnamese mother baby home", "japanese mother smiling with baby"],
     ),
 ]
 
