@@ -107,6 +107,21 @@
       "bucket": "sleeping_crib"
     },
     {
+      "id": 31178580,
+      "pexels_key": "pexels:31178580",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/31178580/pexels-photo-31178580.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Adorable sleeping baby wrapped in lace with a soft toy, showcasing innocence and tranquility.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "overhead_flatlay",
+      "palette": "cool_white",
+      "reason": "Clean professional newborn studio photo, cute bonnet, completely clear above the red line,",
+      "bucket": "sleeping_crib",
+      "added_at": "2026-12-06"
+    },
+    {
       "id": 11116576,
       "pexels_key": "pexels:11116576",
       "url": "https://images.pexels.com/photos/11116576/pexels-photo-11116576.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -252,6 +267,36 @@
       "palette": "soft_pink",
       "source": "pexels",
       "ai_judge_score": 92
+    },
+    {
+      "id": 16579294,
+      "pexels_key": "pexels:16579294",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/16579294/pexels-photo-16579294.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Close-up of baby feet in a soft basket, capturing innocence and fragility.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 92,
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "reason": "Excellent composition, top safe zone completely clear, zero faces or props clutter.",
+      "bucket": "baby_feet_hands",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": 33528507,
+      "pexels_key": "pexels:33528507",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/33528507/pexels-photo-33528507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Adorable newborn baby feet wrapped in a soft, cozy blanket, symbolizing warmth and care.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 92,
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "reason": "Top safe zone completely clear above the red line, beautiful nursery basket setting with b",
+      "bucket": "baby_feet_hands",
+      "added_at": "2026-12-06"
     },
     {
       "id": 326545,
@@ -400,6 +445,21 @@
       "bucket": "mom_cradle_home"
     },
     {
+      "id": 3875114,
+      "pexels_key": "pexels:3875114",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/3875114/pexels-photo-3875114.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Mother lovingly interacts with her baby on a bed, capturing a moment of tenderness and connection.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "macro_detail",
+      "palette": "sage_linen",
+      "reason": "Passes all strict criteria: zero men, clean props, entirely clear top safe zone above the ",
+      "bucket": "mom_cradle_home",
+      "added_at": "2026-12-06"
+    },
+    {
       "id": 7499564,
       "pexels_key": "pexels:7499564",
       "url": "https://images.pexels.com/photos/7499564/pexels-photo-7499564.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -534,6 +594,21 @@
       "bucket": "evening_colic"
     },
     {
+      "id": 15291089,
+      "pexels_key": "pexels:15291089",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/15291089/pexels-photo-15291089.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A tender moment captured as a mother gently holds her baby's feet, showcasing love and care.",
+      "top_clean": true,
+      "score": 10,
+      "ai_judge_score": 98,
+      "shot_type": "macro_detail",
+      "palette": "cool_white",
+      "reason": "Adorable baby feet held in hands, universal appeal, top area is completely clean.",
+      "bucket": "evening_colic",
+      "added_at": "2026-12-06"
+    },
+    {
       "id": "vn:scene_evening_colic.jpg",
       "pexels_key": "vn:scene_evening_colic.jpg",
       "source": "cloudflare_ai",
@@ -561,6 +636,21 @@
       "palette": "evening_lamp",
       "source": "pexels",
       "ai_judge_score": 93
+    },
+    {
+      "id": 39931499,
+      "pexels_key": "pexels:39931499",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/39931499/pexels-photo-39931499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A tender moment of a mother holding her newborn baby’s hand, captured in soft, warm lighting.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "reason": "Hands and baby resting, clean top area above red line, great macro detail.",
+      "bucket": "evening_colic",
+      "added_at": "2026-12-06"
     }
   ],
   "tummy_massage_care": [
@@ -595,6 +685,21 @@
       "bucket": "tummy_massage_care"
     },
     {
+      "id": 37912070,
+      "pexels_key": "pexels:37912070",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/37912070/pexels-photo-37912070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A baby's foot peeks out from under a soft, light blue blanket, creating a cozy and serene image.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 94,
+      "shot_type": "macro_detail",
+      "palette": "cool_white",
+      "reason": "Pure close-up of a baby foot with no face shown, completely safe zone above red line, clea",
+      "bucket": "tummy_massage_care",
+      "added_at": "2026-12-06"
+    },
+    {
       "id": 26860747,
       "pexels_key": "pexels:26860747",
       "source": "pexels",
@@ -610,6 +715,21 @@
       "added_at": "2026-12-04"
     },
     {
+      "id": 34689201,
+      "pexels_key": "pexels:34689201",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/34689201/pexels-photo-34689201.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Charming newborn baby in lace bonnet and wrap sleeping peacefully, supported gently by adult hands.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 92,
+      "shot_type": "overhead_flatlay",
+      "palette": "pastel_mint",
+      "reason": "Asian baby face and mother hands below the red 36% line, tender and clean composition.",
+      "bucket": "tummy_massage_care",
+      "added_at": "2026-12-06"
+    },
+    {
       "id": 40323735,
       "pexels_key": "pexels:40323735",
       "source": "pexels",
@@ -623,6 +743,21 @@
       "reason": "Sleeping baby in crib with face hidden or obscured (no identifiable non-Asian face), compl",
       "bucket": "tummy_massage_care",
       "added_at": "2026-12-04"
+    },
+    {
+      "id": 14471941,
+      "pexels_key": "pexels:14471941",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/14471941/pexels-photo-14471941.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Cute newborn wrapped in pink with an umbrella, surrounded by flowers.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 89,
+      "shot_type": "outdoor_candid",
+      "palette": "soft_pink",
+      "reason": "Asian baby face below the red line, cute props, fits all strict cultural and safety requir",
+      "bucket": "tummy_massage_care",
+      "added_at": "2026-12-06"
     },
     {
       "id": 5889971,
@@ -770,6 +905,21 @@
       "bucket": "baby_play_smile"
     },
     {
+      "id": 11116578,
+      "pexels_key": "pexels:11116578",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/11116578/pexels-photo-11116578.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Pastel-themed nursery with a cute mobile and toys, creating a cozy baby atmosphere.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 94,
+      "shot_type": "macro_detail",
+      "palette": "pastel_mint",
+      "reason": "Zero faces visible (mobile crib decor close-up), completely safe top zone, perfectly clean",
+      "bucket": "baby_play_smile",
+      "added_at": "2026-12-06"
+    },
+    {
       "id": 16478518,
       "pexels_key": "pexels:16478518",
       "url": "https://images.pexels.com/photos/16478518/pexels-photo-16478518.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -843,6 +993,21 @@
       "bucket": "outdoor_park"
     },
     {
+      "id": 17264673,
+      "pexels_key": "pexels:17264673",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/17264673/pexels-photo-17264673.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Close-up portrait of a baby girl with a pink bow, held by her mother in Gia Lai, Vietnam.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 94,
+      "shot_type": "portrait_lower",
+      "palette": "pastel_mint",
+      "reason": "Excellent macro/close-up framing of an Asian baby. Face and eyes are completely below the ",
+      "bucket": "outdoor_park",
+      "added_at": "2026-12-06"
+    },
+    {
       "id": 12699229,
       "pexels_key": "pexels:12699229",
       "url": "https://images.pexels.com/photos/12699229/pexels-photo-12699229.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -855,6 +1020,21 @@
       "palette": "green_outdoor",
       "source": "pexels",
       "ai_judge_score": 93
+    },
+    {
+      "id": 36417059,
+      "pexels_key": "pexels:36417059",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/36417059/pexels-photo-36417059.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Mother carrying her baby at a colorful outdoor event with festive decorations.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 89,
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "reason": "Asian mother and baby outdoors. Safe zone at the top is completely clear above the red lin",
+      "bucket": "outdoor_park",
+      "added_at": "2026-12-06"
     },
     {
       "id": 19101036,
@@ -932,6 +1112,21 @@
       "bucket": "nursery_flatlay"
     },
     {
+      "id": 30924828,
+      "pexels_key": "pexels:30924828",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/30924828/pexels-photo-30924828.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Top view of soft baby booties in a stylish fabric basket.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 94,
+      "shot_type": "overhead_flatlay",
+      "palette": "cool_white",
+      "reason": "Overhead flatlay of baby shoes inside a patterned pouch. Entirely clear above the red guid",
+      "bucket": "nursery_flatlay",
+      "added_at": "2026-12-06"
+    },
+    {
       "id": 4964287,
       "pexels_key": "pexels:4964287",
       "url": "https://images.pexels.com/photos/4964287/pexels-photo-4964287.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -944,6 +1139,51 @@
       "palette": "sage_linen",
       "source": "pexels",
       "ai_judge_score": 93
+    },
+    {
+      "id": 4886901,
+      "pexels_key": "pexels:4886901",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/4886901/pexels-photo-4886901.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A rattan chair adorned with a cute elephant stuffed toy and pastel blankets for a cozy nursery feel.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "overhead_flatlay",
+      "palette": "warm_daylight",
+      "reason": "Clean nursery chair with stacked blankets and plush elephant. No faces, completely clear a",
+      "bucket": "nursery_flatlay",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": 4964494,
+      "pexels_key": "pexels:4964494",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/4964494/pexels-photo-4964494.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A cozy nursery setting with folded blankets, pillows, and an elephant toy on a chair.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "overhead_flatlay",
+      "palette": "pastel_mint",
+      "reason": "Nursery corner setup with stool, cloud pillow, and garland. Completely clear above the red",
+      "bucket": "nursery_flatlay",
+      "added_at": "2026-12-06"
+    },
+    {
+      "id": 4964274,
+      "pexels_key": "pexels:4964274",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/4964274/pexels-photo-4964274.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Warm nursery setup with wooden chair, toy elephant, and decorative flags.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "wide_room",
+      "palette": "sage_linen",
+      "reason": "Nursery chair, basket, and wall garland. The red line sits above the chair and objects, le",
+      "bucket": "nursery_flatlay",
+      "added_at": "2026-12-06"
     },
     {
       "id": 7938053,
