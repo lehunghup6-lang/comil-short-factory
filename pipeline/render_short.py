@@ -960,6 +960,80 @@ def build_rich_answer_cards(rich_answers: list[dict[str, Any]]) -> list[Image.Im
     return cards
 
 
+def build_comil_soft_note_strip(note_text: str) -> Image.Image:
+    """Build a slim, refined 1-2 line 'Gợi ý Comil:' strip revealed gently ONLY on Màn 2 ('phần sau').
+
+    Matches Card 1/2 width (842px) and stays compact (~88-108px tall) right below Card 2 so ~450px+
+    of unobstructed baby photography remains visible above the bottom Comil corner lockup!
+    """
+    card_w = 842
+    inner_w = card_w - 50
+    dummy = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    tag_txt = "Gợi ý Comil:"
+    body_txt = note_text.strip()
+
+    chosen_sz = 27
+    chosen_lines = None
+    chosen_fonts = None
+    for sz in (30, 29, 28, 27, 26, 25):
+        f_tag = load_font("BeVietnamPro_Black.ttf", sz)
+        f_reg = load_font("BeVietnamPro_SemiBold.ttf", sz)
+        sp_w = int(round(dummy.textlength(" ", font=f_reg)))
+
+        tokens: list[tuple[str, str, int]] = []
+        for tok in tag_txt.split():
+            tokens.append((tok, "tag", int(round(dummy.textlength(tok, font=f_tag)))))
+        for tok in body_txt.split():
+            tokens.append((tok, "reg", int(round(dummy.textlength(tok, font=f_reg)))))
+
+        lines: list[list[tuple[str, str, int]]] = []
+        cur_ln: list[tuple[str, str, int]] = []
+        cur_w = 0
+        for tok, kind, tw in tokens:
+            add_w = tw + (sp_w if cur_ln else 0)
+            if cur_ln and (cur_w + add_w) > inner_w:
+                lines.append(cur_ln)
+                cur_ln = [(tok, kind, tw)]
+                cur_w = tw
+            else:
+                cur_ln.append((tok, kind, tw))
+                cur_w += add_w
+        if cur_ln:
+            lines.append(cur_ln)
+
+        chosen_sz = sz
+        chosen_lines = lines
+        chosen_fonts = (f_tag, f_reg, sp_w)
+        if len(lines) <= 2:
+            break
+
+    assert chosen_lines is not None and chosen_fonts is not None
+    f_tag, f_reg, sp_w = chosen_fonts
+    lh = int(round(chosen_sz * 1.32))
+    pad = 13
+    box_h = 24 + len(chosen_lines) * lh
+    im = Image.new("RGBA", (card_w + pad * 2, box_h + pad * 2), (0, 0, 0, 0))
+
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 4, pad + card_w, pad + box_h + 4], radius=18, fill=(28, 16, 22, 66))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=7)))
+
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([pad, pad, pad + card_w, pad + box_h], radius=18, fill=(255, 245, 248, 245), outline=(236, 178, 198, 220), width=2)
+    d.rounded_rectangle([pad + 9, pad + 11, pad + 14, pad + box_h - 11], radius=3, fill=(204, 22, 86, 255))
+
+    for li, ln in enumerate(chosen_lines):
+        cx = pad + 26
+        ty = pad + 12 + li * lh
+        for tok, kind, tw in ln:
+            if kind == "tag":
+                d.text((cx, ty - 1), tok, font=f_tag, fill=(196, 22, 82, 255))
+            else:
+                d.text((cx, ty), tok, font=f_reg, fill=(36, 28, 38, 255))
+            cx += tw + sp_w
+    return im
+
+
 def build_compact_comil_corner_lockup(
     s2_bg_rgb: Image.Image,
     style_idx: int,
@@ -1386,6 +1460,11 @@ def render_idea_to_video(
     else:
         ans_lines_unified = [build_capcut_answer_line(pre, hi, post, col) for pre, hi, post, col in idea["s1_answers"]]
         is_rich_cards = False
+    comil_soft_note_im = (
+        build_comil_soft_note_strip(idea["comil_note"])
+        if (not idea.get("include_comil")) and bool((idea.get("comil_note") or "").strip())
+        else None
+    )
     style_idx = (seed_int - 1) % 3
     corner_idx = ((seed_int - 1) // 3) % 2
     comil_corner, corner_x, corner_y, corner_desc = build_compact_comil_corner_lockup(
@@ -1460,6 +1539,19 @@ def render_idea_to_video(
             else:
                 canvas.alpha_composite(al_im, (ax, ay))
             cur_ay += al_im.height - step_overlap
+
+        # On Màn 2 ('phần sau'), gently reveal slim 1-2 line 'Gợi ý Comil:' strip below Card 2 on Tier-2 videos!
+        if comil_soft_note_im is not None and s_idx == 1 and lt >= 0.24:
+            p_sn = ease_out_cubic((lt - 0.24) / 0.34)
+            dy_sn = int(round(12 * (1.0 - p_sn)))
+            sx = SAFE_CX - comil_soft_note_im.width // 2
+            sy = cur_ay + 2 + dy_sn
+            if p_sn < 0.99:
+                f_sn = comil_soft_note_im.copy()
+                f_sn.putalpha(f_sn.split()[3].point(lambda v: int(v * p_sn)))
+                canvas.alpha_composite(f_sn, (sx, sy))
+            else:
+                canvas.alpha_composite(comil_soft_note_im, (sx, sy))
 
         # On Màn 2, smoothly reveal SMALL Compact Pro Agency Comil Corner Lockup inside Safe Corner!
         if s_idx == 1 and lt >= 0.24:

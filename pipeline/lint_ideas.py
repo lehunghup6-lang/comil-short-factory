@@ -139,10 +139,17 @@ def lint_idea(idea: dict) -> list[str]:
         if men_hits:
             errs.append(f"{pk} chứa nhân vật nam/bố bị cấm ({men_hits})")
 
-    # 4b. Pure TOFU purity check (no Comil sales lines when include_comil=False)
+    # 4b. 3-Tier Comil Compliance Check (Spotlight vs Soft-Note Màn 2 vs Pure TOFU)
+    has_soft_note = bool((idea.get("comil_note") or "").strip())
+    if has_soft_note:
+        cn_txt = idea["comil_note"].strip()
+        if len(cn_txt) > 145:
+            errs.append(f"comil_note quá dài ({len(cn_txt)} > 145 chars): '{cn_txt}'")
+        check_text_compliance(cn_txt, "comil_note", errs)
+
     if not idea.get("include_comil"):
-        if "comil" in idea.get("title_hashtag", "").lower():
-            errs.append("include_comil=False nhưng title_hashtag vẫn chứa 'comil'")
+        if not has_soft_note and "comil" in idea.get("title_hashtag", "").lower():
+            errs.append("include_comil=False (Pure TOFU) nhưng title_hashtag vẫn chứa 'comil'")
         for sc_chk in ("s1_answers", "s2_answers"):
             for ai, tup in enumerate(idea.get(sc_chk, []), 1):
                 if "comil" in "".join(tup[:3]).lower():
@@ -157,7 +164,12 @@ def lint_idea(idea: dict) -> list[str]:
         if GAS_TOPIC_RE.search(topic_blob):
             s1_blob = " ".join("".join(t[:3]) for t in idea.get("s1_answers", []))
             rich_blob = " ".join(f"{b.get('tag','')} {b.get('text','')}" for b in idea.get("rich_answers", []))
-            for fld_name, fld_txt in (("s1_answers", s1_blob), ("rich_answers", rich_blob), ("fb_reels_caption", idea.get("fb_reels_caption", ""))):
+            for fld_name, fld_txt in (
+                ("s1_answers", s1_blob),
+                ("rich_answers", rich_blob),
+                ("comil_note", idea.get("comil_note", "")),
+                ("fb_reels_caption", idea.get("fb_reels_caption", "")),
+            ):
                 bad_auto = AUTO_RESOLVE_RE.findall(fld_txt)
                 if bad_auto:
                     errs.append(
@@ -176,6 +188,7 @@ def lint_idea(idea: dict) -> list[str]:
             ("s1_answers", " ".join("".join(t[:3]) for t in idea.get("s1_answers", []))),
             ("s2_answers", " ".join("".join(t[:3]) for t in idea.get("s2_answers", []))),
             ("rich_answers", rich_blob),
+            ("comil_note", idea.get("comil_note", "")),
             ("title_hashtag", idea.get("title_hashtag", "")),
             ("fb_reels_caption", idea.get("fb_reels_caption", "")),
         ]
@@ -237,14 +250,14 @@ def lint_all(ideas_path: Path = IDEAS_JSON) -> tuple[bool, list[str]]:
                 errors.append(f"[{iid}] Câu hỏi quá giống [{prev_id}]: '{idea.get('q1_audio')}'")
         seen_titles.append((iid, norm_q))
 
-    # 7. Global cadence check: Comil ratio <= 30% & ZERO consecutive Comil videos!
+    # 7. Global cadence check: Dedicated Comil Spotlight <= 40% & ZERO consecutive full Comil videos!
     comil_indices = [idx for idx, it in enumerate(ideas) if it.get("include_comil")]
-    if len(comil_indices) > 30:
-        errors.append(f"[GLOBAL] Tỷ lệ video Comil quá dày ({len(comil_indices)}/{len(ideas)}, tối đa 30%)")
+    if len(comil_indices) > 40:
+        errors.append(f"[GLOBAL] Tỷ lệ video Chuyên Comil quá dày ({len(comil_indices)}/{len(ideas)}, tối đa 40%)")
     for a, b in zip(comil_indices, comil_indices[1:]):
-        if (b - a) < 3:
+        if (b - a) < 2:
             errors.append(
-                f"[GLOBAL] Video Comil đứng quá sát nhau ({ideas[a]['id']} và {ideas[b]['id']}, cần cách nhau ít nhất 2 video TOFU)"
+                f"[GLOBAL] Video Chuyên Comil đứng liền kề nhau ({ideas[a]['id']} và {ideas[b]['id']}, cần cách ít nhất 1 video khác)"
             )
 
     return (len(errors) == 0), errors
@@ -254,7 +267,8 @@ if __name__ == "__main__":
     ok, errs = lint_all()
     ideas = json.loads(IDEAS_JSON.read_text(encoding="utf-8"))
     comil_cnt = sum(1 for x in ideas if x.get("include_comil"))
-    print(f"Checked {len(ideas)} ideas (Comil={comil_cnt}, Pure TOFU={len(ideas)-comil_cnt})")
+    soft_cnt = sum(1 for x in ideas if (not x.get("include_comil")) and bool((x.get("comil_note") or "").strip()))
+    print(f"Checked {len(ideas)} ideas (Spotlight={comil_cnt}, SoftNote={soft_cnt}, PureTOFU={len(ideas)-comil_cnt-soft_cnt})")
     if ok:
         print("ALL IDEAS PASSED 100% COMPLIANCE & MULTI-PLATFORM LINT!")
         sys.exit(0)

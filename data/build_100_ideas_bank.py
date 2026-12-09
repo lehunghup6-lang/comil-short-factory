@@ -16,6 +16,7 @@ from data.batch2_khoc_da_de import IDEAS_P2_KHOC_DA_DE
 from data.batch3_vo_o_hoi import IDEAS_P3_VO_O_HOI
 from data.batch4_day_hoi_tieu_hoa import IDEAS_P4_DAY_HOI_TIEU_HOA
 from data.batch5_comil_giai_phap import IDEAS_P5_COMIL_GIAI_PHAP
+from data.comil_enrichment import apply_comil_enrichment
 from pipeline.config import IDEAS_CSV, IDEAS_JSON, IDEAS_MD, PILLAR_META
 from pipeline.lint_ideas import lint_all
 
@@ -101,13 +102,14 @@ def main() -> None:
     assert all(len(b) == 20 for b in buckets), [len(b) for b in buckets]
 
     merged = _interleave_3_tofu_1_comil(buckets)
+    merged = apply_comil_enrichment(merged)
     IDEAS_JSON.write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # Export UTF-8 BOM CSV for Excel/Sheets review
     csv_cols = [
-        "id", "order", "pillar", "include_comil", "surface_id",
+        "id", "order", "pillar", "include_comil", "comil_tier", "surface_id",
         "cover_l1", "cover_l2", "cover_l3", "q1_audio",
-        "s1_comment_text", "s2_comment_text", "title_hashtag", "title_hashtag_len", "slug",
+        "s1_comment_text", "comil_note", "title_hashtag", "title_hashtag_len", "slug",
     ]
     with open(IDEAS_CSV, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=csv_cols)
@@ -119,29 +121,30 @@ def main() -> None:
 
     # Export clean Markdown 100-video Master Roadmap
     comil_cnt = sum(1 for x in merged if x["include_comil"])
-    tofu_cnt = len(merged) - comil_cnt
+    soft_cnt = sum(1 for x in merged if (not x["include_comil"]) and bool(x.get("comil_note")))
+    tofu_cnt = len(merged) - comil_cnt - soft_cnt
     md_lines = [
         "# KẾ HOẠCH 100 VIDEO NGẮN 10S KÊNH COMIL (NATIVE CAPCUT / ANTI-AI)",
         "",
-        f"- **Tổng số video:** `{len(merged)}` video (`5` trụ cột × `20` video, xoay vòng xen kẽ không lặp chủ đề).",
-        f"- **Tỷ lệ vàng tự nhiên (75/25):** `{tofu_cnt}` video **Thuần Kiến Thức Mẹ & Bé (TOFU)** + `{comil_cnt}` video **Giải pháp Comil** (đặt đúng nhịp **3 TOFU → 1 Comil** tại các vị trí `#4, #8, #12...`, tuyệt đối không bao giờ có 2 video Comil liên tiếp).",
-        "- **Quy chuẩn hình ảnh:** 100% hình Mẹ & Bé / góc chăm bé đa dạng màu sắc (sáng lạnh ban công, công viên xanh, bếp gạch trắng, sofa xám hiện đại, flatlay xanh sage, cận bàn chân bé ga trắng, ánh đèn ngủ ấm...); **KHÔNG dùng ảnh đàn ông/bố bế bé**; video Comil dùng **ảnh chụp studio hộp Comil Việt Nam chính hãng độ phân giải cao** (tuyệt đối không tách nền `floodfill`).",
-        "- **Định dạng chuẩn:** `~9.9s`, `9:16 (1080×1920)`, bìa `0:00` tạp chí sáng tự nhiên, **Màn 1 chỉ đọc duy nhất câu hỏi 1**, **Màn 2 tắt voice AI & bỏ phụ đề đáy** (thuần nhạc Piano Acoustic mộc + đọc giải đáp trên màn hình).",
-        "- **Đồng bộ tự động:** Google Drive (`Comil Short`) + Google Sheet tab **`Comil Short`** (10 cột cũ + cột **K: `Tiêu đề + Hashtag`** chuẩn `<= 100 ký tự` cho YouTube Shorts / TikTok / FB Reels / IG Reels).",
+        f"- **Tổng số video:** `{len(merged)}` video (`5` trụ cột, giữ nguyên cố định `CS-001`..`CS-021`, nâng cấp phễu 3 tầng từ `CS-022`..`CS-100`).",
+        f"- **Phễu 3 tầng tự nhiên:** `{comil_cnt}` video **Chuyên giới thiệu Comil** (không bao giờ xếp 2 bài liên tiếp) + `{soft_cnt}` video **Kiến thức + 1 dòng nhỏ gợi ý Comil ở Màn 2** + `{tofu_cnt}` video **Thuần Kiến Thức Mẹ & Bé (TOFU)**.",
+        "- **Quy chuẩn hình ảnh:** 100% hình Mẹ & Bé châu Á / góc chăm bé đa dạng màu sắc; **KHÔNG dùng ảnh đàn ông/bố bế bé**; video Chuyên Comil dùng **ảnh chụp studio hộp Comil Việt Nam chính hãng độ phân giải cao**.",
+        "- **Định dạng chuẩn:** `~10–12s`, `9:16 (1080×1920)`, bìa `0:00` tạp chí sáng tự nhiên, **Màn 1 giọng Leda (`gemini-3.1-flash-tts-preview`) đọc duy nhất câu hỏi 1**, **Màn 2 tắt voice AI & bỏ phụ đề đáy** (thuần nhạc Piano nổi tiếng + đọc giải đáp & gợi ý Comil phần sau).",
+        "- **Đồng bộ tự động:** Google Drive (`Comil Short`) + Google Sheet tab **`Comil Short`** (10 cột cũ + cột **K: `Tiêu đề + Hashtag`** chuẩn `<= 100 ký tự`).",
         "",
-        "## Danh Sách Chi Tiết 100 Video (Nhịp 3 TOFU → 1 Comil)",
+        "## Danh Sách Chi Tiết 100 Video (Phễu 3 Tầng Comil)",
         "",
-        "| Mã | Trụ cột | Loại | Câu hỏi mở đầu (Voice Màn 1) | Cột K: Tiêu đề + Hashtag (<= 100 ký tự) | Độ dài |",
+        "| Mã | Trụ cột | Tầng | Câu hỏi mở đầu (Voice Màn 1) | Cột K: Tiêu đề + Hashtag (<= 100 ký tự) | Độ dài |",
         "| :---: | :--- | :---: | :--- | :--- | :---: |",
     ]
     for it in merged:
         p_name = PILLAR_META[it["pillar"]]["name"]
-        badge = "Comil" if it["include_comil"] else "TOFU"
+        badge = "Chuyên Comil" if it["include_comil"] else ("Gợi ý Comil M2" if it.get("comil_note") else "Thuần TOFU")
         th = it["title_hashtag"]
         md_lines.append(f"| `{it['id']}` | {p_name} | `{badge}` | {it['q1_audio']} | {th} | {len(th)} |")
 
     IDEAS_MD.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
-    print(f"[OK] Built {len(merged)} ideas (TOFU={tofu_cnt}, Comil={comil_cnt})")
+    print(f"[OK] Built {len(merged)} ideas (Spotlight={comil_cnt}, SoftNote={soft_cnt}, PureTOFU={tofu_cnt})")
     print(f"  - JSON: {IDEAS_JSON}")
     print(f"  - CSV : {IDEAS_CSV}")
     print(f"  - MD  : {IDEAS_MD}")
