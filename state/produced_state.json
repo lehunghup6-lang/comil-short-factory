@@ -298,10 +298,23 @@
       "sheet_row": 24,
       "title_hashtag": "Nên vỗ ợ hơi giữa cữ hay đợi bé bú xong hết mới vỗ? #voohoi #ocsua #mevabe #shorts #comil",
       "produced_at_vn": "2026-12-09 21:37:54 GMT+7"
+    },
+    "CS-024": {
+      "slug": "vo-o-hoi-rat-ky-bung-van-oc-ach",
+      "pillar": "vo_o_hoi",
+      "include_comil": true,
+      "duration_s": 11.39,
+      "size_mb": 10.42,
+      "lufs": -16.0,
+      "drive_file_id": "1ecFfimgB_qiOq_jvEaa9Q4SrfLlKIp2j",
+      "drive_view_link": "https://drive.google.com/file/d/1ecFfimgB_qiOq_jvEaa9Q4SrfLlKIp2j/view?usp=drivesdk",
+      "sheet_row": 25,
+      "title_hashtag": "Vỗ ợ hơi rất kỹ mà bụng bé vẫn ọc ạch: vì sao vậy mẹ? #voohoi #dayhoi #comil #shorts",
+      "produced_at_vn": "2026-12-09 22:49:31 GMT+7"
     }
   },
-  "total_produced": 23,
-  "last_run_vn": "2026-12-09 21:37:54 GMT+7",
+  "total_produced": 24,
+  "last_run_vn": "2026-12-09 22:49:31 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -344,15 +357,16 @@
     "pexels:31178580",
     "pexels:36027412",
     "vn:scene_mom_white_kitchen.jpg",
-    "pexels:16579294"
+    "pexels:16579294",
+    "pexels:39931501"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "cool_white",
-    "warm_daylight"
+    "warm_daylight",
+    "soft_pink"
   ],
   "last_shot_types": [
-    "portrait_lower",
+    "macro_detail",
     "macro_detail"
   ]
 }
