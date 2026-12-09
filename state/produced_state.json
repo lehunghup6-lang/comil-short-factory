@@ -264,18 +264,18 @@
       "slug": "phan-biet-oc-sua-sinh-ly-va-non-voi-rong",
       "pillar": "non_tro",
       "include_comil": false,
-      "duration_s": 11.63,
-      "size_mb": 8.98,
-      "lufs": -15.2,
-      "drive_file_id": "1NPc65E2k0NY8TIf0E6wfqhx17BRByMFh",
-      "drive_view_link": "https://drive.google.com/file/d/1NPc65E2k0NY8TIf0E6wfqhx17BRByMFh/view?usp=drivesdk",
+      "duration_s": 11.9,
+      "size_mb": 9.12,
+      "lufs": -15.0,
+      "drive_file_id": "1gXTAHYRmGahFw8DGRP1PH4mvUMHb2fxt",
+      "drive_view_link": "https://drive.google.com/file/d/1gXTAHYRmGahFw8DGRP1PH4mvUMHb2fxt/view?usp=drivesdk",
       "sheet_row": 22,
       "title_hashtag": "Phân biệt ọc sữa sinh lý và nôn vọt thành vòi ở bé #nontro #ocsua #mevabe #shorts",
-      "produced_at_vn": "2026-12-09 16:43:38 GMT+7"
+      "produced_at_vn": "2026-12-09 16:53:32 GMT+7"
     }
   },
   "total_produced": 21,
-  "last_run_vn": "2026-12-09 16:43:38 GMT+7",
+  "last_run_vn": "2026-12-09 16:53:32 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -313,15 +313,17 @@
     "pexels:20430354",
     "vn:scene_macro_baby_feet.jpg",
     "pexels:5693404",
-    "pexels:3875114"
+    "pexels:3875114",
+    "ai:vn_baby_kicking_legs.jpg",
+    "pexels:31178580"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "gray_modern",
-    "sage_linen"
+    "warm_daylight",
+    "cool_white"
   ],
   "last_shot_types": [
-    "portrait_lower",
-    "macro_detail"
+    "macro_detail",
+    "overhead_flatlay"
   ]
 }
