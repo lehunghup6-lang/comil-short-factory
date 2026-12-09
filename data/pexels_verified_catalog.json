@@ -1,66 +1,6 @@
 {
   "bottle_feeding": [
     {
-      "id": "ai:vn_mom_feeding_bottle.jpg",
-      "pexels_key": "ai:vn_mom_feeding_bottle.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes_ai/vn_mom_feeding_bottle.jpg",
-      "url": "",
-      "alt": "Vietnamese mother gently bottle-feeding newborn on minimalist sofa",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 98,
-      "shot_type": "portrait_lower",
-      "palette": "cool_white",
-      "reason": "Vietnamese mother gently bottle-feeding newborn on minimalist sofa",
-      "bucket": "bottle_feeding"
-    },
-    {
-      "id": "ai:vn_bottle_table.jpg",
-      "pexels_key": "ai:vn_bottle_table.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes_ai/vn_bottle_table.jpg",
-      "url": "",
-      "alt": "Clear unbranded glass milk bottle and muslin cloth on oak nursery table",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 98,
-      "shot_type": "macro_detail",
-      "palette": "warm_daylight",
-      "reason": "Clear unbranded glass milk bottle and muslin cloth on oak nursery table",
-      "bucket": "bottle_feeding"
-    },
-    {
-      "id": "vn:scene_mom_bottle_prep.jpg",
-      "pexels_key": "vn:scene_mom_bottle_prep.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_mom_bottle_prep.jpg",
-      "url": "",
-      "alt": "Vietnamese mother gently preparing milk bottle in bright kitchen",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "portrait_lower",
-      "palette": "cool_white",
-      "reason": "Vietnamese mother gently preparing milk bottle in bright kitchen",
-      "bucket": "bottle_feeding"
-    },
-    {
-      "id": "vn:scene_mom_white_kitchen.jpg",
-      "pexels_key": "vn:scene_mom_white_kitchen.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_mom_white_kitchen.jpg",
-      "url": "",
-      "alt": "Vietnamese mother checking warm milk bottle in white tile kitchen",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "portrait_lower",
-      "palette": "cool_white",
-      "reason": "Vietnamese mother checking warm milk bottle in white tile kitchen",
-      "bucket": "bottle_feeding"
-    },
-    {
       "id": 17677947,
       "pexels_key": "pexels:17677947",
       "url": "https://images.pexels.com/photos/17677947/pexels-photo-17677947.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -76,36 +16,6 @@
     }
   ],
   "sleeping_crib": [
-    {
-      "id": "ai:vn_baby_lying_crib.jpg",
-      "pexels_key": "ai:vn_baby_lying_crib.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes_ai/vn_baby_lying_crib.jpg",
-      "url": "",
-      "alt": "Vietnamese newborn lying peacefully awake in birch crib on mint sheets",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 98,
-      "shot_type": "overhead_flatlay",
-      "palette": "pastel_mint",
-      "reason": "Vietnamese newborn lying peacefully awake in birch crib on mint sheets",
-      "bucket": "sleeping_crib"
-    },
-    {
-      "id": "vn:scene_baby_crib_sleep.jpg",
-      "pexels_key": "vn:scene_baby_crib_sleep.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_baby_crib_sleep.jpg",
-      "url": "",
-      "alt": "Vietnamese newborn sleeping in wooden crib, huge clean top",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "wide_room",
-      "palette": "cool_white",
-      "reason": "Vietnamese newborn sleeping in wooden crib, huge clean top",
-      "bucket": "sleeping_crib"
-    },
     {
       "id": 31178580,
       "pexels_key": "pexels:31178580",
@@ -166,51 +76,6 @@
     }
   ],
   "baby_feet_hands": [
-    {
-      "id": "ai:vn_baby_kicking_legs.jpg",
-      "pexels_key": "ai:vn_baby_kicking_legs.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes_ai/vn_baby_kicking_legs.jpg",
-      "url": "",
-      "alt": "Chubby baby legs and tiny bare feet kicking on cream quilted blanket",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 98,
-      "shot_type": "macro_detail",
-      "palette": "warm_daylight",
-      "reason": "Chubby baby legs and tiny bare feet kicking on cream quilted blanket",
-      "bucket": "baby_feet_hands"
-    },
-    {
-      "id": "ai:vn_hands_finger.jpg",
-      "pexels_key": "ai:vn_hands_finger.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes_ai/vn_hands_finger.jpg",
-      "url": "",
-      "alt": "Macro tiny newborn hand holding Vietnamese mother finger on white sheets",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 98,
-      "shot_type": "macro_detail",
-      "palette": "cool_white",
-      "reason": "Macro tiny newborn hand holding Vietnamese mother finger on white sheets",
-      "bucket": "baby_feet_hands"
-    },
-    {
-      "id": "vn:scene_macro_baby_feet.jpg",
-      "pexels_key": "vn:scene_macro_baby_feet.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_macro_baby_feet.jpg",
-      "url": "",
-      "alt": "Macro baby feet & tiny hands on crisp white sheets",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "macro_detail",
-      "palette": "cool_white",
-      "reason": "Macro baby feet & tiny hands on crisp white sheets",
-      "bucket": "baby_feet_hands"
-    },
     {
       "id": 36027412,
       "pexels_key": "pexels:36027412",
@@ -400,51 +265,6 @@
   ],
   "mom_cradle_home": [
     {
-      "id": "vn:scene_mom_balcony_blue.jpg",
-      "pexels_key": "vn:scene_mom_balcony_blue.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_mom_balcony_blue.jpg",
-      "url": "",
-      "alt": "Vietnamese mother cradling newborn beside bright blue balcony",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "wide_room",
-      "palette": "cool_white",
-      "reason": "Vietnamese mother cradling newborn beside bright blue balcony",
-      "bucket": "mom_cradle_home"
-    },
-    {
-      "id": "vn:scene_mom_cradle_morning.jpg",
-      "pexels_key": "vn:scene_mom_cradle_morning.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_mom_cradle_morning.jpg",
-      "url": "",
-      "alt": "Vietnamese mother cradling newborn on bed in morning light",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "portrait_lower",
-      "palette": "warm_daylight",
-      "reason": "Vietnamese mother cradling newborn on bed in morning light",
-      "bucket": "mom_cradle_home"
-    },
-    {
-      "id": "vn:scene_mom_gray_sofa.jpg",
-      "pexels_key": "vn:scene_mom_gray_sofa.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_mom_gray_sofa.jpg",
-      "url": "",
-      "alt": "Vietnamese mother holding baby by modern gray sofa",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "portrait_lower",
-      "palette": "gray_modern",
-      "reason": "Vietnamese mother holding baby by modern gray sofa",
-      "bucket": "mom_cradle_home"
-    },
-    {
       "id": 3875114,
       "pexels_key": "pexels:3875114",
       "source": "pexels",
@@ -518,36 +338,6 @@
   ],
   "mom_burp_soothe": [
     {
-      "id": "ai:vn_mom_burp_window.jpg",
-      "pexels_key": "ai:vn_mom_burp_window.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes_ai/vn_mom_burp_window.jpg",
-      "url": "",
-      "alt": "Vietnamese mother gently burping newborn on shoulder by sunlit white curtains",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 98,
-      "shot_type": "over_shoulder",
-      "palette": "cool_white",
-      "reason": "Vietnamese mother gently burping newborn on shoulder by sunlit white curtains",
-      "bucket": "mom_burp_soothe"
-    },
-    {
-      "id": "vn:scene_mom_burp_shoulder.jpg",
-      "pexels_key": "vn:scene_mom_burp_shoulder.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_mom_burp_shoulder.jpg",
-      "url": "",
-      "alt": "Vietnamese mother gently burping/holding newborn indoors",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "over_shoulder",
-      "palette": "warm_daylight",
-      "reason": "Vietnamese mother gently burping/holding newborn indoors",
-      "bucket": "mom_burp_soothe"
-    },
-    {
       "id": 39931476,
       "pexels_key": "pexels:39931476",
       "url": "https://images.pexels.com/photos/39931476/pexels-photo-39931476.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -579,21 +369,6 @@
   ],
   "evening_colic": [
     {
-      "id": "ai:vn_mom_night_soothe.jpg",
-      "pexels_key": "ai:vn_mom_night_soothe.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes_ai/vn_mom_night_soothe.jpg",
-      "url": "",
-      "alt": "Vietnamese mother cradling sleeping newborn under warm golden bedside lamp",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 98,
-      "shot_type": "portrait_lower",
-      "palette": "evening_lamp",
-      "reason": "Vietnamese mother cradling sleeping newborn under warm golden bedside lamp",
-      "bucket": "evening_colic"
-    },
-    {
       "id": 15291089,
       "pexels_key": "pexels:15291089",
       "source": "pexels",
@@ -607,21 +382,6 @@
       "reason": "Adorable baby feet held in hands, universal appeal, top area is completely clean.",
       "bucket": "evening_colic",
       "added_at": "2026-12-06"
-    },
-    {
-      "id": "vn:scene_evening_colic.jpg",
-      "pexels_key": "vn:scene_evening_colic.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_evening_colic.jpg",
-      "url": "",
-      "alt": "Vietnamese mother comforting newborn by warm evening lamp",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "portrait_lower",
-      "palette": "evening_lamp",
-      "reason": "Vietnamese mother comforting newborn by warm evening lamp",
-      "bucket": "evening_colic"
     },
     {
       "id": 20776873,
@@ -654,36 +414,6 @@
     }
   ],
   "tummy_massage_care": [
-    {
-      "id": "ai:vn_baby_bath_towel.jpg",
-      "pexels_key": "ai:vn_baby_bath_towel.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes_ai/vn_baby_bath_towel.jpg",
-      "url": "",
-      "alt": "Vietnamese baby cozy in fluffy white hooded bath towel after bath",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 98,
-      "shot_type": "portrait_lower",
-      "palette": "cool_white",
-      "reason": "Vietnamese baby cozy in fluffy white hooded bath towel after bath",
-      "bucket": "tummy_massage_care"
-    },
-    {
-      "id": "vn:scene_tummy_massage.jpg",
-      "pexels_key": "vn:scene_tummy_massage.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_tummy_massage.jpg",
-      "url": "",
-      "alt": "Vietnamese mother gently massaging baby tummy on sunlit bed",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "portrait_lower",
-      "palette": "warm_daylight",
-      "reason": "Vietnamese mother gently massaging baby tummy on sunlit bed",
-      "bucket": "tummy_massage_care"
-    },
     {
       "id": 37912070,
       "pexels_key": "pexels:37912070",
@@ -832,21 +562,6 @@
   ],
   "baby_play_smile": [
     {
-      "id": "ai:vn_baby_lying_smiling.jpg",
-      "pexels_key": "ai:vn_baby_lying_smiling.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes_ai/vn_baby_lying_smiling.jpg",
-      "url": "",
-      "alt": "Cheerful 3-month Vietnamese baby lying smiling on light-gray knit blanket",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 98,
-      "shot_type": "portrait_lower",
-      "palette": "gray_modern",
-      "reason": "Cheerful 3-month Vietnamese baby lying smiling on light-gray knit blanket",
-      "bucket": "baby_play_smile"
-    },
-    {
       "id": 20430353,
       "pexels_key": "pexels:20430353",
       "url": "https://images.pexels.com/photos/20430353/pexels-photo-20430353.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -873,36 +588,6 @@
       "palette": "warm_daylight",
       "source": "pexels",
       "ai_judge_score": 96
-    },
-    {
-      "id": "vn:scene_baby_mint_playroom.jpg",
-      "pexels_key": "vn:scene_baby_mint_playroom.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_baby_mint_playroom.jpg",
-      "url": "",
-      "alt": "Smiling Vietnamese baby on mint playroom mat, clean top",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "wide_room",
-      "palette": "pastel_mint",
-      "reason": "Smiling Vietnamese baby on mint playroom mat, clean top",
-      "bucket": "baby_play_smile"
-    },
-    {
-      "id": "vn:scene_baby_tummy_time.jpg",
-      "pexels_key": "vn:scene_baby_tummy_time.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_baby_tummy_time.jpg",
-      "url": "",
-      "alt": "Vietnamese baby tummy time lifting head, clean top",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "portrait_lower",
-      "palette": "warm_daylight",
-      "reason": "Vietnamese baby tummy time lifting head, clean top",
-      "bucket": "baby_play_smile"
     },
     {
       "id": 11116578,
@@ -977,21 +662,6 @@
     }
   ],
   "outdoor_park": [
-    {
-      "id": "vn:scene_mom_park_outdoor.jpg",
-      "pexels_key": "vn:scene_mom_park_outdoor.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_mom_park_outdoor.jpg",
-      "url": "",
-      "alt": "Vietnamese mother smiling holding baby in sunlit green park",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "outdoor_candid",
-      "palette": "green_outdoor",
-      "reason": "Vietnamese mother smiling holding baby in sunlit green park",
-      "bucket": "outdoor_park"
-    },
     {
       "id": 17264673,
       "pexels_key": "pexels:17264673",
@@ -1081,36 +751,6 @@
     }
   ],
   "nursery_flatlay": [
-    {
-      "id": "ai:vn_flatlay_essentials.jpg",
-      "pexels_key": "ai:vn_flatlay_essentials.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes_ai/vn_flatlay_essentials.jpg",
-      "url": "",
-      "alt": "Overhead dusty-rose linen flatlay onesie, knit baby socks, muslin & pacifier",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 98,
-      "shot_type": "overhead_flatlay",
-      "palette": "soft_pink",
-      "reason": "Overhead dusty-rose linen flatlay onesie, knit baby socks, muslin & pacifier",
-      "bucket": "nursery_flatlay"
-    },
-    {
-      "id": "vn:scene_flatlay_sage.jpg",
-      "pexels_key": "vn:scene_flatlay_sage.jpg",
-      "source": "cloudflare_ai",
-      "local_rel": "assets/scenes/scene_flatlay_sage.jpg",
-      "url": "",
-      "alt": "Overhead flatlay glass milk bottle, muslin & booties on sage linen",
-      "top_clean": true,
-      "score": 10,
-      "ai_judge_score": 96,
-      "shot_type": "overhead_flatlay",
-      "palette": "sage_linen",
-      "reason": "Overhead flatlay glass milk bottle, muslin & booties on sage linen",
-      "bucket": "nursery_flatlay"
-    },
     {
       "id": 30924828,
       "pexels_key": "pexels:30924828",

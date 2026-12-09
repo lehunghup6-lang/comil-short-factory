@@ -91,9 +91,9 @@ def main() -> None:
     unused_cnt, total_cnt = count_unused_catalog_photos(set(used_pexels))
     print(f"[factory] Verified photo bank status: {unused_cnt} unused / {total_cnt} total")
     if not args.dry_run and unused_cnt < 25 and load_gemini_vision_keys():
-        print(f"[factory] Photo bank running low ({unused_cnt} < 25) -> Auto-expanding with 8-Criteria AI Vision Judge...")
+        print(f"[factory] Real Pexels photo bank running low ({unused_cnt} < 25) -> Auto-expanding with 100% REAL Pexels photography...")
         try:
-            expand_photo_bank(target_add=16, ai_count=4, source="hybrid")
+            expand_photo_bank(target_add=16, ai_count=0, source="pexels")
             reload_catalog()
         except Exception as exc:
             print(f"[factory] WARN: Auto photo bank refill skipped ({exc})")

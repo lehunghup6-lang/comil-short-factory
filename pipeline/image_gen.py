@@ -283,12 +283,10 @@ def _fetch_from_verified_pexels_catalog(
     exclude_palettes: set[str] | None = None,
     exclude_shot_types: set[str] | None = None,
     meta_out: dict | None = None,
+    allow_recycle: bool = False,
 ) -> tuple[Path, str, str] | None:
-    """Tier 1: Fetch an 8-Criteria AI-Judged, topic-matched, never-repeated photo (Online Pexels OR AI-Judged local)."""
+    """Tier 1: Fetch an 8-Criteria Vision-Audited, 100% REAL camera photo from Online Pexels Catalog (ZERO AI images!)."""
     low = (prompt or "").lower()
-    if any(k in low for k in ("grandmother", "mother-in-law")):
-        return None  # Keep Vietnamese Mom + Grandma scenes on our authentic Vietnamese grandma photo
-
     catalog = _load_pexels_catalog()
     if not catalog:
         return None
@@ -303,51 +301,44 @@ def _fetch_from_verified_pexels_catalog(
     h_seed = int(hashlib.md5(low.encode("utf-8")).hexdigest()[:8], 16)
 
     for bname in ordered_buckets:
-        items = catalog.get(bname) or []
-        fresh = [it for it in items if it.get("pexels_key") not in excl]
+        items = [
+            it for it in (catalog.get(bname) or [])
+            if str(it.get("source") or "pexels") == "pexels" and str(it.get("url") or "").startswith("http")
+        ]
+        fresh = items if allow_recycle else [it for it in items if it.get("pexels_key") not in excl]
         if not fresh:
             continue
 
-        # Score each unused candidate by visual diversity (different shot_type + different palette + clean top + high AI score!)
-        def _div_rank(it: dict) -> tuple[int, int, int, int]:
+        # Score each real camera candidate by visual diversity (different shot_type + different palette + clean top + high score!)
+        def _div_rank(it: dict) -> tuple[int, int, int]:
             shot = str(it.get("shot_type") or "")
             pal = str(it.get("palette") or "")
             diff_shot = 1 if (shot and shot not in excl_s) else 0
             diff_pal = 1 if (pal and pal not in excl_p) else 0
             top_ok = 1 if it.get("top_clean", True) else 0
             sc = int(it.get("ai_judge_score", int(it.get("score", 8)) * 10))
-            return (diff_shot + diff_pal, top_ok, sc // 5, 1 if it.get("source") == "cloudflare_ai" else 0)
+            return (diff_shot + diff_pal, top_ok, sc // 5)
 
         ranked = sorted(fresh, key=_div_rank, reverse=True)
         pool = ranked[:6]
         start_i = h_seed % len(pool)
         ordered = pool[start_i:] + pool[:start_i]
         for chosen in ordered:
-            src_type = str(chosen.get("source") or "pexels")
-            im: Image.Image | None = None
-            if src_type == "cloudflare_ai" and chosen.get("local_rel"):
-                lp = ROOT_DIR / str(chosen["local_rel"])
-                if not lp.exists():
-                    continue
-                try:
-                    im = Image.open(lp).convert("RGB")
-                except Exception:
-                    continue
-            else:
-                url = str(chosen.get("url") or "")
-                if not url:
-                    continue
-                try:
-                    ir = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=14)
-                    if ir.status_code != 200 or len(ir.content) < 20_000:
-                        continue
-                    im = Image.open(io.BytesIO(ir.content)).convert("RGB")
-                except Exception as exc:
-                    print(f"[image_gen] Catalog CDN retry ({chosen.get('pexels_key')}): {str(exc)[:80]}")
-                    continue
-
-            if im is None:
+            src_type = "pexels"
+            url = str(chosen.get("url") or "")
+            if not url:
                 continue
+            try:
+                ir = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=14)
+                if ir.status_code != 200 or len(ir.content) < 20_000:
+                    continue
+                im = Image.open(io.BytesIO(ir.content)).convert("RGB")
+            except Exception as exc:
+                print(f"[image_gen] Catalog CDN retry ({chosen.get('pexels_key')}): {str(exc)[:80]}")
+                continue
+
+            if allow_recycle and (h_seed % 2 == 1):
+                im = ImageOps.mirror(im)
             need_shift = not bool(chosen.get("top_clean", True))
             final_im = _fit_portrait_with_safe_headroom(im, width, height, need_shift=need_shift)
             final_im = ImageEnhance.Color(final_im).enhance(1.03)
@@ -359,7 +350,7 @@ def _fetch_from_verified_pexels_catalog(
                 meta_out["palette"] = str(chosen.get("palette") or "")
                 meta_out["source"] = src_type
             print(
-                f"[image_gen] OK (Verified Catalog [{bname}] {pkey}, src={src_type}, "
+                f"[image_gen] OK (Verified Real Pexels [{bname}] {pkey}, "
                 f"shot={chosen.get('shot_type')}, pal={chosen.get('palette')}, top={chosen.get('top_clean')}): "
                 f"{out_path.name} | {chosen.get('reason', '')}"
             )
@@ -571,49 +562,25 @@ def generate_candid_photo(
     if cat_hit:
         return cat_hit
 
-    # 2. Secondary: Live Pexels Portrait API auto-expansion
+    # 2. Secondary: Live Pexels Portrait API auto-expansion (100% real camera photography)
     live_hit = _fetch_pexels_live_api(prompt, out_path, width, height, exclude_names=exclude_names)
     if live_hit:
         return live_hit[0], live_hit[1], ""
 
-    # 3. Tertiary: Cloudflare Workers AI
-    full_prompt = _enrich_anti_ai_prompt(prompt)
-    acct, tok = _load_cloudflare_creds()
-    if acct and tok:
-        cf_models = [
-            ("@cf/leonardo/lucid-origin", {"prompt": full_prompt, "width": 576, "height": 1024, "steps": 6}),
-            ("@cf/black-forest-labs/flux-1-schnell", {"prompt": full_prompt, "steps": 4}),
-        ]
-        for model, payload in cf_models:
-            try:
-                url = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{model}"
-                req = urllib.request.Request(
-                    url,
-                    data=json.dumps(payload).encode("utf-8"),
-                    headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"},
-                    method="POST",
-                )
-                with urllib.request.urlopen(req, timeout=55) as resp:
-                    ctype = resp.headers.get("Content-Type", "")
-                    raw = resp.read()
-                if "json" in ctype:
-                    j = json.loads(raw.decode("utf-8"))
-                    b64 = (j.get("result") or {}).get("image")
-                    raw = base64.b64decode(b64) if b64 else b""
-                saved = _validate_and_save(raw, out_path, width, height)
-                if saved:
-                    print(f"[image_gen] OK (Cloudflare {model.split('/')[-1]}): {out_path.name}")
-                    return saved, "", ""
-            except Exception as exc:
-                msg = str(exc)[:140]
-                print(f"[image_gen] CF AI {model.split('/')[-1]} skipped: {msg}")
-                if "429" in msg:
-                    break
-                time.sleep(1.0)
+    # 3. Unbreakable Real-Photo Fallback: Recycle an older Vision-Verified Real Pexels photo (ZERO AI images EVER!)
+    rec_hit = _fetch_from_verified_pexels_catalog(
+        prompt,
+        out_path,
+        width,
+        height,
+        exclude_names=set(),
+        exclude_buckets=exclude_buckets,
+        exclude_palettes=exclude_palettes,
+        exclude_shot_types=exclude_shot_types,
+        meta_out=meta_out,
+        allow_recycle=True,
+    )
+    if rec_hit:
+        return rec_hit
 
-    # 4. Unbreakable Local Fallback: 15 visually-verified diverse Vietnamese Mẹ & Bé 35mm scenes
-    fb = _select_curated_fallback(prompt, out_path, width, height, exclude_names=exclude_names)
-    if fb:
-        return fb[0], fb[1], ""
-
-    raise RuntimeError(f"Không thể tạo hoặc tìm ảnh dự phòng cho prompt: {full_prompt[:100]}")
+    raise RuntimeError(f"Không thể tải ảnh chụp thật Pexels cho prompt: {(prompt or '')[:100]}")

@@ -13,17 +13,17 @@ on:
         required: false
         default: '16'
       ai_count:
-        description: 'Số ảnh AI đa góc máy/đa bối cảnh tạo bằng Cloudflare AI (mặc định 4)'
+        description: 'Số ảnh AI (khóa = 0 để 100% ảnh chụp thật, không dính nhãn AI)'
         required: false
-        default: '4'
+        default: '0'
       source:
-        description: 'Nguồn bổ sung ảnh (hybrid = Pexels + AI, pexels = chỉ online, ai = chỉ AI)'
+        description: 'Nguồn bổ sung ảnh (mặc định pexels = 100% ảnh chụp thật)'
         required: false
-        default: 'hybrid'
+        default: 'pexels'
         type: choice
         options:
-          - 'hybrid'
           - 'pexels'
+          - 'hybrid'
           - 'ai'
 
 permissions:
@@ -65,8 +65,8 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
           TARGET="${{ github.event.inputs.target || '16' }}"
-          AI_CNT="${{ github.event.inputs.ai_count || '4' }}"
-          SRC="${{ github.event.inputs.source || 'hybrid' }}"
+          AI_CNT="${{ github.event.inputs.ai_count || '0' }}"
+          SRC="${{ github.event.inputs.source || 'pexels' }}"
           echo "Running: python -u -m pipeline.expand_photo_bank --target $TARGET --ai-count $AI_CNT --source $SRC"
           python -u -m pipeline.expand_photo_bank --target "$TARGET" --ai-count "$AI_CNT" --source "$SRC"
 
