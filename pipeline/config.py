@@ -59,6 +59,13 @@ SAMPLE_RATE = 44100
 COVER_DURATION_S = 0.40
 COVER_FRAMES = int(round(COVER_DURATION_S * FPS))  # 12 crisp locked frames @ 0:00
 TTS_VOICE = os.environ.get("COMIL_TTS_VOICE", "vi-VN-HoaiMyNeural")
+GEMINI_TTS_VOICE = os.environ.get("COMIL_GEMINI_TTS_VOICE", "Leda")
+GEMINI_TTS_STYLE_PROMPT = (
+    "Speak casually, warmly, and naturally in everyday Northern Vietnamese (Hanoi accent), "
+    "like a real young Vietnamese mother softly asking a close friend or pediatrician in daily conversation. "
+    "Keep a natural conversational rhythm, soft genuine curiosity, light natural breath on commas, and relaxed human pacing—"
+    "never sound like a formal announcer, news anchor, or robot. Read ONLY the Vietnamese sentence below:"
+)
 
 # Safe Zone geometry (1080x1920 TikTok / Reels / Shorts: right buttons >= X=910, bottom UI >= Y=1470)
 SAFE_CX = 472

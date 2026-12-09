@@ -10,7 +10,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Vỗ Ợ Rất Kỹ",
         "cover_l2": "BỤNG VẪN ỌC ẠCH?",
         "cover_l3": "DO BỌT KHÍ LI TI ĐẤY!",
-        "q1_audio": "Mẹ vỗ ợ hơi rất kỹ sau mỗi cữ bú rồi mà sao bụng con vẫn cứ ọc ạch ạ?",
+        "q1_audio": "Em vỗ ợ hơi kỹ lắm sau mỗi cữ bú rồi, mà sao bụng bé vẫn cứ ọc ạch khó chịu thế ạ?",
         "s1_comment_meta": "Mẹ hỏi về vỗ ợ hơi",
         "s1_comment_text": "Vỗ ợ xong 2–3 tiếng to rồi mà bụng con vẫn ọc ạch?",
         "s1_answers": [
@@ -130,7 +130,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Vỗ Ợ Giữa Cữ",
         "cover_l2": "HAY ĐỢI BÚ XONG?",
         "cover_l3": "MẸ LÀM CÁCH NÀY ĐỠ TRỚ!",
-        "q1_audio": "Nên vỗ ợ hơi giữa chừng lúc bé đang bú hay cứ để con bú hết bình rồi mới vỗ một thể ạ?",
+        "q1_audio": "Các mẹ ơi, mình nên vỗ ợ hơi giữa chừng lúc bé đang bú, hay đợi bú hết bình rồi vỗ một thể ạ?",
         "s1_comment_meta": "Mẹ hay băn khoăn lúc cho bú",
         "s1_comment_text": "Vỗ ợ giữa cữ hay đợi bú xong hết rồi mới vỗ tốt hơn?",
         "s1_answers": [
@@ -162,7 +162,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Khớp Ngậm Chưa Sâu",
         "cover_l2": "BÉ NUỐT ĐẦY HƠI!",
         "cover_l3": "3 DẤU HIỆU CHECK NGAY",
-        "q1_audio": "Làm sao biết bé đang ngậm bắt ti mẹ đúng khớp để vừa đỡ đau đầu ti vừa không nuốt khí ạ?",
+        "q1_audio": "Chị ơi, làm sao biết bé đã ngậm ti đúng khớp để vừa đỡ đau đầu ti, vừa không nuốt phải khí ạ?",
         "s1_comment_meta": "Mẹ bú trực tiếp hỏi",
         "s1_comment_text": "Dấu hiệu bé ngậm bắt ti sai khớp làm nuốt nhiều khí?",
         "s1_answers": [
@@ -194,7 +194,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Lỗ Núm Ti Bình",
         "cover_l2": "QUÁ TO HAY QUÁ NHỎ?",
         "cover_l3": "THỦ PHẠM BƠM KHÍ ĐẤY!",
-        "q1_audio": "Mẹ mua bình chống sặc xịn lắm mà sao bé bú bình vẫn cứ nuốt khí đầy hơi liên tục ạ?",
+        "q1_audio": "Em mua bình chống sặc loại xịn rồi, mà sao con ti bình vẫn cứ nuốt khí đầy hơi suốt thế ạ?",
         "s1_comment_meta": "Mẹ nuôi con bú bình hỏi",
         "s1_comment_text": "Bình chống sặc đắt tiền sao con bú vẫn đầy hơi ọc sữa?",
         "s1_answers": [
@@ -226,7 +226,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Cầm Bình Sai Góc",
         "cover_l2": "BƠM KHÍ VÀO BỤNG BÉ!",
         "cover_l3": "MẸ SỬA NGAY 2 GIÂY",
-        "q1_audio": "Cầm bình sữa cho bé bú ở góc nghiêng bao nhiêu độ để sữa ngập núm ti mà không chảy quá nhanh ạ?",
+        "q1_audio": "Các mẹ ơi, cầm bình sữa nghiêng thế nào để bé không nuốt hơi mà sữa cũng không chảy nhanh quá ạ?",
         "s1_comment_meta": "Kỹ thuật cho bú bình chuẩn",
         "s1_comment_text": "Cầm bình sữa nghiêng thế nào để con không nuốt phải hơi?",
         "s1_answers": [
@@ -258,7 +258,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Tia Sữa Mẹ Mạnh",
         "cover_l2": "BÉ SẶC & NUỐT HƠI?",
         "cover_l3": "MẸ NHIỀU SỮA LƯU NGAY!",
-        "q1_audio": "Tia sữa mẹ xuống mạnh quá làm bé hay ho sặc, nuốt ừng ực rồi đầy hơi ọc sữa, mẹ xử lý sao ạ?",
+        "q1_audio": "Tia sữa xuống mạnh quá làm bé hay ho sặc, nuốt ừng ực rồi đầy hơi ọc sữa, em xử lý sao ạ?",
         "s1_comment_meta": "Mẹ nhiều sữa chia sẻ",
         "s1_comment_text": "Xuống sữa mạnh quá con toàn sặc, nuốt hơi rồi trớ?",
         "s1_answers": [
@@ -290,7 +290,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Vặn Nắp Bình Chặt",
         "cover_l2": "BÍT VAN THÔNG KHÍ!",
         "cover_l3": "LỖI 80% BỐ MẸ HAY MẮC",
-        "q1_audio": "Sao bé mút bình một lúc thấy núm ti bị bẹp dí lại rồi con cáu gắt đầy hơi là bị lỗi gì ạ?",
+        "q1_audio": "Sao bé mút bình một lúc là núm ti bị bẹp dí lại, rồi con cáu gắt đầy hơi là lỗi gì ạ?",
         "s1_comment_meta": "Lỗi nhỏ khi lắp bình sữa",
         "s1_comment_text": "Núm ti bình sữa cứ mút là bị bẹp lại làm con nuốt hơi?",
         "s1_answers": [
@@ -322,7 +322,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Bú Mẹ Hoàn Toàn",
         "cover_l2": "SAO VẪN ĐẦY HƠI?",
         "cover_l3": "2 NGUYÊN NHÂN ÍT AI NGỜ",
-        "q1_audio": "Con bú mẹ hoàn toàn không dùng bình ngày nào mà sao bụng vẫn căng hơi và hay ọc sữa ạ?",
+        "q1_audio": "Con nhà em ti mẹ hoàn toàn, không dùng bình hôm nào mà sao bụng vẫn căng hơi hay ọc sữa ạ?",
         "s1_comment_meta": "Mẹ bú mẹ 100% thắc mắc",
         "s1_comment_text": "Chỉ ti mẹ trực tiếp không dùng bình sao con vẫn đầy hơi?",
         "s1_answers": [
@@ -354,7 +354,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Đợi Khóc Mới Pha Sữa",
         "cover_l2": "BÉ NUỐT ĐẦY KHÍ!",
         "cover_l3": "NHẬN BIẾT DẤU ĐÓI SỚM",
-        "q1_audio": "Mỗi lần đợi con khóc to vì đói rồi mới kịp pha sữa, bé bú vội xong hay ọc sữa phải làm sao ạ?",
+        "q1_audio": "Mỗi lần đợi con khóc to đòi ăn mới kịp pha sữa, bé bú vội xong rất hay ọc sữa phải làm sao ạ?",
         "s1_comment_meta": "Mẹ hay bị cuống lúc con đói",
         "s1_comment_text": "Con khóc đói to rồi mới bú bình có dễ bị đầy hơi ọc sữa?",
         "s1_answers": [
@@ -386,7 +386,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Nằm Nghiêng Trái",
         "cover_l2": "HAY NGHIÊNG PHẢI?",
         "cover_l3": "TƯ THẾ NGỦ AN TOÀN!",
-        "q1_audio": "Sau cữ bú nhiều người khuyên cho bé nằm nghiêng trái cho đỡ trớ, có nên để con ngủ nghiêng không ạ?",
+        "q1_audio": "Sau cữ bú nhiều người khuyên đặt bé nằm nghiêng trái cho đỡ trớ, có nên để con ngủ nghiêng luôn không ạ?",
         "s1_comment_meta": "Câu hỏi cực nhiều mẹ hỏi",
         "s1_comment_text": "Nên cho bé nằm nghiêng trái hay nằm ngửa sau khi bú?",
         "s1_answers": [
@@ -418,7 +418,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Massage Chữ I-L-U",
         "cover_l2": "XẢ HƠI CHƯỚNG BỤNG",
         "cover_l3": "MẸ VUỐT ĐÚNG CHIỀU NHÉ!",
-        "q1_audio": "Massage bụng chữ I L U giúp bé xả hơi đầy bụng cần vuốt theo chiều nào mới đúng ạ?",
+        "q1_audio": "Chị ơi, massage bụng chữ I L U giúp bé xả hơi thì mình vuốt theo chiều nào mới đúng chuẩn ạ?",
         "s1_comment_meta": "Mẹ học massage bụng bé",
         "s1_comment_text": "Massage I-L-U cho trẻ sơ sinh vuốt chiều nào và lúc nào?",
         "s1_answers": [
@@ -450,7 +450,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Bài Tập Đạp Xe",
         "cover_l2": "XẢ HƠI ĐẦY BỤNG",
         "cover_l3": "TRÁNH LÀM NGAY SAU BÚ!",
-        "q1_audio": "Bài tập đạp xe cho bé xả hơi đầy bụng nên tập vào lúc nào để con không bị ọc sữa ạ?",
+        "q1_audio": "Các mẹ ơi, bài tập đạp xe xả hơi cho bé nên tập vào lúc nào để con không bị ọc sữa ạ?",
         "s1_comment_meta": "Mẹ tập vận động cho bé",
         "s1_comment_text": "Tập đạp xe xả hơi cho trẻ sơ sinh lúc nào thì chuẩn nhất?",
         "s1_answers": [
@@ -482,7 +482,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Bú Đủ Hay Quá No?",
         "cover_l2": "ĐỪNG ÉP CỐ NỐT BÌNH!",
         "cover_l3": "3 DẤU HIỆU CON ĐÃ NO",
-        "q1_audio": "Bình sữa còn thừa hai chục miu mẹ tiếc cứ dỗ con bú cố nốt, làm sao biết bé đã thực sự no ạ?",
+        "q1_audio": "Bình sữa còn thừa chút xíu em tiếc hay dỗ bé bú nốt, làm sao biết con đã thật sự no rồi ạ?",
         "s1_comment_meta": "Tâm lý tiếc sữa của mẹ",
         "s1_comment_text": "Dấu hiệu nào cho thấy bé đã no, không nên ép bú cố?",
         "s1_answers": [
@@ -514,7 +514,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Mới Bú Đã Đòi Ợ",
         "cover_l2": "CỨ 5 PHÚT LẠI DỪNG?",
         "cover_l3": "DO BÉ NUỐT KHÍ NHIỀU!",
-        "q1_audio": "Sao bé nhà mẹ cứ bú được vài phút lại vặn người khó chịu phải dựng lên vỗ ợ liên tục ạ?",
+        "q1_audio": "Sao bé nhà em cứ mút được vài phút lại vặn người khó chịu, phải dựng lên vỗ ợ liên tục ạ?",
         "s1_comment_meta": "Mẹ hỏi về cữ bú ngắt quãng",
         "s1_comment_text": "Bé cứ mút vài phút lại dừng vặn người, ợ xong mới ti tiếp?",
         "s1_answers": [
@@ -546,7 +546,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Cách Bế Sau Khi Bú",
         "cover_l2": "TRÁNH ÉP VÀO BỤNG BÉ!",
         "cover_l3": "NHIỀU BỐ MẸ BẾ NHẦM",
-        "q1_audio": "Sau khi bé bú xong, cách bế nào hay vô tình ép vào dạ dày làm con dễ bị trớ sữa ạ?",
+        "q1_audio": "Sau khi bé bú xong, những kiểu bế nào hay vô tình ép vào dạ dày làm con dễ ọc sữa nhất ạ?",
         "s1_comment_meta": "Lỗi bế con nhiều nhà mắc",
         "s1_comment_text": "Tư thế bế nào sau ăn dễ làm trẻ sơ sinh ọc sữa ngay?",
         "s1_answers": [
@@ -578,7 +578,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Sữa Đầu & Sữa Sau",
         "cover_l2": "ĐỔI NGỰC SỚM DỄ SÔI BỤNG!",
         "cover_l3": "MẸ NHIỀU SỮA CẦN BIẾT",
-        "q1_audio": "Nghe bảo cho bé đổi bên ti sớm quá làm con bú toàn sữa đầu dễ sôi bụng đầy hơi, có đúng không ạ?",
+        "q1_audio": "Nghe bảo đổi bên ti sớm quá làm con bú toàn sữa đầu dễ sôi bụng đầy hơi, có đúng không chị ơi?",
         "s1_comment_meta": "Kiến thức sữa mẹ thực tế",
         "s1_comment_text": "Cho bé bú đổi bên sớm quá có làm con đầy hơi sôi bụng?",
         "s1_answers": [
@@ -610,7 +610,7 @@ IDEAS_P3_VO_O_HOI = [
         "cover_l1": "Bú Xong Hay Ho Nhẹ",
         "cover_l2": "KHÒ KHÈ CỔ HỌNG?",
         "cover_l3": "COI CHỪNG DỊCH TRÀO LÊN!",
-        "q1_audio": "Bé không sốt không sổ mũi nhưng sao cứ sau cữ bú đặt xuống là lại ho húng hắng khò khè ạ?",
+        "q1_audio": "Bé không sốt không sổ mũi, nhưng sao cứ bú xong đặt xuống là lại ho húng hắng khò khè thế ạ?",
         "s1_comment_meta": "Mẹ hay tưởng con cảm lạnh",
         "s1_comment_text": "Không cảm sốt mà sau bú cứ ho nhẹ, khò khè ở cổ?",
         "s1_answers": [

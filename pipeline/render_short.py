@@ -11,6 +11,8 @@ Key Rules Enforced:
 from __future__ import annotations
 
 import asyncio
+import base64
+import io
 import json
 import math
 import os
@@ -24,6 +26,7 @@ from typing import Any
 
 import edge_tts
 import numpy as np
+import requests
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 from .config import (
@@ -35,6 +38,8 @@ from .config import (
     COVER_THEMES,
     FONTS_DIR,
     FPS,
+    GEMINI_TTS_STYLE_PROMPT,
+    GEMINI_TTS_VOICE,
     H,
     PIANO_BGM_PATH,
     PILLAR_META,
@@ -48,6 +53,7 @@ from .config import (
     W,
 )
 from .image_gen import generate_candid_photo
+from .photo_judge import load_gemini_vision_keys
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -182,15 +188,22 @@ def align_display_words(raw_words: list[dict[str, Any]], display_text: str, tota
     for tok in tokens:
         low = strip_punct(tok).lower()
         if "saccharomyces" in low:
-            weights.append(12)
+            wt = 12.0
         elif "boulardii" in low:
-            weights.append(9)
+            wt = 9.0
         elif "simethicone" in low:
-            weights.append(10)
+            wt = 10.0
         elif "comil" in low or "colic" in low or "lactose" in low:
-            weights.append(6)
+            wt = 6.0
         else:
-            weights.append(max(2, len(re.sub(r"[^\w\u00C0-\u1EF9]", "", tok))))
+            # Vietnamese monosyllabic words share fairly uniform duration + small vowel/length weight
+            wt = 2.6 + min(3.4, len(re.sub(r"[^\w\u00C0-\u1EF9]", "", tok)) * 0.45)
+        # Natural spoken pause after comma / semicolon / question mark!
+        if tok.endswith((",", ";", ":")):
+            wt += 2.2
+        elif tok.endswith(("?", "!", ".")):
+            wt += 1.0
+        weights.append(wt)
     wsum = float(sum(weights))
     cur = sp_start
     aligned = []
@@ -201,17 +214,113 @@ def align_display_words(raw_words: list[dict[str, Any]], display_text: str, tota
     return aligned
 
 
-async def synthesize_q1_voice(q1_text: str, audio_dir: Path) -> dict[str, Any]:
-    """Synthesize ONLY Question 1 with adaptive human cadence (+12%..+18%) + Podcast Warmth EQ."""
+def _try_gemini_q1_tts(tts_input: str, raw_src_wav: Path, seed_int: int) -> tuple[str, Path] | None:
+    """Primary TTS: Google AI Studio Gemini 3.1 Flash TTS (voice=Leda + natural Vietnamese mom style prompt),
+    rotating across all 5 independent Free-Tier GEMINI_API_KEYS, with fallback to Gemini 3.8 Flash TTS!
+    """
+    keys = load_gemini_vision_keys()
+    if not keys:
+        return None
+    voice = GEMINI_TTS_VOICE or "Leda"
+    ordered_keys = keys[(max(1, seed_int) - 1) % len(keys) :] + keys[: (max(1, seed_int) - 1) % len(keys)]
+
+    # (model_id, include_style_prompt)
+    model_chain = [
+        ("gemini-3.1-flash-tts-preview", True),
+        ("gemini-3.8-flash-tts", False),
+    ]
+    for model_id, use_style in model_chain:
+        prompt_text = f"{GEMINI_TTS_STYLE_PROMPT}\n{tts_input}" if use_style else tts_input
+        payload = {
+            "contents": [{"parts": [{"text": prompt_text}]}],
+            "generationConfig": {
+                "responseModalities": ["AUDIO"],
+                "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}},
+            },
+        }
+        for kid, kval in ordered_keys:
+            try:
+                r = requests.post(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent?key={kval}",
+                    json=payload,
+                    timeout=32,
+                )
+                if r.status_code != 200:
+                    if r.status_code in (429, 503):
+                        print(f"[tts:gemini] {model_id} ({kid}) HTTP {r.status_code} -> rotating key...")
+                        time.sleep(0.5)
+                        continue
+                    print(f"[tts:gemini] {model_id} ({kid}) HTTP {r.status_code}: {r.text[:120]}")
+                    continue
+
+                part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+                raw = base64.b64decode(part["data"])
+                if len(raw) < 8_000:
+                    continue
+
+                if raw[:4] == b"RIFF":
+                    raw_src_wav.write_bytes(raw)
+                    with wave.open(io.BytesIO(raw), "rb") as wf:
+                        est_dur = wf.getnframes() / float(max(1, wf.getframerate()))
+                else:
+                    with wave.open(str(raw_src_wav), "wb") as wf:
+                        wf.setnchannels(1)
+                        wf.setsampwidth(2)
+                        wf.setframerate(24000)
+                        wf.writeframes(raw)
+                    est_dur = len(raw) / 48000.0
+
+                # Sanity guard: reject accidental prompt echo (> 8.5s) or empty clip (< 1.4s)
+                if est_dur < 1.4 or est_dur > 8.5:
+                    print(f"[tts:gemini] {model_id} ({kid}) duration out of bounds ({est_dur:.2f}s) -> retrying...")
+                    continue
+
+                print(f"[tts:gemini] OK ({model_id}, voice={voice}, key={kid}, raw_dur={est_dur:.2f}s)")
+                return f"{model_id}:{voice}", raw_src_wav
+            except Exception as exc:
+                print(f"[tts:gemini] {model_id} ({kid}) err: {str(exc)[:100]}")
+                time.sleep(0.4)
+    return None
+
+
+async def synthesize_q1_voice(q1_text: str, audio_dir: Path, seed_int: int = 1) -> dict[str, Any]:
+    """Synthesize ONLY Question 1:
+    1. Primary: Google AI Studio Gemini 3.1 Flash TTS (`Leda` + natural everyday Hanoi mom conversational prompt)
+    2. Secondary: Gemini 3.8 Flash TTS (`Leda` pure text)
+    3. Fallback: Microsoft Edge Neural TTS (`vi-VN-HoaiMyNeural`)
+    """
     audio_dir.mkdir(parents=True, exist_ok=True)
+    gemini_src_wav = audio_dir / "q1_gemini_src.wav"
     mp3_path = audio_dir / "q1.mp3"
     raw_wav = audio_dir / "q1_raw.wav"
     eq_wav = audio_dir / "q1_eq.wav"
 
+    tts_input = normalize_comil_tts_text(q1_text)
+
+    # 1. Try Google AI Studio Gemini 3.1 / 3.8 Flash TTS first (100% Free Tier, natural human voice!)
+    gem_hit = _try_gemini_q1_tts(tts_input, gemini_src_wav, seed_int=seed_int)
+    if gem_hit is not None:
+        engine_lbl, src_path = gem_hit
+        dur_s, _ = trim_tts_wav_cleanly(src_path, raw_wav)
+        # Gentle crystal-clear vocal warmth (NO synthetic echo — Gemini Leda already has real human room air!)
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-loglevel", "error",
+                "-i", str(raw_wav),
+                "-af", "highpass=f=75,equalizer=f=200:t=q:w=1.2:g=1.4,highshelf=f=9000:g=-1.5",
+                "-ar", str(SAMPLE_RATE), "-ac", "1", "-c:a", "pcm_s16le",
+                str(eq_wav),
+            ],
+            check=True,
+        )
+        words = align_display_words([], q1_text, dur_s)
+        print(f"[tts] Q1 ({engine_lbl}): {dur_s:.2f}s -> {q1_text}")
+        return {"full_text": q1_text, "duration_s": dur_s, "words": words, "wav_path": eq_wav}
+
+    # 2. Unbreakable fallback: Microsoft Edge TTS
     wc = len(q1_text.split())
     rate = "+12%" if wc <= 18 else ("+16%" if wc <= 23 else "+19%")
     pitch = "+2Hz"
-    tts_input = normalize_comil_tts_text(q1_text)
 
     last_err: Exception | None = None
     raw_words: list[dict[str, Any]] = []
@@ -252,7 +361,6 @@ async def synthesize_q1_voice(q1_text: str, audio_dir: Path) -> dict[str, Any]:
     for rw in raw_words:
         rw["offset_s"] = max(0.0, rw["offset_s"] - trim_start)
 
-    # Podcast Warmth EQ + subtle bedroom reflection (removes synthetic TTS sibilance)
     subprocess.run(
         [
             "ffmpeg", "-y", "-loglevel", "error",
@@ -265,7 +373,7 @@ async def synthesize_q1_voice(q1_text: str, audio_dir: Path) -> dict[str, Any]:
     )
 
     words = align_display_words(raw_words, q1_text, dur_s)
-    print(f"[tts] Q1 ({rate}, {pitch}): {dur_s:.2f}s -> {q1_text}")
+    print(f"[tts] Q1 (edge-tts fallback {rate}, {pitch}): {dur_s:.2f}s -> {q1_text}")
     return {"full_text": q1_text, "duration_s": dur_s, "words": words, "wav_path": eq_wav}
 
 
@@ -306,9 +414,9 @@ def build_organic_master_audio(q1_res: dict[str, Any], audio_dir: Path, seed_int
 
     lead_in_s = 0.10
     s1_speech_s = float(q1_res["duration_s"])
-    s1_pad = round(max(1.05, min(1.65, 4.75 - (lead_in_s + s1_speech_s))), 2)
+    s1_pad = round(max(0.75, min(1.55, 5.15 - (lead_in_s + s1_speech_s))), 2)
     s1_dur = round(lead_in_s + s1_speech_s + s1_pad, 3)
-    s2_dur = round(max(4.40, min(4.95, 9.95 - (COVER_DURATION_S + s1_dur))), 2)
+    s2_dur = round(max(4.20, min(4.95, 10.25 - (COVER_DURATION_S + s1_dur))), 2)
 
     timings = [
         {
@@ -1216,8 +1324,8 @@ def render_idea_to_video(
     mp4_path = job_dir / f"{iid}_{slug}.mp4"
     cover_path = job_dir / f"{iid}_{slug}_cover.png"
 
-    # 1. Voice Q1 ONLY + Master Organic Audio (Màn 2 pure rotating royalty-free BGM)
-    q1_res = asyncio.run(synthesize_q1_voice(idea["q1_audio"], audio_dir))
+    # 1. Voice Q1 ONLY (Google AI Studio Gemini 3.1 Flash TTS `Leda` + fallback) + Master Organic Audio
+    q1_res = asyncio.run(synthesize_q1_voice(idea["q1_audio"], audio_dir, seed_int=seed_int))
     total_s, scenes_meta, norm_wav = build_organic_master_audio(q1_res, audio_dir, seed_int=seed_int)
 
     # 2. Fetch bespoke 35mm photo for Screen 1 & Screen 2 with palette + camera-angle anti-repetition

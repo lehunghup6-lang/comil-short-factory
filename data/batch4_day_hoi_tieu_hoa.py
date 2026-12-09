@@ -10,7 +10,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Bú Mãi Không Hết 50ml",
         "cover_l2": "PHẢI BIẾNG BÚ KHÔNG?",
         "cover_l3": "COI CHỪNG NO GIẢ DO HƠI!",
-        "q1_audio": "Bé đến giờ ăn rồi mà cứ mút được năm chục miu là đẩy bình ra, có phải biếng bú sinh lý không ạ?",
+        "q1_audio": "Đến cữ đói rồi mà bé cứ mút tầm năm chục miu là đẩy bình ra, có phải biếng bú không ạ?",
         "s1_comment_meta": "Mẹ stress vì con bú ít",
         "s1_comment_text": "Đến cữ đói nhưng ép mãi không hết 50ml, có phải biếng bú?",
         "s1_answers": [
@@ -42,7 +42,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Trẻ Sinh Mổ",
         "cover_l2": "SAO HAY ĐẦY BỤNG HƠN?",
         "cover_l3": "THIẾU LỢI KHUẨN ĐẦU ĐỜI!",
-        "q1_audio": "Tại sao nhiều bé sinh mổ thường có chiếc bụng nhạy cảm, hay sôi bụng đầy hơi hơn sinh thường ạ?",
+        "q1_audio": "Các mẹ ơi, sao nhiều bé sinh mổ bụng nhạy cảm, hay sôi bụng với đầy hơi hơn sinh thường thế nhỉ?",
         "s1_comment_meta": "Mẹ sinh mổ băn khoăn",
         "s1_comment_text": "Bé sinh mổ sao hay đầy hơi, ọc sữa và rối loạn tiêu hóa hơn?",
         "s1_answers": [
@@ -74,7 +74,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Uống Kháng Sinh",
         "cover_l2": "BÉ ĐI NGOÀI XÌ XOẸT?",
         "cover_l3": "CHỌN ĐÚNG NẤM MEN NHÉ!",
-        "q1_audio": "Bé ốm phải dùng kháng sinh mới hai ngày mà bụng đã chướng hơi, đi ngoài xì xoẹt phải làm sao ạ?",
+        "q1_audio": "Con ốm phải uống kháng sinh mới hai hôm mà bụng đã chướng hơi, đi ngoài xì xoẹt phải làm sao ạ?",
         "s1_comment_meta": "Nỗi lo mùa giao mùa",
         "s1_comment_text": "Con uống kháng sinh bị đi ngoài lỏng, đầy hơi thì bổ sung gì?",
         "s1_answers": [
@@ -194,7 +194,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Bụng Sôi Ùng Ục",
         "cover_l2": "XÌ HƠI MÙI CHUA?",
         "cover_l3": "TÍN HIỆU HỆ VI SINH YẾU",
-        "q1_audio": "Vừa cho con bú vừa nghe bụng bé sôi ùng ục rõ to kèm xì hơi mùi chua có bình thường không ạ?",
+        "q1_audio": "Đang cho con ti mà nghe bụng bé sôi ùng ục, kèm xì hơi mùi chua thì có bình thường không ạ?",
         "s1_comment_meta": "Mẹ nghe rõ tiếng bụng con",
         "s1_comment_text": "Bụng bé sôi ọc ọc khi đang bú kèm xì hơi chua là sao?",
         "s1_answers": [
@@ -226,7 +226,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "4 Ngày Chưa Đi Tiêu",
         "cover_l2": "PHẢI TÁO BÓN KHÔNG?",
         "cover_l3": "ĐỪNG VỘI THỤT MẸ NHÉ!",
-        "q1_audio": "Bé bú mẹ hoàn toàn bốn ngày nay chưa đi ngoài nhưng vẫn chơi ngoan, có phải bị táo bón không ạ?",
+        "q1_audio": "Bé nhà em bú mẹ hoàn toàn, bốn ngày nay chưa đi ngoài nhưng vẫn chơi ngoan, có phải táo bón không ạ?",
         "s1_comment_meta": "Nỗi lo phổ biến tháng thứ 2",
         "s1_comment_text": "Bé bú mẹ 4–5 ngày chưa đi ị nhưng bụng mềm có sao không?",
         "s1_answers": [
@@ -258,7 +258,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Tự Ý Thụt Cho Bé",
         "cover_l2": "LẠM DỤNG RẤT HẠI!",
         "cover_l3": "CẨN THẬN MẤT PHẢN XẠ RẶN!",
-        "q1_audio": "Mỗi lần thấy con chậm đi ngoài ông bà lại đòi ngoáy mật ong hay bơm ống thụt, làm nhiều có hại không ạ?",
+        "q1_audio": "Thấy con chậm đi ngoài, ông bà hay đòi chấm mật ong hoặc bơm ống thụt, làm nhiều có hại không ạ?",
         "s1_comment_meta": "Cảnh báo chăm tiêu hóa",
         "s1_comment_text": "Thường xuyên bơm ống thụt hoặc chấm mật ong có hại không?",
         "s1_answers": [
@@ -290,7 +290,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Tập Dặm Sữa Công Thức",
         "cover_l2": "BÉ ĐẦY HƠI, ỌC SỮA?",
         "cover_l3": "CÁCH CHUYỂN ÊM BỤNG!",
-        "q1_audio": "Bé đang bú mẹ rất êm nhưng vừa tập dặm thêm sữa công thức đã căng bụng ọc sữa phải làm sao ạ?",
+        "q1_audio": "Bé đang ti mẹ rất êm, vừa tập dặm thêm sữa ngoài là bụng căng hơi ọc sữa, phải làm sao ạ?",
         "s1_comment_meta": "Mẹ chuẩn bị đi làm lại",
         "s1_comment_text": "Mới dặm thêm 1–2 cữ sữa ngoài sao bụng bé căng hơi hẳn?",
         "s1_answers": [
@@ -322,7 +322,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Ăn Dặm Đi Phân Sống",
         "cover_l2": "LỢN CỢN THỨC ĂN?",
         "cover_l3": "BỤNG YẾU HAY BÌNH THƯỜNG?",
-        "q1_audio": "Bé sáu tháng mới tập ăn dặm mà đi ngoài thấy nguyên mảnh cà rốt lợn cợn có phải bụng yếu không ạ?",
+        "q1_audio": "Bé sáu tháng mới ăn dặm mà đi ngoài còn nguyên miếng rau củ lợn cợn, có phải bụng yếu không ạ?",
         "s1_comment_meta": "Mẹ tập ăn dặm hỏi",
         "s1_comment_text": "Bé ăn dặm đi phân sống còn nguyên rau củ có đáng lo không?",
         "s1_answers": [
@@ -354,7 +354,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Trẻ Dưới 6 Tháng",
         "cover_l2": "UỐNG NƯỚC TRÁNG MIỆNG?",
         "cover_l3": "KHÔNG CẦN ĐÂU MẸ ƠI!",
-        "q1_audio": "Trời nóng hay sau cữ bú nhiều người khuyên cho trẻ dưới sáu tháng uống chút nước lọc tráng miệng, có nên không ạ?",
+        "q1_audio": "Trời nóng hay sau cữ bú, nhiều người bảo đút thêm chút nước lọc cho bé dưới sáu tháng, có nên không ạ?",
         "s1_comment_meta": "Câu hỏi kinh điển ở cữ",
         "s1_comment_text": "Trẻ dưới 6 tháng có cần uống thêm nước lọc sau bú không?",
         "s1_answers": [
@@ -386,7 +386,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Đánh Tưa Bằng Mật Ong",
         "cover_l2": "HOẶC NHỎ NƯỚC CHANH?",
         "cover_l3": "TUYỆT ĐỐI KHÔNG LÀM!",
-        "q1_audio": "Nhiều mẹo truyền miệng bảo rơ lưỡi mật ong hoặc nhỏ vài giọt chanh cho trẻ sơ sinh đỡ đờm có được không ạ?",
+        "q1_audio": "Nhiều mẹo dân gian bảo chấm mật ong rơ lưỡi hay nhỏ chanh cho trẻ sơ sinh, có nên làm theo không ạ?",
         "s1_comment_meta": "Cảnh báo an toàn y khoa",
         "s1_comment_text": "Có nên dùng mật ong hay chanh rơ lưỡi cho bé dưới 1 tuổi?",
         "s1_answers": [
@@ -418,7 +418,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Bất Dung Nạp Lactose",
         "cover_l2": "KHÁC GÌ ĐẦY HƠI THƯỜNG?",
         "cover_l3": "HIỂU ĐÚNG KẺO ĐỔI SỮA OAN!",
-        "q1_audio": "Bé hay sôi bụng đánh rắm nhiều, làm sao phân biệt đầy hơi sinh lý với bất dung nạp Lactose ạ?",
+        "q1_audio": "Bé nhà em hay sôi bụng xì hơi nhiều, làm sao phân biệt đầy hơi thường với bất dung nạp Lactose ạ?",
         "s1_comment_meta": "Câu hỏi chuyên sâu của mẹ",
         "s1_comment_text": "Sôi bụng xì hơi có phải bất dung nạp Lactose không ạ?",
         "s1_answers": [
@@ -450,7 +450,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Men Tiêu Hóa & Men Vi Sinh",
         "cover_l2": "KHÁC NHAU HOÀN TOÀN!",
         "cover_l3": "ĐỪNG MUA NHẦM MẸ ƠI!",
-        "q1_audio": "Thấy con chướng bụng đầy hơi mẹ ra tiệm hỏi men tiêu hóa cho bé sơ sinh dùng dài ngày có được không ạ?",
+        "q1_audio": "Thấy con chướng bụng đầy hơi, em tính mua men tiêu hóa cho bé uống dài ngày có được không ạ?",
         "s1_comment_meta": "Rất nhiều mẹ hay gọi nhầm",
         "s1_comment_text": "Men tiêu hóa và men vi sinh khác nhau chỗ nào ạ?",
         "s1_answers": [
@@ -482,7 +482,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Xì Hơi Suốt Ngày",
         "cover_l2": "BỤNG VẪN CĂNG & TRỚ?",
         "cover_l3": "KHÍ Ở TRÊN CHƯA THOÁT!",
-        "q1_audio": "Bé đánh rắm xì hơi suốt cả ngày rồi mà sao sờ bụng con vẫn thấy căng và vẫn hay ọc sữa ạ?",
+        "q1_audio": "Bé nhà em xì hơi suốt cả ngày rồi, mà sao sờ bụng con vẫn căng và vẫn hay ọc sữa thế ạ?",
         "s1_comment_meta": "Nghịch lý khiến mẹ khó hiểu",
         "s1_comment_text": "Con xì hơi rất nhiều mà bụng vẫn đầy căng và ọc sữa?",
         "s1_answers": [
@@ -514,7 +514,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Mẹ Ăn Hải Sản, Bắp Cải",
         "cover_l2": "CON CÓ ĐẦY HƠI KHÔNG?",
         "cover_l3": "HIỂU ĐÚNG KẺO KIÊNG OAN!",
-        "q1_audio": "Mẹ lỡ ăn tí bắp cải với hải sản mà tối thấy con đầy bụng ấm ách, có phải do đồ mẹ ăn không ạ?",
+        "q1_audio": "Em lỡ ăn tí bắp cải với hải sản, tối thấy con đầy bụng ấm ách, có phải do đồ em ăn không ạ?",
         "s1_comment_meta": "Băn khoăn bữa cơm mẹ bỉm",
         "s1_comment_text": "Mẹ ăn bắp cải, súp lơ, hải sản có qua sữa làm con đầy hơi?",
         "s1_answers": [
@@ -546,7 +546,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Con Vừa Khỏi Ốm",
         "cover_l2": "LẠI CHƯỚNG BỤNG, BIẾNG BÚ?",
         "cover_l3": "PHỤC HỒI ĐƯỜNG RUỘT NGAY!",
-        "q1_audio": "Bé vừa qua đợt ho sốt khỏi ốm rồi mà sao bụng vẫn chướng căng, lười bú mãi không chịu ăn lại ạ?",
+        "q1_audio": "Con vừa khỏi đợt ho sốt xong mà sao bụng vẫn chướng căng, lười bú mãi không chịu ăn lại ạ?",
         "s1_comment_meta": "Mẹ chăm con sau ốm",
         "s1_comment_text": "Khỏi ốm rồi sao bé vẫn chướng bụng, biếng ăn kéo dài?",
         "s1_answers": [
@@ -578,7 +578,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "70% Miễn Dịch",
         "cover_l2": "NẰM Ở ĐƯỜNG RUỘT BÉ!",
         "cover_l3": "BỤNG KHỎE CON ÍT ỐM VẶT",
-        "q1_audio": "Tại sao bác sĩ hay bảo muốn trẻ sơ sinh tăng sức đề kháng ít ốm vặt thì phải chăm kỹ đường ruột ạ?",
+        "q1_audio": "Sao bác sĩ hay dặn muốn trẻ sơ sinh tăng đề kháng, ít ốm vặt thì phải chăm kỹ đường ruột ạ?",
         "s1_comment_meta": "Kiến thức nền tảng cho mẹ",
         "s1_comment_text": "Đường ruột liên quan gì đến sức đề kháng của trẻ nhỏ?",
         "s1_answers": [
@@ -610,7 +610,7 @@ IDEAS_P4_DAY_HOI_TIEU_HOA = [
         "cover_l1": "Phân Màu Xanh Rêu",
         "cover_l2": "HOẶC HOA CÀ HOA CẢI?",
         "cover_l3": "ĐỌC VỊ BỈM CON NGAY!",
-        "q1_audio": "Mẹ mở bỉm thấy phân bé có hạt lợn cợn hoa cà hoa cải hoặc hơi xanh rêu có phải bị đi ngoài không ạ?",
+        "q1_audio": "Mở bỉm thấy phân con lợn cợn hoa cà hoa cải hoặc hơi xanh rêu, có phải bé bị đi ngoài không ạ?",
         "s1_comment_meta": "Mẹ tập đầu đọc màu phân",
         "s1_comment_text": "Phân hoa cà hoa cải và phân xanh ở trẻ sơ sinh có sao không?",
         "s1_answers": [

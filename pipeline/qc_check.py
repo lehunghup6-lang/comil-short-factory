@@ -95,8 +95,8 @@ def run_qc(mp4_path: Path, out_sheet: Path) -> dict[str, Any]:
         issues.append(f"Wrong pix_fmt: {pix_fmt}")
     if abs(fps - 30.0) > 0.5:
         issues.append(f"Wrong FPS: {fps}")
-    if not (8.0 <= dur_s <= 12.0):
-        issues.append(f"Duration out of 10s band: {dur_s:.2f}s")
+    if not (8.0 <= dur_s <= 13.5):
+        issues.append(f"Duration out of short band (8-13.5s): {dur_s:.2f}s")
     if not (-16.8 <= lufs <= -12.0):
         issues.append(f"Loudness out of range: {lufs:.1f} LUFS")
     if peak > -0.5:

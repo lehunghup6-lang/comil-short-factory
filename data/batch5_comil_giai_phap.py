@@ -98,7 +98,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Nhỏ Comil Vào Bình Sữa",
         "cover_l2": "ĐƯỢC KHÔNG MẸ ƠI?",
         "cover_l3": "TRÁNH SỮA NÓNG HẠI MEN!",
-        "q1_audio": "Mẹ muốn nhỏ sản phẩm Comil thẳng vào bình sữa ấm cho bé uống một thể luôn có được không ạ?",
+        "q1_audio": "Các mẹ ơi, mình nhỏ thẳng Comil vào bình sữa ấm cho bé ti một thể luôn có được không ạ?",
         "s1_comment_meta": "Câu hỏi rất hay gặp về cách dùng",
         "s1_comment_text": "Nhỏ Comil vào bình sữa cho con ti luôn có sao không ạ?",
         "s1_answers": [
@@ -130,7 +130,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Tách Riêng Gói Men",
         "cover_l2": "KHI DÙNG MỚI PHA?",
         "cover_l3": "BÍ QUYẾT GIỮ MEN SỐNG!",
-        "q1_audio": "Sao hộp sản phẩm Comil lại tách riêng gói bột men bên ngoài, khi nào dùng mới đổ vào chai lắc lên ạ?",
+        "q1_audio": "Các mẹ ơi, sao hộp Comil lại tách riêng gói bột men bên ngoài, lúc dùng mới đổ vào chai lắc lên ạ?",
         "s1_comment_meta": "Mẹ mở hộp lần đầu thắc mắc",
         "s1_comment_text": "Tại sao Comil không trộn sẵn mà tách riêng gói bột men?",
         "s1_answers": [
@@ -162,7 +162,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Dùng Comil Lúc Nào?",
         "cover_l2": "TRƯỚC HAY SAU CỮ BÚ?",
         "cover_l3": "CHỌN ĐÚNG GIỜ BỤNG ÊM!",
-        "q1_audio": "Mẹ nên cho bé dùng sản phẩm Comil vào trước cữ bú hay sau khi bé bú xong thì hiệu quả hơn ạ?",
+        "q1_audio": "Chị ơi, mình nên cho bé uống Comil trước khi ăn hay ngay sau cữ bú thì bụng con êm hơn ạ?",
         "s1_comment_meta": "Mẹ hỏi giờ dùng chuẩn",
         "s1_comment_text": "Cho bé uống Comil trước khi ăn hay ngay sau cữ bú tốt hơn?",
         "s1_answers": [
@@ -194,7 +194,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Dùng Comil Mấy Ngày",
         "cover_l2": "BỤNG CON BẮT ĐẦU ÊM?",
         "cover_l3": "HIỂU ĐÚNG 2 TẦNG TÁC DỤNG",
-        "q1_audio": "Mẹ cho bé dùng sản phẩm Comil thì khoảng bao lâu bụng con mới đỡ đầy hơi và bớt ọc sữa ạ?",
+        "q1_audio": "Chị ơi, cho bé dùng Comil khoảng mấy ngày thì thấy bụng con đỡ đầy hơi và bớt ọc sữa ạ?",
         "s1_comment_meta": "Mẹ hỏi kỳ vọng thực tế",
         "s1_comment_text": "Dùng Comil mấy ngày thì thấy bé đỡ đầy bụng, bớt trớ ạ?",
         "s1_answers": [
@@ -226,7 +226,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Mở Nắp Pha Xong",
         "cover_l2": "BẢO QUẢN COMIL SAO?",
         "cover_l3": "MẸ ĐỪNG ĐỂ QUÁ HẠN MỞ!",
-        "q1_audio": "Lọ sản phẩm Comil sau khi đã đổ gói bột men vào pha rồi thì mẹ bảo quản thế nào và dùng trong mấy ngày ạ?",
+        "q1_audio": "Lọ Comil sau khi đã đổ gói bột men vào pha rồi thì mình bảo quản sao, và dùng trong mấy ngày ạ?",
         "s1_comment_meta": "Lưu ý bảo quản mẹ hay quên",
         "s1_comment_text": "Comil pha gói men xong để tủ lạnh hay nhiệt độ phòng?",
         "s1_answers": [
@@ -286,7 +286,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Bé Sinh Non, Nhẹ Cân",
         "cover_l2": "HỆ TIÊU HÓA RẤT NON",
         "cover_l3": "MẸ CHĂM SAO CHO AN TOÀN?",
-        "q1_audio": "Bé sinh non nhẹ cân hệ tiêu hóa còn rất nhạy cảm hay đầy hơi ọc sữa, mẹ có dùng được Comil không ạ?",
+        "q1_audio": "Bé sinh non nhẹ cân nên bụng nhạy cảm, hay đầy hơi ọc sữa, mình có dùng được Comil không chị ơi?",
         "s1_comment_meta": "Mẹ bé sinh non thận trọng",
         "s1_comment_text": "Trẻ sinh non hay đầy bụng nôn trớ có dùng được Comil không?",
         "s1_answers": [
@@ -318,7 +318,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Đang Dùng D3K2",
         "cover_l2": "DÙNG CHUNG COMIL ĐƯỢC?",
         "cover_l3": "MẸ SẮP LỊCH SIÊU NHÀN!",
-        "q1_audio": "Bé sơ sinh sáng nào cũng uống Vitamin D3K2 rồi, giờ dùng thêm sản phẩm Comil có bị xung đột nhau không ạ?",
+        "q1_audio": "Sáng nào bé nhà em cũng uống D3K2 rồi, giờ dùng thêm Comil trong ngày có bị xung đột không ạ?",
         "s1_comment_meta": "Câu hỏi phối hợp hằng ngày",
         "s1_comment_text": "Bé đang uống D3K2 có dùng cùng ngày với Comil được không?",
         "s1_answers": [
@@ -350,7 +350,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Bé Đã Bớt Ọc Sữa",
         "cover_l2": "NGƯNG COMIL NGAY KHÔNG?",
         "cover_l3": "MẸ ĐỪNG DỪNG ĐỘT NGỘT!",
-        "q1_audio": "Mẹ thấy dùng sản phẩm Comil mấy hôm bụng bé đã êm và bớt trớ hẳn rồi, có nên dừng ngay không ạ?",
+        "q1_audio": "Em cho bé dùng Comil mấy hôm thấy bụng êm, bớt trớ hẳn rồi, giờ có nên dừng luôn không ạ?",
         "s1_comment_meta": "Tâm lý hay bỏ dở giữa chừng",
         "s1_comment_text": "Thấy con đỡ đầy hơi sau vài ngày có nên ngưng Comil luôn?",
         "s1_answers": [
@@ -442,7 +442,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Mua Đồ Cho Bé Sơ Sinh",
         "cover_l2": "CHECK CHÍNH HÃNG SAO?",
         "cover_l3": "3 BƯỚC TRÁNH HÀNG GIẢ!",
-        "q1_audio": "Mẹ muốn tìm mua sản phẩm Comil cho bé sơ sinh dùng thì kiểm tra thế nào để chắc chắn hàng chính hãng ạ?",
+        "q1_audio": "Em muốn mua Comil cho bé sơ sinh dùng thì kiểm tra những điểm nào để chắc chắn hàng chính hãng ạ?",
         "s1_comment_meta": "Mẹ kỹ tính chọn nguồn uy tín",
         "s1_comment_text": "Cách kiểm tra sản phẩm Comil chính hãng an toàn cho bé?",
         "s1_answers": [
@@ -474,7 +474,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Đầy Hơi, Ọc Sữa",
         "cover_l2": "KHI NÀO ĐI KHÁM NGAY?",
         "cover_l3": "MẸ LƯU 5 DẤU HIỆU ĐỎ!",
-        "q1_audio": "Bé hay đầy hơi ọc sữa thì khi nào mẹ có thể tự chăm ở nhà và dấu hiệu nào bắt buộc phải đưa đi khám ngay ạ?",
+        "q1_audio": "Bé hay đầy hơi ọc sữa, lúc nào mình tự chăm ở nhà được, còn dấu hiệu nào phải đi khám ngay ạ?",
         "s1_comment_meta": "Kiến thức an toàn bắt buộc",
         "s1_comment_text": "Dấu hiệu nào của nôn trớ, đầy bụng cần đưa bé đi khám ngay?",
         "s1_answers": [
@@ -506,7 +506,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Bé Kén Mùi, Hay Nhè",
         "cover_l2": "CÓ CHỊU UỐNG KHÔNG?",
         "cover_l3": "MẸO CHO BÉ HỢP TÁC ÊM!",
-        "q1_audio": "Bé nhà mẹ cực kỳ nhạy mùi, cứ đút gì lạ vào miệng là ọe nhè ra hết, cho dùng Comil có dễ uống không ạ?",
+        "q1_audio": "Bé nhà em cực kỳ kén mùi, cứ đút gì lạ là ọe nhè ra hết, cho uống Comil có dễ hợp tác không ạ?",
         "s1_comment_meta": "Nỗi lo mẹ có bé khó tính",
         "s1_comment_text": "Bé sợ mùi siro, hay ọe khi uống thì có hợp tác với Comil?",
         "s1_answers": [
@@ -538,7 +538,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Con Hay Ọc Sữa",
         "cover_l2": "KHÔNG PHẢI LỖI CỦA MẸ!",
         "cover_l3": "MẸ ĐANG LÀM RẤT TỐT RỒI!",
-        "q1_audio": "Mỗi lần con ọc sữa là cả nhà lại thở dài làm mẹ tự trách mình chăm con vụng quá, có mẹ nào từng vậy không ạ?",
+        "q1_audio": "Mỗi lần con ọc sữa là cả nhà thở dài làm em tự trách mình vụng quá, có mẹ nào từng vậy không ạ?",
         "s1_comment_meta": "Góc đồng cảm mẹ bỉm",
         "s1_comment_text": "Con hay ọc sữa, khóc đêm khiến mẹ hay tự trách mình vụng?",
         "s1_answers": [
@@ -570,7 +570,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Rửa Bình & Ống Nhỏ Giọt",
         "cover_l2": "LỖI NHỎ GÂY ĐAU BỤNG!",
         "cover_l3": "MẸ KIỂM TRA NGAY HÔM NAY",
-        "q1_audio": "Mẹ rửa bình sữa và ống nhỏ giọt cho bé rất kỹ mỗi ngày nhưng cần tránh sai lầm nào để con không bị đau bụng ạ?",
+        "q1_audio": "Mình rửa bình sữa và ống nhỏ giọt mỗi ngày rồi, nhưng hay dính lỗi nào làm con dễ đau bụng ạ?",
         "s1_comment_meta": "Vệ sinh dụng cụ ăn của bé",
         "s1_comment_text": "Lỗi vệ sinh bình sữa, ống hút nào dễ làm bé rối loạn tiêu hóa?",
         "s1_answers": [
@@ -602,7 +602,7 @@ IDEAS_P5_COMIL_GIAI_PHAP = [
         "cover_l1": "Bé Bỗng Chê Ti Mẹ",
         "cover_l2": "HOẶC BỎ BÌNH ĐỘT NGỘT?",
         "cover_l3": "3 NGUYÊN NHÂN PHỔ BIẾN!",
-        "q1_audio": "Đang bú ngoan bỗng dưng mấy hôm nay bé quay mặt từ chối ti mẹ hoặc đẩy bình ra là vì sao ạ?",
+        "q1_audio": "Đang ăn ngoan tự nhiên mấy hôm nay bé cứ quay mặt từ chối ti, đẩy bình ra là vì sao ạ?",
         "s1_comment_meta": "Tình huống mẹ hay hoang mang",
         "s1_comment_text": "Bé đang ăn ngoan tự nhiên đình công bỏ bú, đẩy bình ra?",
         "s1_answers": [

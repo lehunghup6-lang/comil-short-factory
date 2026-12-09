@@ -130,7 +130,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Ngủ Đúng 45 Phút",
         "cover_l2": "LẠI GIẬT MÌNH KHÓC?",
         "cover_l3": "DO BỤNG CHƯA ÊM ĐẤY!",
-        "q1_audio": "Tại sao bé cứ ngủ được đúng bốn lăm phút là lại giật mình bật khóc không tự ngủ tiếp ạ?",
+        "q1_audio": "Sao bé nhà em cứ ngủ đúng bốn lăm phút là giật mình bật khóc, không tự ngủ tiếp được nhỉ?",
         "s1_comment_meta": "Mẹ hỏi về giấc ngắn",
         "s1_comment_text": "Con ngủ toàn giấc ngắn 30–45 phút rồi bật khóc là do đâu?",
         "s1_answers": [
@@ -162,7 +162,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Hơ Lá Trầu Không",
         "cover_l2": "TRỊ KHÓC DẠ ĐỀ?",
         "cover_l3": "MẸ CẨN THẬN DA BÉ!",
-        "q1_audio": "Ông bà hay bảo hơ lá trầu không đắp bụng cho bé đỡ khóc dạ đề, mẹ làm theo có an toàn không ạ?",
+        "q1_audio": "Ông bà hay bảo hơ lá trầu không đắp bụng cho con đỡ khóc dạ đề, làm vậy có an toàn không ạ?",
         "s1_comment_meta": "Mẹ hỏi mẹo dân gian",
         "s1_comment_text": "Hơ lá trầu không đắp bụng trẻ sơ sinh có nên làm không?",
         "s1_answers": [
@@ -194,7 +194,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Bế Đi Thì Nín",
         "cover_l2": "ĐẶT XUỐNG LÀ KHÓC?",
         "cover_l3": "MẸ ĐỪNG SỢ BÉN HƠI!",
-        "q1_audio": "Sao cứ bế đi lòng vòng thì con nín ngay mà vừa đặt xuống giường bé lại khóc toáng lên ạ?",
+        "q1_audio": "Sao cứ bế đi lòng vòng thì con nín ngay, mà vừa đặt xuống nệm là bé lại khóc toáng lên nhỉ?",
         "s1_comment_meta": "Mẹ mỏi rã chân hỏi",
         "s1_comment_text": "Bế đứng đi lại thì nín, đặt xuống giường lại khóc ngay?",
         "s1_answers": [
@@ -226,7 +226,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Mẹo 5S Dỗ Con",
         "cover_l2": "CƠN KHÓC DẠ ĐỀ",
         "cover_l3": "MẸ ÁP DỤNG NGAY TỐI NAY",
-        "q1_audio": "Nghe nhiều mẹ khen cách 5S dỗ bé khóc dạ đề hiệu quả lắm, thực hiện cụ thể ra sao ạ?",
+        "q1_audio": "Nghe nhiều mẹ khen cách 5S dỗ bé khóc dạ đề hiệu quả lắm, thực hiện cụ thể thế nào chị nhỉ?",
         "s1_comment_meta": "Mẹ tìm cách dỗ con",
         "s1_comment_text": "Phương pháp 5S dỗ trẻ sơ sinh khóc đêm làm thế nào ạ?",
         "s1_answers": [
@@ -258,7 +258,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Mẹ Ăn Gì Con Khóc?",
         "cover_l2": "CÀ PHÊ & ĐỒ LẠNH?",
         "cover_l3": "ĐỪNG KIÊNG CỮ QUÁ MỨC!",
-        "q1_audio": "Mẹ đang cho con bú uống chút cà phê hay ăn đồ lạnh có làm bé khó ngủ khóc đêm không ạ?",
+        "q1_audio": "Đang cho con bú mà em uống chút cà phê hay ăn đồ lạnh, có làm bé khó ngủ khóc đêm không ạ?",
         "s1_comment_meta": "Mẹ thèm đồ ăn hỏi",
         "s1_comment_text": "Mẹ ăn đồ lạnh hay uống cà phê có làm con đau bụng khóc đêm?",
         "s1_answers": [
@@ -290,7 +290,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Đang Ngủ Ngon Lành",
         "cover_l2": "BẬT KHÓC CO CHÂN?",
         "cover_l3": "DO CƠN ĐAU HƠI TRONG RUỘT!",
-        "q1_audio": "Đêm con đang ngủ say tự nhiên khóc thét lên, hai chân co rút sát bụng là bị làm sao ạ?",
+        "q1_audio": "Đêm con đang ngủ say bỗng khóc ré lên, hai chân co đạp vào bụng là bé đang bị sao thế ạ?",
         "s1_comment_meta": "Mẹ giật mình lúc 2h sáng",
         "s1_comment_text": "Đang ngủ say bỗng khóc ré, co chân đạp bụng là bị gì?",
         "s1_answers": [
@@ -322,7 +322,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Bế Rung Lắc Mạnh",
         "cover_l2": "DỖ BÉ KHÓC ĐÊM?",
         "cover_l3": "DỪNG NGAY MẸ NHÉ!",
-        "q1_audio": "Bé khóc dữ quá nên người nhà hay bế nhún nhảy đung đưa mạnh cho nín, làm vậy có hại không ạ?",
+        "q1_audio": "Con khóc dữ quá nên người nhà hay bế nhún nhảy, rung mạnh cho nín, làm vậy có nguy hiểm không ạ?",
         "s1_comment_meta": "Cảnh báo chăm bé sơ sinh",
         "s1_comment_text": "Bế rung lắc, nhún mạnh để dỗ con khóc có nguy hiểm không?",
         "s1_answers": [
@@ -354,7 +354,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Sáng Thì Bụng Mềm",
         "cover_l2": "TỐI LẠI CĂNG CỨNG?",
         "cover_l3": "HIỆU ỨNG CỘNG DỒN HƠI!",
-        "q1_audio": "Sao buổi sáng sờ bụng con rất mềm mà càng về chiều tối bụng bé lại càng căng tròn ạ?",
+        "q1_audio": "Sao buổi sáng sờ bụng con mềm êm lắm, mà càng về chiều tối bụng bé lại càng căng tròn thế ạ?",
         "s1_comment_meta": "Mẹ quan sát rất kỹ",
         "s1_comment_text": "Sáng bụng con mềm êm, chiều tối lại căng tròn gõ bộp bộp?",
         "s1_answers": [
@@ -386,7 +386,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Gắt Ngủ Hay Đầy Hơi",
         "cover_l2": "PHÂN BIỆT SAO MẸ?",
         "cover_l3": "ĐỠ DỖ NHẦM CẢ BUỔI!",
-        "q1_audio": "Chiều tối con hay khóc ngặt nghẽo, làm sao biết bé đang gắt ngủ quá cữ hay đau bụng đầy hơi ạ?",
+        "q1_audio": "Chiều tối con hay khóc ngặt nghẽo, làm sao biết bé đang gắt ngủ hay đang đầy hơi khó chịu ạ?",
         "s1_comment_meta": "Mẹ hay bị nhầm 2 kiểu này",
         "s1_comment_text": "Bé khóc chiều tối do gắt ngủ hay do đầy hơi khó chịu ạ?",
         "s1_answers": [
@@ -418,7 +418,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Ngủ Ngày Cày Đêm",
         "cover_l2": "MẸ KIỆT SỨC RỒI!",
         "cover_l3": "CHỈNH LẠI NGAY 3 BƯỚC",
-        "q1_audio": "Bé sơ sinh ban ngày ngủ li bì mà cứ nửa đêm lại thức chong mắt vặn vẹo là vì sao ạ?",
+        "q1_audio": "Sao bé sơ sinh ban ngày ngủ li bì, mà cứ nửa đêm là thức chong mắt vặn vẹo mãi thế ạ?",
         "s1_comment_meta": "Mẹ gấu trúc hỏi",
         "s1_comment_text": "Con ngủ ngày cày đêm, cứ 1–2h sáng thức vặn mình?",
         "s1_answers": [
@@ -450,7 +450,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Qua 2 Tuần Đầu",
         "cover_l2": "CON BỖNG KHÓ TÍNH?",
         "cover_l3": "MẸ ĐỪNG QUÁ HOANG MANG",
-        "q1_audio": "Tuần đầu mới sinh bé ngoan lắm mà sao sang tuần thứ hai con bỗng quấy khóc nhiều hơn ạ?",
+        "q1_audio": "Tuần đầu mới sinh con ngoan ngủ tít, mà sao sang tuần thứ hai bé bỗng khó tính quấy nhiều thế ạ?",
         "s1_comment_meta": "Mẹ mới sinh 2 tuần hỏi",
         "s1_comment_text": "Tuần đầu ngủ tít, sang tuần 2–3 con bỗng quấy nhiều hơn?",
         "s1_answers": [
@@ -482,7 +482,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Gõ Bụng Kêu Bộp Bộp",
         "cover_l2": "CON QUẤY SUỐT ĐÊM?",
         "cover_l3": "XỬ LÝ KHÍ CĂNG NGAY!",
-        "q1_audio": "Đêm sờ bụng con thấy căng tròn gõ nhẹ kêu bộp bộp như trống là bé đang bị sao ạ?",
+        "q1_audio": "Đêm sờ bụng con thấy căng tròn, gõ nhẹ kêu bộp bộp như cái trống là bé đang bị sao thế ạ?",
         "s1_comment_meta": "Dấu hiệu rõ nhất của đầy hơi",
         "s1_comment_text": "Bụng bé căng tròn gõ kêu bộp bộp kèm khóc đêm là sao?",
         "s1_answers": [
@@ -514,7 +514,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Mặc Nhộng Chũn",
         "cover_l2": "BÉ VẪN GIẬT MÌNH?",
         "cover_l3": "CHECK 3 ĐIỂM NÀY NGAY",
-        "q1_audio": "Mẹ đã mặc nhộng chũn rồi mà sao bé vẫn cứ vung tay giật mình khóc đêm mãi ạ?",
+        "q1_audio": "Em đã mặc nhộng chũn rồi mà sao bé vẫn cứ vung tay giật mình, khóc đêm suốt thế chị ơi?",
         "s1_comment_meta": "Mẹ hỏi về nhộng ngủ",
         "s1_comment_text": "Mặc nhộng chũn rồi sao con vẫn khó chịu giật mình?",
         "s1_answers": [
@@ -546,7 +546,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Khóc Đêm Kéo Dài",
         "cover_l2": "CÓ HẠI GIẤC NGỦ BÉ?",
         "cover_l3": "MẸ HỖ TRỢ SỚM CHO CON",
-        "q1_audio": "Bé cứ đầy hơi khóc dạ đề kéo dài mấy tuần liền có ảnh hưởng đến giấc ngủ và cân nặng không ạ?",
+        "q1_audio": "Bé cứ đầy hơi khóc dạ đề kéo dài mấy tuần liền, có ảnh hưởng đến giấc ngủ và cân nặng không ạ?",
         "s1_comment_meta": "Mẹ xót con ngủ ít",
         "s1_comment_text": "Khóc dạ đề kéo dài có làm bé mệt và chậm lớn không?",
         "s1_answers": [
@@ -578,7 +578,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Mẹ Thức Đêm Stress",
         "cover_l2": "CÓ MẤT SỮA KHÔNG?",
         "cover_l3": "THƯƠNG MÌNH MẸ NHÉ!",
-        "q1_audio": "Chăm con khóc đêm làm mẹ mất ngủ stress suốt, có phải vì vậy mà sữa mẹ ít dần đi không ạ?",
+        "q1_audio": "Chăm con khóc đêm làm em mất ngủ căng thẳng suốt, có phải vì vậy mà sữa cứ ít dần đi không ạ?",
         "s1_comment_meta": "Tâm sự mẹ sau sinh",
         "s1_comment_text": "Thức đêm chăm con mệt stress có làm sữa mẹ tụt nhanh?",
         "s1_answers": [
@@ -610,7 +610,7 @@ IDEAS_P2_KHOC_DA_DE = [
         "cover_l1": "Ngủ Cứ Rên Ề Ề",
         "cover_l2": "CON ĐANG BỊ SAO?",
         "cover_l3": "MẸ ĐỪNG VỘI BẾ LÊN!",
-        "q1_audio": "Đêm con vẫn nhắm mắt ngủ nhưng cứ rên è è, gồng người liên tục là có phải đang đau bụng không ạ?",
+        "q1_audio": "Đêm con vẫn nhắm mắt ngủ mà cứ rên è è, gồng người liên tục, có phải đang đau bụng không ạ?",
         "s1_comment_meta": "Mẹ hay bế nhầm lúc đêm",
         "s1_comment_text": "Bé nhắm mắt ngủ mà cứ rên è è, vặn vẹo có phải đau bụng?",
         "s1_answers": [

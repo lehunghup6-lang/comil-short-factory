@@ -94,7 +94,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Ọc Sữa Sinh Lý",
         "cover_l2": "KHÁC GÌ NÔN VỌT?",
         "cover_l3": "MẸ PHÂN BIỆT NGAY",
-        "q1_audio": "Làm sao phân biệt bé ọc sữa sinh lý bình thường với nôn vọt cần đi khám ạ?",
+        "q1_audio": "Chị ơi, làm sao biết lúc nào con chỉ ọc sữa bình thường, lúc nào là nôn vọt cần đi khám ngay ạ?",
         "s1_comment_meta": "Mẹ hỏi bác sĩ",
         "s1_comment_text": "Ọc sữa sinh lý và nôn vọt thành vòi khác nhau sao ạ?",
         "s1_answers": [
@@ -154,7 +154,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Thay Tã Sau Bú",
         "cover_l2": "LỖI DỄ GÂY TRỚ!",
         "cover_l3": "MẸ ĐỔI THỨ TỰ NGAY",
-        "q1_audio": "Tại sao cứ vừa bú xong đặt xuống thay bỉm là bé lại ọc sữa ngay ạ?",
+        "q1_audio": "Sao cứ vừa ti xong, em đặt con xuống thay bỉm là bé lại ọc sữa ra ngay thế ạ?",
         "s1_comment_meta": "Bình luận mẹ bỉm",
         "s1_comment_text": "Cứ bú xong thay tã là con ọc luôn, do đâu vậy mẹ?",
         "s1_answers": [
@@ -186,7 +186,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Bế Tay Thì Ngoan",
         "cover_l2": "ĐẶT XUỐNG LÀ TRỚ?",
         "cover_l3": "DO BỌT KHÍ ĐẤY MẸ!",
-        "q1_audio": "Tại sao bế trên tay con ngủ rất ngon mà cứ đặt nằm xuống là bé ọc sữa ạ?",
+        "q1_audio": "Sao bế đứng trên tay thì con ngủ êm ru, mà vừa đặt nằm xuống giường là bé ọc sữa ngay ạ?",
         "s1_comment_meta": "Nỗi khổ mẹ bỉm",
         "s1_comment_text": "Bế đứng êm ru, vừa đặt xuống giường là con ọc ngay?",
         "s1_answers": [
@@ -218,7 +218,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Bé Tập Lẫy",
         "cover_l2": "CỨ LẬT LÀ ỌC SỮA?",
         "cover_l3": "CHÚ Ý GIỜ TẬP MẸ NHÉ",
-        "q1_audio": "Bé ba tháng thích tập lẫy nhưng sao cứ lật úp xuống là con lại bị ọc sữa ạ?",
+        "q1_audio": "Bé nhà em ba tháng thích tập lẫy lắm, nhưng sao cứ lật úp xuống là con lại bị ọc sữa ạ?",
         "s1_comment_meta": "Mẹ bé 3 tháng hỏi",
         "s1_comment_text": "Bé thích tập lẫy nhưng cứ nằm sấp là hay ọc sữa?",
         "s1_answers": [
@@ -250,7 +250,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Đổi 3 Loại Sữa",
         "cover_l2": "CON VẪN ỌC SỮA?",
         "cover_l3": "ĐỪNG ĐỔI VỘI MẸ ƠI!",
-        "q1_audio": "Mẹ đổi đến ba loại sữa mát rồi mà sao bé vẫn cứ đầy hơi và ọc sữa ạ?",
+        "q1_audio": "Chị ơi, em đổi đến ba loại sữa mát rồi mà sao bé vẫn cứ đầy hơi với ọc sữa suốt ạ?",
         "s1_comment_meta": "Mẹ bỉm bất lực",
         "s1_comment_text": "Đổi mấy loại sữa đắt tiền mà con vẫn trớ mãi?",
         "s1_answers": [
@@ -282,7 +282,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Bé Trớ Ra Mũi",
         "cover_l2": "XỬ TRÍ SAO NGAY?",
         "cover_l3": "MẸ LƯU 3 BƯỚC CHUẨN",
-        "q1_audio": "Bé trớ sữa trào cả lên mũi làm mẹ hoảng quá, lúc đó phải xử trí thế nào ạ?",
+        "q1_audio": "Con trớ sữa trào cả lên mũi làm em hoảng quá, lúc đó mình phải xử trí sao cho an toàn ạ?",
         "s1_comment_meta": "Tình huống khẩn của mẹ",
         "s1_comment_text": "Con ọc sữa trào cả ra mũi, mẹ xử trí ngay sao cho đúng?",
         "s1_answers": [
@@ -314,7 +314,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Sữa Mẹ Vắt Bình",
         "cover_l2": "SAO DỄ ỌC HƠN?",
         "cover_l3": "MẸ HÚT SỮA LƯU Ý!",
-        "q1_audio": "Cùng là sữa mẹ mà sao vắt ra bình cho bú bé lại hay đầy hơi ọc sữa hơn ạ?",
+        "q1_audio": "Cùng là sữa mẹ mà sao vắt ra bình cho con ti, bé lại hay đầy hơi ọc sữa hơn ti trực tiếp ạ?",
         "s1_comment_meta": "Mẹ kích sữa hỏi",
         "s1_comment_text": "Vắt sữa mẹ ra bình cho ti sao con hay đầy hơi hơn ti mẹ?",
         "s1_answers": [
@@ -346,7 +346,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Quấn Chũn Chặt",
         "cover_l2": "NGANG BỤNG SAU BÚ",
         "cover_l3": "DỄ ÉP DẠ DÀY TRỚ!",
-        "q1_audio": "Mẹ quấn chũn cho con đỡ giật mình nhưng sao vừa quấn xong bé lại hay ọc sữa ạ?",
+        "q1_audio": "Em quấn chũn cho con ngủ đỡ giật mình, nhưng sao cứ quấn xong đặt xuống là bé lại hay trớ sữa ạ?",
         "s1_comment_meta": "Mẹ hỏi về quấn chũn",
         "s1_comment_text": "Quấn chũn ngủ ngon hơn nhưng sao hay làm con trớ sữa?",
         "s1_answers": [
@@ -378,7 +378,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Ban Ngày Thì Êm",
         "cover_l2": "CỮ ĐÊM LẠI ỌC SỮA?",
         "cover_l3": "3 LÝ DO MẸ BỎ QUA",
-        "q1_audio": "Tại sao ban ngày bé bú rất êm mà cứ đến cữ bú đêm là lại hay bị ọc sữa ạ?",
+        "q1_audio": "Sao ban ngày bé ti ngoan không sao, mà cứ đến mấy cữ bú đêm là con lại hay ọc sữa thế ạ?",
         "s1_comment_meta": "Mẹ thức đêm hỏi",
         "s1_comment_text": "Ban ngày không sao, cứ cữ bú đêm là con lại ọc sữa?",
         "s1_answers": [
@@ -410,7 +410,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Cho Bé Bú Nằm",
         "cover_l2": "CÓ DỄ TRỚ & SẶC TAI?",
         "cover_l3": "SỰ THẬT MẸ CẦN BIẾT",
-        "q1_audio": "Đêm mệt quá mẹ hay cho con bú nằm, làm vậy có dễ gây ọc sữa và ảnh hưởng vùng tai của bé không ạ?",
+        "q1_audio": "Đêm mệt quá em hay cho con bú nằm, làm vậy có dễ bị ọc sữa hay ảnh hưởng vùng tai bé không ạ?",
         "s1_comment_meta": "Mẹ hỏi thật lòng",
         "s1_comment_text": "Đêm cho con bú nằm có dễ bị trớ và ảnh hưởng vùng tai không?",
         "s1_answers": [
@@ -442,7 +442,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Đang Bú Ngon Lành",
         "cover_l2": "BỖNG NHẢ TI KHÓC THÉT?",
         "cover_l3": "BỤNG CON ĐANG TỨC HƠI!",
-        "q1_audio": "Tại sao bé đang rất đói, vừa mút sữa vài phút đã nhả ti ưỡn lưng khóc thét ạ?",
+        "q1_audio": "Sao bé đang đói lắm, vừa mút sữa được vài phút lại nhả ti, ưỡn lưng khóc thét lên thế ạ?",
         "s1_comment_meta": "Mẹ lo con chê sữa",
         "s1_comment_text": "Đang đói mút vội vài phút lại đẩy bình, ưỡn lưng khóc?",
         "s1_answers": [
@@ -474,7 +474,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Bé Vừa Ọc Sữa",
         "cover_l2": "CHO BÚ BÙ NGAY KHÔNG?",
         "cover_l3": "ĐỪNG VỘI MẸ ƠI!",
-        "q1_audio": "Bé vừa ọc hết cữ sữa ra ngoài, mẹ thấy xót có nên cho con bú bù ngay không ạ?",
+        "q1_audio": "Con vừa ọc hết cữ sữa ra ngoài, nhìn xót quá em có nên cho bé bú bù lại ngay không ạ?",
         "s1_comment_meta": "Mẹ xót con đói",
         "s1_comment_text": "Con vừa ọc hết sữa, cho bú bù ngay có được không ạ?",
         "s1_answers": [
@@ -506,7 +506,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Cứ Ọ Ẹ Là Cho Ti",
         "cover_l2": "BÚ VẶT DỄ ỌC SỮA!",
         "cover_l3": "DẠ DÀY KHÔNG KỊP RỖNG",
-        "q1_audio": "Thấy con ọ ẹ là mẹ đưa ti dỗ cả ngày, thói quen bú vặt có làm bé dễ trớ không ạ?",
+        "q1_audio": "Cứ thấy bé ọ ẹ là em lại đưa ti dỗ cả ngày, thói quen bú vặt có làm con dễ trớ không ạ?",
         "s1_comment_meta": "Thói quen nhiều mẹ gặp",
         "s1_comment_text": "Cứ thấy bé ọ ẹ là cho ti vặt có làm con hay ọc sữa?",
         "s1_answers": [
@@ -538,7 +538,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Pha Sữa Đậm Đặc",
         "cover_l2": "CON CÓ MAU LỚN?",
         "cover_l3": "COI CHỪNG ĐẦY BỤNG TRỚ!",
-        "q1_audio": "Mẹ pha sữa công thức đậm hơn hướng dẫn một chút để con nhanh tăng cân có được không ạ?",
+        "q1_audio": "Mình pha sữa công thức đậm hơn hướng dẫn chút xíu để con nhanh tăng cân hơn có được không ạ?",
         "s1_comment_meta": "Mẹ hỏi cách pha sữa",
         "s1_comment_text": "Pha sữa đặc thêm nửa muỗng để con mau lớn được không?",
         "s1_answers": [
@@ -570,7 +570,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Nôn Trớ Sinh Lý",
         "cover_l2": "MẤY THÁNG THÌ HẾT?",
         "cover_l3": "MỐC THỜI GIAN MẸ CẦN BIẾT",
-        "q1_audio": "Bé hay ọc sữa sinh lý thì thường đến mấy tháng tuổi bụng con mới ổn định hơn ạ?",
+        "q1_audio": "Bé hay ọc sữa sinh lý thì thường tầm mấy tháng tuổi bụng con mới cứng cáp, ổn định hơn ạ?",
         "s1_comment_meta": "Mẹ hỏi cột mốc của bé",
         "s1_comment_text": "Nôn trớ sinh lý ở trẻ sơ sinh mấy tháng thì đỡ dần ạ?",
         "s1_answers": [
@@ -602,7 +602,7 @@ IDEAS_P1_NON_TRO = [
         "cover_l1": "Sữa Mẹ Trữ Đông",
         "cover_l2": "LẮC TAN VÁNG BÉO?",
         "cover_l3": "COI CHỪNG ĐẦY BỌT KHÍ!",
-        "q1_audio": "Sữa mẹ trữ đông rã ra hay nổi váng béo, mẹ lắc mạnh cho tan có làm bé đầy hơi không ạ?",
+        "q1_audio": "Sữa mẹ trữ đông rã ra hay tách váng béo, mình lắc mạnh cho tan có làm bé đầy hơi không ạ?",
         "s1_comment_meta": "Mẹ đi làm trữ sữa hỏi",
         "s1_comment_text": "Lắc mạnh bình sữa mẹ rã đông cho tan béo có gây đầy hơi?",
         "s1_answers": [
