@@ -1308,30 +1308,30 @@
     "pillar": "non_tro",
     "include_comil": false,
     "surface_id": 0,
-    "cover_l1": "Ọc Sữa Sinh Lý",
-    "cover_l2": "KHÁC GÌ NÔN VỌT?",
-    "cover_l3": "MẸ PHÂN BIỆT NGAY",
-    "q1_audio": "Chị ơi, làm sao biết lúc nào con chỉ ọc sữa bình thường, lúc nào là nôn vọt cần đi khám ngay ạ?",
+    "cover_l1": "Bé Bị Nôn Vọt",
+    "cover_l2": "KHI NÀO CẦN KHÁM?",
+    "cover_l3": "MẸ ĐỪNG QUÁ HOẢNG!",
+    "q1_audio": "Chị ơi, thỉnh thoảng con nôn vọt một lần có sao không, hay mức nào mới cần đi khám bác sĩ ạ?",
     "s1_comment_meta": "Mẹ hỏi bác sĩ",
-    "s1_comment_text": "Ọc sữa sinh lý và nôn vọt thành vòi khác nhau sao ạ?",
+    "s1_comment_text": "Thỉnh thoảng con nôn vọt 1 lần có cần đi khám ngay không ạ?",
     "s1_answers": [
       [
-        "Trớ nhẹ là sữa ",
-        "chảy khóe miệng",
-        ", bé vẫn tươi",
+        "Thỉnh thoảng nôn vọt, ",
+        "bé vẫn tươi tỉnh",
+        " là bình thường",
         "mint"
       ],
       [
-        "Nôn vọt là sữa ",
-        "bắn thành vòi xa",
-        ", bé mệt",
-        "pink"
+        "Mẹ giảm cữ no, ",
+        "xử lý khí tích trong bụng",
+        "",
+        "cyan"
       ],
       [
-        "Mẹ nghiêng đầu bé và ",
-        "đưa đi khám ngay",
+        "Nôn vọt liên tục kèm mệt mới ",
+        "cần đi khám nhi",
         "",
-        "amber"
+        "pink"
       ]
     ],
     "s2_comment_meta": "Mẹ cần nhớ gì?",
@@ -1350,28 +1350,28 @@
         "amber"
       ],
       [
-        "3. Đưa bé ",
-        "đi khám nhi ngay",
-        " nếu nôn vọt liên tục",
+        "3. Đưa khám nhi khi ",
+        "nôn vọt liên tục, mệt lả",
+        "",
         "pink"
       ]
     ],
     "s1_photo_prompt": "Candid 35mm cool bright daylight photograph of an attentive young Vietnamese mother holding her newborn baby upright beside a bright modern white apartment balcony with airy blue-white curtains, uncluttered white wall in upper 40 percent of frame",
     "s2_photo_prompt": "Candid 35mm daylight photograph of a caring Vietnamese mother checking her calm baby's cheek gently while baby lies safely on side on a clean cotton bed, soft warm sunlight, clean neutral wall in upper 38 percent of frame, natural film texture",
     "title_hashtag": "Phân biệt ọc sữa sinh lý và nôn vọt thành vòi ở bé #nontro #ocsua #mevabe #shorts",
-    "fb_reels_caption": "PHÂN BIỆT ỌC SỮA SINH LÝ VÀ NÔN VỌT CẦN ĐI KHÁM NGAY! 👶💡\n\n💬 Thấy con trớ sữa là mẹ nào cũng xót, nhưng không phải lần trớ nào cũng giống nhau và mẹ cần nhận diện đúng để xử trí bình tĩnh.\n\n✨ Trớ sinh lý thường chảy nhẹ qua khóe miệng lượng ít, bé vẫn cười chơi và tăng cân bình thường. Ngược lại, nôn vọt bắn thành vòi mạnh liên tục kèm mệt mỏi hoặc ít tã ướt là dấu hiệu cần thăm khám.\n\n🌿 Khi bé nôn, mẹ nhớ nghiêng đầu bé sang một bên để thông thoáng đường thở và đưa con gặp bác sĩ nhi khoa sớm nếu tình trạng nôn vọt lặp lại nhé.\n\n#nontro #ocsua #nonvot #chamsocbesosinh #mevabe #reels",
+    "fb_reels_caption": "BÉ THỈNH THOẢNG NÔN VỌT CÓ SAO KHÔNG? KHI NÀO MỚI CẦN ĐI KHÁM? 👶💡\n\n💬 Nhiều mẹ thấy con trớ mạnh thành vòi 1 lần là hoảng hốt, nhưng thực tế không phải cứ nôn vọt là bất thường đâu mẹ nhé.\n\n✨ Nếu thỉnh thoảng bé nôn vọt 1 lần do bú quá no, ho mạnh hoặc nuốt nhiều hơi, sau đó con vẫn tươi tỉnh, bú ngủ bình thường thì mẹ cứ bình tĩnh chăm tại nhà, chia nhỏ cữ bú và chú ý xử lý phần khí tích trong bụng cho con.\n\n🌿 Chỉ khi bé nôn vọt liên tục nhiều cữ kèm mệt mỏi, lờ đờ, bú kém hoặc ít tã ướt, mẹ nhớ nghiêng đầu bé sang một bên tránh sặc và đưa con đi khám bác sĩ nhi ngay nhé.\n\n#nontro #ocsua #nonvot #chamsocbesosinh #mevabe #reels",
     "rich_answers": [
       {
-        "tag": "Cách phân biệt:",
-        "text": "Ọc sữa sinh lý chỉ chảy nhẹ khóe miệng lượng ít, bé vẫn tươi tỉnh bú khỏe; còn nôn vọt bắn mạnh thành vòi xa và bé mệt lả.",
-        "hi": "bắn mạnh thành vòi xa",
-        "color": "pink"
+        "tag": "Khi nào bình thường:",
+        "text": "Thỉnh thoảng con nôn vọt 1 lần do no căng hoặc đầy hơi, nhưng vẫn tươi tỉnh bú ngoan thì bình thường; mẹ chú ý xử lý khí tích nhé.",
+        "hi": "vẫn tươi tỉnh bú ngoan thì bình thường",
+        "color": "mint"
       },
       {
-        "tag": "Cách xử lý:",
-        "text": "Khi bé trớ, mẹ nghiêng đầu sang một bên tránh sặc, theo dõi tã ướt và đưa con đi khám bác sĩ nhi ngay nếu thấy nôn vọt liên tục.",
-        "hi": "đi khám bác sĩ nhi ngay",
-        "color": "amber"
+        "tag": "Khi nào cần khám:",
+        "text": "Chỉ khi bé nôn vọt liên tục nhiều cữ kèm mệt mỏi, bú kém hoặc ít tã ướt, mẹ nhớ nghiêng đầu bé tránh sặc và đưa đi khám bác sĩ nhi ngay.",
+        "hi": "nôn vọt liên tục nhiều cữ kèm mệt mỏi",
+        "color": "pink"
       }
     ],
     "id": "CS-021",
