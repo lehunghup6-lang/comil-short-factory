@@ -259,10 +259,23 @@
       "sheet_row": 21,
       "title_hashtag": "Dùng Comil chung đợt kháng sinh có cần canh cách 2 tiếng? #khangsinh #menvisinh #comil #shorts",
       "produced_at_vn": "2026-12-04 14:03:47 GMT+7"
+    },
+    "CS-021": {
+      "slug": "phan-biet-oc-sua-sinh-ly-va-non-voi-rong",
+      "pillar": "non_tro",
+      "include_comil": false,
+      "duration_s": 11.63,
+      "size_mb": 8.98,
+      "lufs": -15.2,
+      "drive_file_id": "1NPc65E2k0NY8TIf0E6wfqhx17BRByMFh",
+      "drive_view_link": "https://drive.google.com/file/d/1NPc65E2k0NY8TIf0E6wfqhx17BRByMFh/view?usp=drivesdk",
+      "sheet_row": 22,
+      "title_hashtag": "Phân biệt ọc sữa sinh lý và nôn vọt thành vòi ở bé #nontro #ocsua #mevabe #shorts",
+      "produced_at_vn": "2026-12-09 16:43:38 GMT+7"
     }
   },
-  "total_produced": 20,
-  "last_run_vn": "2026-12-04 14:03:47 GMT+7",
+  "total_produced": 21,
+  "last_run_vn": "2026-12-09 16:43:38 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -298,12 +311,14 @@
     "pexels:4964287",
     "ai:vn_flatlay_essentials.jpg",
     "pexels:20430354",
-    "vn:scene_macro_baby_feet.jpg"
+    "vn:scene_macro_baby_feet.jpg",
+    "pexels:5693404",
+    "pexels:3875114"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "warm_daylight",
-    "cool_white"
+    "gray_modern",
+    "sage_linen"
   ],
   "last_shot_types": [
     "portrait_lower",
