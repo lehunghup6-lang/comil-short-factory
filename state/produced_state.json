@@ -272,10 +272,36 @@
       "sheet_row": 22,
       "title_hashtag": "Phân biệt ọc sữa sinh lý và nôn vọt thành vòi ở bé #nontro #ocsua #mevabe #shorts",
       "produced_at_vn": "2026-12-09 16:53:32 GMT+7"
+    },
+    "CS-022": {
+      "slug": "comil-la-gi-bo-doi-simethicone-va-men-s-boulardii",
+      "pillar": "comil_giai_phap",
+      "include_comil": true,
+      "duration_s": 12.18,
+      "size_mb": 11.05,
+      "lufs": -15.8,
+      "drive_file_id": "10sAuWBteOXmJiwsOzn9Hb0p6xWjIqabM",
+      "drive_view_link": "https://drive.google.com/file/d/10sAuWBteOXmJiwsOzn9Hb0p6xWjIqabM/view?usp=drivesdk",
+      "sheet_row": 23,
+      "title_hashtag": "Comil là gì? Bộ đôi Simethicone và S. boulardii cho bé #comil #nontro #dayhoi #shorts",
+      "produced_at_vn": "2026-12-09 21:37:13 GMT+7"
+    },
+    "CS-023": {
+      "slug": "vo-o-giua-cu-hay-cuoi-cu-bu-tot-hon",
+      "pillar": "vo_o_hoi",
+      "include_comil": false,
+      "duration_s": 11.52,
+      "size_mb": 10.11,
+      "lufs": -15.2,
+      "drive_file_id": "1yp3SuymivycJ1E15KMTDQeXLJ_vi_nd4",
+      "drive_view_link": "https://drive.google.com/file/d/1yp3SuymivycJ1E15KMTDQeXLJ_vi_nd4/view?usp=drivesdk",
+      "sheet_row": 24,
+      "title_hashtag": "Nên vỗ ợ hơi giữa cữ hay đợi bé bú xong hết mới vỗ? #voohoi #ocsua #mevabe #shorts #comil",
+      "produced_at_vn": "2026-12-09 21:37:54 GMT+7"
     }
   },
-  "total_produced": 21,
-  "last_run_vn": "2026-12-09 16:53:32 GMT+7",
+  "total_produced": 23,
+  "last_run_vn": "2026-12-09 21:37:54 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -315,15 +341,18 @@
     "pexels:5693404",
     "pexels:3875114",
     "ai:vn_baby_kicking_legs.jpg",
-    "pexels:31178580"
+    "pexels:31178580",
+    "pexels:36027412",
+    "vn:scene_mom_white_kitchen.jpg",
+    "pexels:16579294"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "warm_daylight",
-    "cool_white"
+    "cool_white",
+    "warm_daylight"
   ],
   "last_shot_types": [
-    "macro_detail",
-    "overhead_flatlay"
+    "portrait_lower",
+    "macro_detail"
   ]
 }
