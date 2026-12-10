@@ -363,10 +363,36 @@
       "sheet_row": 29,
       "title_hashtag": "Có nên nhỏ Comil vào bình sữa không? Lưu ý giữ trọn men sống! #cachdungcomil #comil #mevabe #shorts",
       "produced_at_vn": "2026-12-10 10:15:05 GMT+7"
+    },
+    "CS-029": {
+      "slug": "ho-la-trau-khong-chua-khoc-da-de-co-nen-khong",
+      "pillar": "khoc_da_de",
+      "include_comil": false,
+      "duration_s": 11.5,
+      "size_mb": 10.11,
+      "lufs": -15.4,
+      "drive_file_id": "1y8Nf-ATYOvTxrV6uvbrYk-4jHYnt7Sju",
+      "drive_view_link": "https://drive.google.com/file/d/1y8Nf-ATYOvTxrV6uvbrYk-4jHYnt7Sju/view?usp=drivesdk",
+      "sheet_row": 30,
+      "title_hashtag": "Hơ lá trầu không đắp bụng cho bé đỡ khóc dạ đề: có an toàn? #khocdade #meodangian #mevabe #shorts",
+      "produced_at_vn": "2026-12-10 22:01:37 GMT+7"
+    },
+    "CS-030": {
+      "slug": "tre-so-sinh-tu-0-thang-tuoi-dung-comil-co-an-toan-khong",
+      "pillar": "comil_giai_phap",
+      "include_comil": true,
+      "duration_s": 11.97,
+      "size_mb": 10.57,
+      "lufs": -15.8,
+      "drive_file_id": "1Ivm4DdJTS5xO8Rvlh51R2KaTkHRxakKO",
+      "drive_view_link": "https://drive.google.com/file/d/1Ivm4DdJTS5xO8Rvlh51R2KaTkHRxakKO/view?usp=drivesdk",
+      "sheet_row": 31,
+      "title_hashtag": "Trẻ sơ sinh từ 0 tháng tuổi dùng Comil có an toàn không? #comil #tresosinh #ocsua #shorts",
+      "produced_at_vn": "2026-12-10 22:02:05 GMT+7"
     }
   },
-  "total_produced": 28,
-  "last_run_vn": "2026-12-10 10:26:02 GMT+7",
+  "total_produced": 30,
+  "last_run_vn": "2026-12-10 22:02:05 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -425,15 +451,18 @@
     "pexels:32890761",
     "pexels:7678124",
     "pexels:40323735",
-    "pexels:34315491"
+    "pexels:34315491",
+    "pexels:32890751",
+    "pexels:29945207",
+    "pexels:7282933"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "warm_daylight",
-    "green_outdoor"
+    "cool_white",
+    "cool_white"
   ],
   "last_shot_types": [
-    "overhead_flatlay",
-    "outdoor_candid"
+    "portrait_lower",
+    "over_shoulder"
   ]
 }
