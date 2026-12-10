@@ -311,10 +311,23 @@
       "sheet_row": 25,
       "title_hashtag": "Vỗ ợ hơi rất kỹ mà bụng bé vẫn ọc ạch: vì sao vậy mẹ? #voohoi #dayhoi #comil #shorts",
       "produced_at_vn": "2026-12-09 22:49:31 GMT+7"
+    },
+    "CS-025": {
+      "slug": "bung-soi-ung-uc-xi-hoi-to-mui-chua-khi-dang-bu",
+      "pillar": "day_hoi_tieu_hoa",
+      "include_comil": false,
+      "duration_s": 11.53,
+      "size_mb": 9.1,
+      "lufs": -15.4,
+      "drive_file_id": "1DOjTPRO1CLGeGFKL61lTUvTItYZQqGKw",
+      "drive_view_link": "https://drive.google.com/file/d/1DOjTPRO1CLGeGFKL61lTUvTItYZQqGKw/view?usp=drivesdk",
+      "sheet_row": 26,
+      "title_hashtag": "Bụng bé sôi ùng ục khi bú kèm xì hơi chua: vì sao vậy mẹ? #soibung #dayhoi #mevabe #shorts #comil",
+      "produced_at_vn": "2026-12-10 08:48:45 GMT+7"
     }
   },
-  "total_produced": 24,
-  "last_run_vn": "2026-12-09 22:49:31 GMT+7",
+  "total_produced": 25,
+  "last_run_vn": "2026-12-10 08:48:45 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -358,15 +371,17 @@
     "pexels:36027412",
     "vn:scene_mom_white_kitchen.jpg",
     "pexels:16579294",
-    "pexels:39931501"
+    "pexels:39931501",
+    "pexels:5889986",
+    "pexels:36778161"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "warm_daylight",
-    "soft_pink"
+    "pastel_mint",
+    "gray_modern"
   ],
   "last_shot_types": [
     "macro_detail",
-    "macro_detail"
+    "portrait_lower"
   ]
 }
