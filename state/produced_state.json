@@ -337,10 +337,23 @@
       "sheet_row": 27,
       "title_hashtag": "Bé hay ọc sữa, đầy hơi: 5 dấu hiệu cần đưa đi khám bác sĩ ngay #ocsua #dauhieudo #mevabe #shorts",
       "produced_at_vn": "2026-12-10 08:54:39 GMT+7"
+    },
+    "CS-027": {
+      "slug": "thay-bim-ngay-sau-bu-ep-da-day-tro-sua",
+      "pillar": "non_tro",
+      "include_comil": false,
+      "duration_s": 10.3,
+      "size_mb": 7.81,
+      "lufs": -15.7,
+      "drive_file_id": "1lxPmbIlNvIAQ2WoiZPvp1RK0gGSvdRZk",
+      "drive_view_link": "https://drive.google.com/file/d/1lxPmbIlNvIAQ2WoiZPvp1RK0gGSvdRZk/view?usp=drivesdk",
+      "sheet_row": 28,
+      "title_hashtag": "Vì sao thay bỉm ngay sau khi bú khiến bé hay ọc sữa? #ocsua #thaybim #mevabe #shorts #comil",
+      "produced_at_vn": "2026-12-10 09:02:10 GMT+7"
     }
   },
-  "total_produced": 26,
-  "last_run_vn": "2026-12-10 08:54:39 GMT+7",
+  "total_produced": 27,
+  "last_run_vn": "2026-12-10 09:02:10 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -388,15 +401,17 @@
     "pexels:5889986",
     "pexels:36778161",
     "pexels:4964274",
-    "pexels:32435405"
+    "pexels:32435405",
+    "pexels:26860747",
+    "pexels:36746428"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "sage_linen",
-    "cool_white"
+    "gray_modern",
+    "warm_daylight"
   ],
   "last_shot_types": [
-    "wide_room",
-    "macro_detail"
+    "macro_detail",
+    "portrait_lower"
   ]
 }
