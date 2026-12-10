@@ -159,6 +159,7 @@ def _normalize_verdict(raw: dict[str, Any]) -> dict[str, Any]:
     """Enforce deterministic Python gate on top of Gemini Vision's 8-criteria scorecard."""
     zero_men = bool(raw.get("zero_men", False))
     asian_or_no_face = bool(raw.get("asian_or_no_face", False))
+    fully_clothed = bool(raw.get("fully_clothed_child_safety", False))
     anatomy_ok = bool(raw.get("anatomy_realism", False))
     clean_props = bool(raw.get("clean_props", False))
 
@@ -174,6 +175,8 @@ def _normalize_verdict(raw: dict[str, Any]) -> dict[str, Any]:
         hard_fails.append("has_man_or_dad")
     if not asian_or_no_face:
         hard_fails.append("non_asian_face")
+    if not fully_clothed:
+        hard_fails.append("bare_skin_child_safety")
     if not anatomy_ok:
         hard_fails.append("bad_anatomy_or_plastic_ai")
     if not clean_props:
@@ -227,9 +230,10 @@ def judge_single_photo(im: Image.Image, expected_topic: str = "", is_ai_generate
         f"Note the red horizontal line at Y=36%: our white TikTok question sticker sits ABOVE this line.\n\n"
         f"Evaluate ALL strict gates & criteria honestly:\n"
         f"1. `zero_men` (bool): true ONLY if ZERO men, fathers, husbands, beards, or male arms appear.\n"
-        f"2. `asian_or_no_face` (bool): STRICT! true ONLY IF: (a) ALL visible people/mothers/babies are clearly East or Southeast Asian (Vietnamese, Chinese, Japanese, Korean — dark/black hair, Asian facial features), OR (b) NO identifiable face is shown (close-up baby feet, tiny baby hands, milk bottle, nursery crib, folded baby clothes, swaddled body/back-of-head). Set FALSE immediately if ANY Caucasian/White/European/Western/blonde/blue-eyed/Hispanic/African/South-Asian/Middle-Eastern face is visible!\n"
-        f"3. `anatomy_realism` (bool): true ONLY if faces, eyes, hands/fingers, baby proportions look 100% real & natural (ZERO deformed hands, ZERO plastic AI look).\n"
-        f"4. `clean_props` (bool): true ONLY if ZERO readable text/words/newspapers/watermarks/logos, ZERO competitor formula tins, ZERO sunglasses, ZERO Christmas/holiday/hospital tubes, ZERO visible tattoos.\n"
+        f"2. `asian_or_no_face` (bool): STRICT! true ONLY IF: (a) ALL visible people/mothers/babies are clearly East or Southeast Asian (Vietnamese, Chinese, Japanese, Korean — dark/black hair, Asian facial features), OR (b) NO identifiable face is shown (clothed baby hands, baby socks/booties, milk bottle, nursery crib, folded baby clothes, plush toys). Set FALSE immediately if ANY Caucasian/White/European/Western/blonde/blue-eyed/Hispanic/African/South-Asian/Middle-Eastern face is visible!\n"
+        f"3. `fully_clothed_child_safety` (bool): ZERO-TOLERANCE YOUTUBE CHILD-SAFETY GATE! Set FALSE immediately if ANY baby/child has bare feet, bare toes, bare soles, bare legs/thighs, diaper-only, shirtless torso, bare chest/belly/shoulders/back, bathing/tub, or towel-only skin exposure! true ONLY if every baby/child is 100% FULLY CLOTHED (long sleeves/pants/sweater/knitwear/dress/swaddled up to neck with socks or covered feet) OR image shows only safe non-skin props (crib, plush toys, milk bottle, knitted booties/socks, clothed hand).\n"
+        f"4. `anatomy_realism` (bool): true ONLY if faces, eyes, hands/fingers, baby proportions look 100% real & natural (ZERO deformed hands, ZERO plastic AI look).\n"
+        f"5. `clean_props` (bool): true ONLY if ZERO readable text/words/newspapers/watermarks/logos, ZERO competitor formula tins, ZERO sunglasses, ZERO Christmas/holiday/hospital tubes, ZERO visible tattoos.\n"
         f"5. `top_safe_zone_score` (0..20) & `top_clean` (bool): 17-20 & top_clean=true ONLY if NO mother/baby eyes or main face sit above the red 36% line (open airy wall/sky/sheets/bokeh above line).\n"
         f"6. `vn_cultural_fit_score` (0..20): 17-20 for East/SE Asian mom/baby or universal baby feet/hands/bottle/crib/nursery; <=10 if Western/non-Asian appearance or rural headscarf.\n"
         f"7. `composition_diversity_score` (0..20): 16-20 for fresh, editorial, intentional camera angle & framing.\n"
@@ -279,19 +283,20 @@ def judge_photo_batch(
         f"Each tile has a red horizontal guide line at Y=36% (our white Q&A sticker sits ABOVE that red line).\n\n"
         f"For EACH photo #1..#{n}, evaluate ALL strict gates & criteria honestly:\n"
         f"1. `zero_men` (bool): true ONLY if ZERO men/fathers/husbands/beards visible.\n"
-        f"2. `asian_or_no_face` (bool): ULTRA-STRICT! true ONLY IF: (a) ALL visible mothers/babies/faces are clearly East or Southeast Asian (Vietnamese, Chinese, Japanese, Korean — straight dark hair, East/SE Asian facial features), OR (b) NO identifiable face appears (pure close-up of baby feet/toes, tiny baby hands/fingers, milk bottle, nursery crib, folded baby clothes, swaddled body/back-of-head). Set FALSE immediately if ANY Caucasian/White/Western/European/blonde/brown-haired Western/African/Indian/Middle-Eastern face is visible! When in doubt on ethnicity of a visible face, set FALSE!\n"
-        f"3. `anatomy_realism` (bool): true ONLY if hands/fingers/faces/baby proportions look 100% realistic.\n"
-        f"4. `clean_props` (bool): true ONLY if ZERO text/newspapers/watermarks/competitor milk tins/tattoos/sunglasses/holiday/hospital clutter.\n"
-        f"5. `top_safe_zone_score` (0..20) & `top_clean` (bool): true & >=16 ONLY if NO face/eyes sit above the red 36% line.\n"
-        f"6. `vn_cultural_fit_score` (0..20): >=17 for East/SE Asian mom/baby or universal baby feet/hands/bottle/crib/nursery; <=10 if Western/non-Asian look.\n"
-        f"7. `composition_diversity_score` (0..20): >=16 for clean editorial framing & distinct camera angle.\n"
-        f"8. `lighting_sharpness_score` (0..20): >=16 for sharp, well-lit, natural color (reject dark/blurry/B&W).\n"
-        f"9. `emotional_warmth_score` (0..20): >=16 for tender, clean, trustworthy Mother & Baby feeling.\n\n"
+        f"2. `asian_or_no_face` (bool): ULTRA-STRICT! true ONLY IF: (a) ALL visible mothers/babies/faces are clearly East or Southeast Asian (Vietnamese, Chinese, Japanese, Korean — straight dark hair, East/SE Asian facial features), OR (b) NO identifiable face appears (clothed baby hands, baby socks/booties, milk bottle, nursery crib, folded baby clothes, plush toys). Set FALSE immediately if ANY Caucasian/White/Western/European/blonde/brown-haired Western/African/Indian/Middle-Eastern face is visible! When in doubt on ethnicity of a visible face, set FALSE!\n"
+        f"3. `fully_clothed_child_safety` (bool): ZERO-TOLERANCE YOUTUBE CHILD-SAFETY GATE! Set FALSE immediately if ANY baby/child shows bare feet, bare toes, bare soles, bare legs/thighs, diaper-only, shirtless chest/belly/shoulders/back, bathing/tub, or towel-only skin! true ONLY if every baby/child is 100% FULLY CLOTHED (sleeves, pants/knitwear/dress/swaddle with covered feet/socks) OR pure safe props (nursery crib, plush toy, milk bottle, booties/socks, clothed hand).\n"
+        f"4. `anatomy_realism` (bool): true ONLY if hands/fingers/faces/baby proportions look 100% realistic.\n"
+        f"5. `clean_props` (bool): true ONLY if ZERO text/newspapers/watermarks/competitor milk tins/tattoos/sunglasses/holiday/hospital clutter.\n"
+        f"6. `top_safe_zone_score` (0..20) & `top_clean` (bool): true & >=16 ONLY if NO face/eyes sit above the red 36% line.\n"
+        f"7. `vn_cultural_fit_score` (0..20): >=17 for fully clothed East/SE Asian mom/baby or clean baby socks/hands/bottle/crib/nursery; <=10 if Western/non-Asian look.\n"
+        f"8. `composition_diversity_score` (0..20): >=16 for clean editorial framing & distinct camera angle.\n"
+        f"9. `lighting_sharpness_score` (0..20): >=16 for sharp, well-lit, natural color (reject dark/blurry/B&W).\n"
+        f"10. `emotional_warmth_score` (0..20): >=16 for tender, clean, trustworthy Mother & Baby feeling.\n\n"
         f"Also classify accurately for EACH photo:\n"
         f"- `shot_type`: one of ['macro_detail','overhead_flatlay','over_shoulder','portrait_lower','wide_room','outdoor_candid']\n"
         f"- `palette`: one of ['cool_white','green_outdoor','pastel_mint','sage_linen','gray_modern','warm_daylight','evening_lamp','soft_pink']\n\n"
         f"Return STRICT JSON array of {n} objects with keys: "
-        f"`idx` (1..{n}), `zero_men`, `asian_or_no_face`, `anatomy_realism`, `clean_props`, `top_clean`, "
+        f"`idx` (1..{n}), `zero_men`, `asian_or_no_face`, `fully_clothed_child_safety`, `anatomy_realism`, `clean_props`, `top_clean`, "
         f"`top_safe_zone_score`, `vn_cultural_fit_score`, `composition_diversity_score`, "
         f"`lighting_sharpness_score`, `emotional_warmth_score`, `shot_type`, `palette`, `reason`."
     )

@@ -50,7 +50,9 @@ BAD_MISC_RE = re.compile(
     r"ultrasound|sonogram|text|sign|logo|cartoon|drawing|illustration|vector|"
     r"dog|cat|puppy|kitten|pet|beach|bikini|swimsuit|pool|winter snow|santa hat|"
     r"party hat|birthday|cake|balloons|crown|costume|naked|nude|traditional|ethnic|"
-    r"tribal|headscarf|scarf|village|rural|newspaper|magazine|mask|helmet|sad|depressed)",
+    r"tribal|headscarf|scarf|village|rural|newspaper|magazine|mask|helmet|sad|depressed|"
+    r"barefoot|bare feet|bare foot|bare toes|baby toes|bare legs|diaper|nappy|shirtless|"
+    r"bath|bathtub|bathing|towel wrap|skin on skin|topless|underwear|undressed|massage oil)",
     re.IGNORECASE,
 )
 OFF_DEMOGRAPHIC_RE = re.compile(
@@ -74,13 +76,13 @@ TOPIC_BUCKET_RULES: list[tuple[str, list[str], list[str]]] = [
     ),
     (
         "baby_feet_hands",
-        ["feet", "toes", "macro", "kicking"],
-        ["newborn baby feet blanket", "baby feet white sheet", "baby tiny hands mother finger"],
+        ["feet", "toes", "macro", "kicking", "socks", "hand"],
+        ["baby wearing knit socks blanket", "baby tiny hand holding mother finger", "cute knitted baby booties blanket"],
     ),
     (
         "tummy_massage_care",
         ["massage", "tummy", "bicycle", "bath", "towel", "diaper", "changing"],
-        ["baby feet massage gentle hands", "newborn baby wrapped bath towel", "asian baby lying soft towel"],
+        ["asian baby dressed sweater bed", "cute asian baby knitwear blanket", "asian mother caring clothed baby home"],
     ),
     (
         "sleeping_crib",
