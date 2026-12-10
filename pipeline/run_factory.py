@@ -52,7 +52,11 @@ def save_state(state: dict[str, Any]) -> None:
 
 def pick_ideas(ideas: list[dict[str, Any]], state: dict[str, Any], count: int, idea_id: str = "") -> list[dict[str, Any]]:
     if idea_id:
-        match = [x for x in ideas if x["id"].upper() == idea_id.upper() or x["slug"] == idea_id]
+        wanted = [t.strip().upper() for t in idea_id.split(",") if t.strip()]
+        by_id = {x["id"].upper(): x for x in ideas}
+        by_slug = {x["slug"].upper(): x for x in ideas}
+        match = [by_id.get(w) or by_slug.get(w) for w in wanted]
+        match = [x for x in match if x is not None]
         if not match:
             raise ValueError(f"Không tìm thấy idea '{idea_id}' trong {IDEAS_JSON.name}")
         return match
