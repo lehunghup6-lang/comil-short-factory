@@ -200,10 +200,10 @@ def _match_topic_buckets(prompt: str) -> tuple[list[str], list[str]]:
                 if q not in queries:
                     queries.append(q)
     if not buckets:
-        buckets = ["mom_cradle_home", "sleeping_crib", "baby_feet_hands"]
-        queries = ["asian mother holding baby", "newborn baby sleeping crib", "baby milk bottle feeding"]
-    # Add complementary fallback buckets so we always stay diverse & never repeat!
-    for fb in ("mom_cradle_home", "baby_feet_hands", "sleeping_crib", "bottle_feeding", "tummy_massage_care"):
+        buckets = ["baby_play_smile", "baby_feet_hands", "sleeping_crib", "mom_cradle_home"]
+        queries = ["cute asian baby smiling", "newborn baby feet blanket", "asian baby sleeping crib", "asian mother holding baby"]
+    # Add complementary fallback buckets so funny/cute babies & baby parts rotate richly with zero repeats!
+    for fb in ("baby_play_smile", "baby_feet_hands", "sleeping_crib", "tummy_massage_care", "mom_cradle_home", "bottle_feeding"):
         if fb not in buckets:
             buckets.append(fb)
     return buckets, queries[:4]

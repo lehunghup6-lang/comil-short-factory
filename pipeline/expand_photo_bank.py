@@ -49,77 +49,85 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
 # Deep diverse Pexels queries across all 10 buckets:
-# STRICTLY East/Southeast Asian mothers & babies + universal baby feet/hands/crib/bottle/nursery details (ZERO Western faces, ZERO men!)
+# STRICTLY funny/cute East/Southeast Asian babies + ultra-cute/funny universal baby parts (chubby feet, tiny hands, kicking legs, hooded towel, yawning, laughing, chubby cheeks) — ZERO Western faces, ZERO men!
 EXPAND_PEXELS_QUERIES: dict[str, list[str]] = {
     "bottle_feeding": [
         "baby milk bottle close up",
+        "asian baby drinking milk bottle cute",
         "asian mother feeding baby bottle",
-        "asian baby drinking milk bottle",
+        "cute baby holding milk bottle hands",
         "clear baby bottle warm milk nursery",
         "baby bottle pastel towel table",
     ],
     "baby_feet_hands": [
-        "newborn baby feet white blanket",
-        "tiny baby hand holding mother finger",
-        "baby toes cotton bedsheet macro",
+        "chubby newborn baby feet close up cute",
+        "tiny baby hand gripping mother finger cute",
+        "funny baby feet kicking blanket",
+        "baby toes cotton bedsheet macro cute",
+        "chubby baby legs kicking white bed",
         "newborn tiny feet hands macro",
-        "baby feet knitted blanket close up",
+        "baby feet knitted socks close up cute",
+        "baby tiny fist hand blanket close up",
     ],
     "tummy_massage_care": [
-        "asian mother caring baby bed",
-        "newborn baby wrapped soft bath towel",
-        "baby feet massage gentle hands",
-        "asian baby lying soft towel care",
-        "newborn baby diaper blanket hands",
+        "cute baby wrapped animal hooded bath towel",
+        "funny baby bath towel hood cute",
+        "chubby baby legs massage gentle hands",
+        "asian baby bath towel smiling cute",
+        "newborn baby wrapped soft towel cozy",
+        "baby tummy massage gentle hands blanket",
     ],
     "sleeping_crib": [
-        "asian baby sleeping peaceful bed",
-        "asian newborn sleeping crib blanket",
+        "cute asian baby sleeping funny pose bed",
+        "asian newborn sleeping chubby cheeks crib",
+        "cute baby yawning sleepy bed",
         "japanese baby sleeping white sheet",
         "korean newborn baby sleeping cozy",
-        "baby sleeping swaddle blanket tucked",
+        "baby sleeping swaddle cute tiny hands",
     ],
     "evening_colic": [
         "asian mother hugging baby indoor",
+        "asian baby sleepy yawning bedroom",
         "asian mother comforting baby bedroom",
-        "asian baby sleeping night lamp",
         "baby hands blanket cozy bedroom light",
         "japanese mother holding baby home",
     ],
     "outdoor_park": [
+        "cute asian baby laughing outdoor park",
         "asian mother baby green park outdoor",
         "japanese mother baby sunny park",
         "vietnamese mother baby garden outdoor",
-        "asian woman smiling holding baby outdoor",
-        "baby stroller sunny park path",
+        "baby feet stroller sunny park",
     ],
     "baby_play_smile": [
-        "asian baby smiling lying on bed",
-        "asian cute baby laughing bed",
-        "japanese baby playing mat room",
-        "korean baby cute smiling indoor",
-        "asian toddler baby sitting bright bed",
+        "funny asian baby laughing big smile bed",
+        "cute asian baby chubby cheeks smiling",
+        "funny cute asian baby surprised expression",
+        "cute asian baby peekaboo blanket",
+        "japanese cute baby laughing mat room",
+        "korean baby funny cute face indoor",
+        "asian chubby baby crawling smiling bed",
     ],
     "nursery_flatlay": [
-        "minimal wooden baby crib sunlit room",
+        "cute tiny baby shoes booties flatlay",
         "folded pastel baby clothes flatlay",
+        "minimal wooden baby crib sunlit room",
         "baby booties muslin blanket nursery",
-        "clean modern baby nursery crib room",
         "baby socks pacifier blanket minimal",
     ],
     "mom_burp_soothe": [
         "asian mother holding newborn shoulder",
+        "cute baby resting mother shoulder back",
         "japanese mother holding baby home",
         "korean mother hugging baby indoor",
         "asian mother soothing newborn bedroom",
-        "newborn baby resting blanket cozy",
     ],
     "mom_cradle_home": [
+        "asian mother kissing cute baby feet hands",
         "asian mother cradling newborn home",
         "vietnamese mother baby home light",
         "japanese mother smiling with baby",
         "korean mother holding baby window",
-        "asian mother baby bed morning light",
     ],
 }
 
@@ -541,7 +549,7 @@ def _expand_pexels_photos(
     return added, rejected
 
 
-def expand_photo_bank(target_add: int = 16, ai_count: int = 4, source: str = "hybrid") -> dict[str, int]:
+def expand_photo_bank(target_add: int = 16, ai_count: int = 0, source: str = "pexels") -> dict[str, int]:
     """Expand & AI-judge the Comil photo bank cleanly. Returns summary stats dict."""
     catalog = _load_catalog()
     tagged_legacy = ensure_catalog_diversity_tags(catalog)
@@ -591,10 +599,10 @@ def expand_photo_bank(target_add: int = 16, ai_count: int = 4, source: str = "hy
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Expand Comil Short Photo Bank via Pexels + Cloudflare AI + 8-Criteria Gemini Vision Judge")
+    parser = argparse.ArgumentParser(description="Expand Comil Short Photo Bank via 100% Real Pexels Photography + 8-Criteria Gemini Vision Judge")
     parser.add_argument("--target", type=int, default=16, help="Tổng số ảnh ĐẠT CHUẨN cần bổ sung thêm")
-    parser.add_argument("--ai-count", type=int, default=4, help="Số ảnh AI đa góc máy/đa bối cảnh muốn tạo (chế độ hybrid)")
-    parser.add_argument("--source", choices=["hybrid", "pexels", "ai"], default="hybrid", help="Nguồn bổ sung ảnh")
+    parser.add_argument("--ai-count", type=int, default=0, help="Số ảnh AI (mặc định 0 để 100% ảnh chụp thật)")
+    parser.add_argument("--source", choices=["pexels", "hybrid", "ai"], default="pexels", help="Nguồn bổ sung ảnh (mặc định pexels)")
     args = parser.parse_args()
     expand_photo_bank(target_add=max(1, args.target), ai_count=max(0, args.ai_count), source=args.source)
 

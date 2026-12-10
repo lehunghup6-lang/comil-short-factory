@@ -1242,6 +1242,20 @@ def build_compact_comil_corner_lockup(
     return im, 0, band_y0, f"{style_names[style]}@{corner_names[corner]}"
 
 
+def build_source_credit_badge(label: str = "Ảnh minh họa · Nguồn: Internet") -> Image.Image:
+    """Build a crisp, subtle editorial credit pill strictly inside Safe Zone for internet-sourced background photos."""
+    f = load_font("BeVietnamPro_SemiBold.ttf", 18)
+    dummy = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    tw = int(round(dummy.textlength(label, font=f)))
+    px, py = 13, 6
+    bw, bh = tw + px * 2, 32
+    im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, bw - 1, bh - 1], radius=16, fill=(18, 20, 28, 138), outline=(255, 255, 255, 76), width=1)
+    d.text((px, py), label, font=f, fill=(252, 250, 248, 232))
+    return im
+
+
 def build_subtle_bottom_scrim() -> Image.Image:
     y_g = np.linspace(0.0, float(H - 1), H, dtype=np.float32)[:, None]
     bot_v = np.clip((y_g - 1250.0) / 670.0, 0.0, 1.0) ** 1.65 * 0.68
@@ -1474,6 +1488,7 @@ def render_idea_to_video(
         include_packshot=not bool(idea.get("include_comil")),
     )
     print(f"[render] Lockup {iid}: {corner_desc} @ ({corner_x}, {corner_y}), size={comil_corner.size}")
+    source_credit_badge = build_source_credit_badge("Ảnh minh họa · Nguồn: Internet")
     bot_scrim = build_subtle_bottom_scrim()
     grain_pool = precompute_film_grain_pool(seed=2026 + seed_int, n_patterns=12, sigma=4.0)
 
@@ -1563,6 +1578,17 @@ def render_idea_to_video(
                 canvas.alpha_composite(ff, (corner_x, corner_y + dy_ft))
             else:
                 canvas.alpha_composite(comil_corner, (corner_x, corner_y))
+
+        # Subtle transparent 'Ảnh minh họa · Nguồn: Internet' credit badge on internet-sourced scenes (strictly inside Safe Zone!)
+        if s_idx == 0:
+            # Màn 1: sits cleanly above bottom subtitle on left edge (X=52, Y=1310)
+            canvas.alpha_composite(source_credit_badge, (52, 1310))
+        elif not bool(idea.get("include_comil")):
+            # Màn 2 (when background is an internet photo — NOT our own Comil studio packshot):
+            # sits cleanly in the OPPOSITE bottom safe corner aligned with Comil lockup bottom (Y=1444)!
+            cr_x = (888 - source_credit_badge.width) if corner_idx == 0 else 52
+            cr_y = 1444 - source_credit_badge.height
+            canvas.alpha_composite(source_credit_badge, (cr_x, cr_y))
 
         if sc["res"] is not None:
             speech_t = lt - 0.10
