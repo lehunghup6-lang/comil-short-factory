@@ -309,15 +309,19 @@ def _fetch_from_verified_pexels_catalog(
         if not fresh:
             continue
 
-        # Score each real camera candidate by visual diversity (different shot_type + different palette + clean top + high score!)
-        def _div_rank(it: dict) -> tuple[int, int, int]:
+        # Score each real camera candidate by visual diversity + explicit Asian baby / cute baby-parts priority!
+        def _div_rank(it: dict) -> tuple[int, int, int, int]:
             shot = str(it.get("shot_type") or "")
             pal = str(it.get("palette") or "")
             diff_shot = 1 if (shot and shot not in excl_s) else 0
             diff_pal = 1 if (pal and pal not in excl_p) else 0
             top_ok = 1 if it.get("top_clean", True) else 0
+            blob = f"{it.get('alt', '')} {it.get('reason', '')}".lower()
+            asian_or_part = 1 if any(
+                k in blob for k in ("asian", "vietnamese", "japanese", "korean", "feet", "foot", "toes", "hand", "finger", "booties", "socks")
+            ) else 0
             sc = int(it.get("ai_judge_score", int(it.get("score", 8)) * 10))
-            return (diff_shot + diff_pal, top_ok, sc // 5)
+            return (diff_shot + diff_pal, asian_or_part, top_ok, sc // 5)
 
         ranked = sorted(fresh, key=_div_rank, reverse=True)
         pool = ranked[:6]

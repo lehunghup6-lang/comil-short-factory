@@ -1579,15 +1579,18 @@ def render_idea_to_video(
             else:
                 canvas.alpha_composite(comil_corner, (corner_x, corner_y))
 
-        # Subtle transparent 'Ảnh minh họa · Nguồn: Internet' credit badge on internet-sourced scenes (strictly inside Safe Zone!)
-        if s_idx == 0:
-            # Màn 1: sits cleanly above bottom subtitle on left edge (X=52, Y=1310)
-            canvas.alpha_composite(source_credit_badge, (52, 1310))
-        elif not bool(idea.get("include_comil")):
-            # Màn 2 (when background is an internet photo — NOT our own Comil studio packshot):
-            # sits cleanly in the OPPOSITE bottom safe corner aligned with Comil lockup bottom (Y=1444)!
-            cr_x = (888 - source_credit_badge.width) if corner_idx == 0 else 52
-            cr_y = 1444 - source_credit_badge.height
+        # Subtle 'Ảnh minh họa · Nguồn: Internet' credit badge strictly at Bottom-Right (Safe) OR Top-Left!
+        # - When Comil corner lockup is Bottom-Left (corner_idx == 0) -> place credit cleanly at Bottom-Right-Safe!
+        # - When Comil corner lockup is Bottom-Right-Safe (corner_idx == 1) -> place credit cleanly at Top-Left (above Question Sticker)!
+        # - On Màn 2 of Comil Studio videos (include_comil=True), hide it because Màn 2 is our own real Comil studio photo!
+        show_credit = (s_idx == 0) or (not bool(idea.get("include_comil")))
+        if show_credit:
+            if corner_idx == 0:
+                cr_x = 892 - source_credit_badge.width
+                cr_y = 1310 if s_idx == 0 else (1444 - source_credit_badge.height)
+            else:
+                cr_x = 52
+                cr_y = 168
             canvas.alpha_composite(source_credit_badge, (cr_x, cr_y))
 
         if sc["res"] is not None:

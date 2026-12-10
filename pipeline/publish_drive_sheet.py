@@ -225,12 +225,26 @@ def send_telegram_report(message: str, files: list[Path] | None = None) -> bool:
         for fp in files or []:
             if not fp.exists() or fp.stat().st_size > 48 * 1024 * 1024:
                 continue
-            ep = "sendPhoto" if fp.suffix.lower() in {".png", ".jpg", ".jpeg"} else "sendDocument"
-            field = "photo" if ep == "sendPhoto" else "document"
+            suf = fp.suffix.lower()
+            if suf in {".png", ".jpg", ".jpeg"}:
+                ep, field = "sendPhoto", "photo"
+                data = {"chat_id": chat_id, "caption": fp.name}
+            elif suf == ".mp4":
+                ep, field = "sendVideo", "video"
+                data = {
+                    "chat_id": chat_id,
+                    "caption": f"🎬 Video mẫu: {fp.name}",
+                    "supports_streaming": "true",
+                    "width": "1080",
+                    "height": "1920",
+                }
+            else:
+                ep, field = "sendDocument", "document"
+                data = {"chat_id": chat_id, "caption": fp.name}
             with open(fp, "rb") as fh:
                 requests.post(
                     f"https://api.telegram.org/bot{bot_tok}/{ep}",
-                    data={"chat_id": chat_id, "caption": fp.name},
+                    data=data,
                     files={field: fh},
                     timeout=90,
                 )

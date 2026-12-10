@@ -80,6 +80,7 @@ def main() -> None:
 
     print(f"[factory] Starting batch: {len(selected)} video(s) | dry_run={args.dry_run} | done_so_far={len(state.get('produced', {}))}/{len(ideas)}")
     summary_lines: list[str] = []
+    sample_mp4: Path | None = None
     failures = 0
     # Track up to 260 globally-used catalog IDs (pexels:* and ai:*) + rolling local scenes + rolling palette/shot diversity
     used_pexels: list[str] = list(state.get("used_pexels_ids", [])[-260:])
@@ -172,7 +173,9 @@ def main() -> None:
             state["last_shot_types"] = list(recent_shots)
             save_state(state)
 
-            summary_lines.append(f"• {iid} (#{sheet_row}): {idea['title_hashtag']}")
+            summary_lines.append(f"• {iid} (#{sheet_row}): {idea['title_hashtag']}\n  🔗 {drive_res['view_link']}")
+            if sample_mp4 is None and mp4_path.exists():
+                sample_mp4 = mp4_path
 
         except Exception as exc:
             print(f"[factory] ERROR processing {iid}: {exc}")
@@ -182,7 +185,7 @@ def main() -> None:
     for ln in summary_lines:
         print(ln)
 
-    # Send ONLY ONE concise text-only summary message to Telegram at the end of the batch (zero spam!)
+    # Send 1 concise batch summary + EXACTLY 1 playable sample MP4 video to Telegram (1 video -> send 1, 5 videos -> send 1 + summary!)
     if not args.dry_run and not args.skip_telegram and summary_lines:
         sheet_url = f"https://docs.google.com/spreadsheets/d/{SPREADSHEET_ID}"
         batch_msg = (
@@ -193,7 +196,7 @@ def main() -> None:
         )
         if failures > 0:
             batch_msg += f"\n\n⚠️ Lỗi bỏ qua: {failures} video"
-        send_telegram_report(batch_msg, files=None)
+        send_telegram_report(batch_msg, files=[sample_mp4] if sample_mp4 else None)
 
     if failures > 0:
         sys.exit(1)
