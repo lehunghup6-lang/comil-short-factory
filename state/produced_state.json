@@ -324,10 +324,23 @@
       "sheet_row": 26,
       "title_hashtag": "Bụng bé sôi ùng ục khi bú kèm xì hơi chua: vì sao vậy mẹ? #soibung #dayhoi #mevabe #shorts #comil",
       "produced_at_vn": "2026-12-10 08:48:45 GMT+7"
+    },
+    "CS-026": {
+      "slug": "khi-nao-tu-cham-tai-nha-khi-nao-can-dua-be-di-kham-ngay",
+      "pillar": "comil_giai_phap",
+      "include_comil": false,
+      "duration_s": 11.63,
+      "size_mb": 10.45,
+      "lufs": -15.0,
+      "drive_file_id": "1-xpbC2ExsufkOK7Qti17C4OZS2sNclFJ",
+      "drive_view_link": "https://drive.google.com/file/d/1-xpbC2ExsufkOK7Qti17C4OZS2sNclFJ/view?usp=drivesdk",
+      "sheet_row": 27,
+      "title_hashtag": "Bé hay ọc sữa, đầy hơi: 5 dấu hiệu cần đưa đi khám bác sĩ ngay #ocsua #dauhieudo #mevabe #shorts",
+      "produced_at_vn": "2026-12-10 08:54:39 GMT+7"
     }
   },
-  "total_produced": 25,
-  "last_run_vn": "2026-12-10 08:48:45 GMT+7",
+  "total_produced": 26,
+  "last_run_vn": "2026-12-10 08:54:39 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -373,15 +386,17 @@
     "pexels:16579294",
     "pexels:39931501",
     "pexels:5889986",
-    "pexels:36778161"
+    "pexels:36778161",
+    "pexels:4964274",
+    "pexels:32435405"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "pastel_mint",
-    "gray_modern"
+    "sage_linen",
+    "cool_white"
   ],
   "last_shot_types": [
-    "macro_detail",
-    "portrait_lower"
+    "wide_room",
+    "macro_detail"
   ]
 }
