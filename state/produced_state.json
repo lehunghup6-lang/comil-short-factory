@@ -350,10 +350,23 @@
       "sheet_row": 28,
       "title_hashtag": "Vì sao thay bỉm ngay sau khi bú khiến bé hay ọc sữa? #ocsua #thaybim #mevabe #shorts #comil",
       "produced_at_vn": "2026-12-10 09:02:10 GMT+7"
+    },
+    "CS-028": {
+      "slug": "co-duoc-nho-comil-vao-binh-sua-nong-cho-be-uong-khong",
+      "pillar": "comil_giai_phap",
+      "include_comil": true,
+      "duration_s": 10.25,
+      "size_mb": 9.51,
+      "lufs": -15.4,
+      "drive_file_id": "18EoE_9KsZQi1P5k_YqyWbC9qGhyiuzKn",
+      "drive_view_link": "https://drive.google.com/file/d/18EoE_9KsZQi1P5k_YqyWbC9qGhyiuzKn/view?usp=drivesdk",
+      "sheet_row": 29,
+      "title_hashtag": "Có nên nhỏ Comil vào bình sữa không? Lưu ý giữ trọn men sống! #cachdungcomil #comil #mevabe #shorts",
+      "produced_at_vn": "2026-12-10 10:15:05 GMT+7"
     }
   },
-  "total_produced": 27,
-  "last_run_vn": "2026-12-10 09:02:10 GMT+7",
+  "total_produced": 28,
+  "last_run_vn": "2026-12-10 10:15:05 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -403,15 +416,16 @@
     "pexels:4964274",
     "pexels:32435405",
     "pexels:26860747",
-    "pexels:36746428"
+    "pexels:36746428",
+    "pexels:11352784"
   ],
   "last_used_scenes": [],
   "last_palettes": [
-    "gray_modern",
-    "warm_daylight"
+    "warm_daylight",
+    "green_outdoor"
   ],
   "last_shot_types": [
-    "macro_detail",
-    "portrait_lower"
+    "portrait_lower",
+    "outdoor_candid"
   ]
 }
