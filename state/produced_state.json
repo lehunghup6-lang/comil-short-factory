@@ -389,10 +389,49 @@
       "sheet_row": 31,
       "title_hashtag": "Trẻ sơ sinh từ 0 tháng tuổi dùng Comil có an toàn không? #comil #tresosinh #ocsua #shorts",
       "produced_at_vn": "2026-12-10 22:02:05 GMT+7"
+    },
+    "CS-031": {
+      "slug": "be-3-4-ngay-chua-di-ngoai-phan-van-mem",
+      "pillar": "day_hoi_tieu_hoa",
+      "include_comil": false,
+      "duration_s": 11.73,
+      "size_mb": 9.07,
+      "lufs": -14.8,
+      "drive_file_id": "1AyKJnyc_ZcxY5zKiVY9VKX3Gu_re6kg9",
+      "drive_view_link": "https://drive.google.com/file/d/1AyKJnyc_ZcxY5zKiVY9VKX3Gu_re6kg9/view?usp=drivesdk",
+      "sheet_row": 32,
+      "title_hashtag": "Bé bú mẹ 4–5 ngày chưa đi ngoài có phải táo bón? #gianruotsinhly #taobon #mevabe #shorts #comil",
+      "produced_at_vn": "2026-12-13 08:43:37 GMT+7"
+    },
+    "CS-032": {
+      "slug": "no-gia-do-day-hoi-khien-be-luoi-bu",
+      "pillar": "day_hoi_tieu_hoa",
+      "include_comil": true,
+      "duration_s": 11.4,
+      "size_mb": 10.55,
+      "lufs": -14.6,
+      "drive_file_id": "1FU5wMSKm5S1lp2Cxxc3PeA_9QSJ-iPef",
+      "drive_view_link": "https://drive.google.com/file/d/1FU5wMSKm5S1lp2Cxxc3PeA_9QSJ-iPef/view?usp=drivesdk",
+      "sheet_row": 33,
+      "title_hashtag": "Bé bú mãi không hết 50ml: coi chừng no giả do đầy hơi! #biengbu #dayhoi #comil #shorts",
+      "produced_at_vn": "2026-12-13 08:44:13 GMT+7"
+    },
+    "CS-033": {
+      "slug": "dung-giam-stress-khi-thay-con-hay-oc-sua-loi-nhan-gui-me",
+      "pillar": "comil_giai_phap",
+      "include_comil": false,
+      "duration_s": 12.53,
+      "size_mb": 9.89,
+      "lufs": -14.7,
+      "drive_file_id": "1kFuYtaByk8O-mGAPxBGeAZOqSZpzoNKa",
+      "drive_view_link": "https://drive.google.com/file/d/1kFuYtaByk8O-mGAPxBGeAZOqSZpzoNKa/view?usp=drivesdk",
+      "sheet_row": 34,
+      "title_hashtag": "Con hay ọc sữa không phải lỗi của mẹ! Mẹ đang làm rất tốt rồi #tamlymebim #ocsua #mevabe #shorts",
+      "produced_at_vn": "2026-12-13 08:44:53 GMT+7"
     }
   },
-  "total_produced": 30,
-  "last_run_vn": "2026-12-10 22:02:05 GMT+7",
+  "total_produced": 33,
+  "last_run_vn": "2026-12-13 08:44:53 GMT+7",
   "used_pexels_ids": [
     "pexels:18428857",
     "pexels:39931476",
@@ -454,15 +493,20 @@
     "pexels:34315491",
     "pexels:32890751",
     "pexels:29945207",
-    "pexels:7282933"
+    "pexels:7282933",
+    "pexels:26599152",
+    "pexels:1096141",
+    "pexels:32890742",
+    "pexels:3661382",
+    "pexels:19101036"
   ],
   "last_used_scenes": [],
   "last_palettes": [
     "cool_white",
-    "cool_white"
+    "green_outdoor"
   ],
   "last_shot_types": [
-    "portrait_lower",
-    "over_shoulder"
+    "overhead_flatlay",
+    "wide_room"
   ]
 }
