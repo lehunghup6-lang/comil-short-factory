@@ -90,6 +90,21 @@
       "added_at": "2026-12-10"
     },
     {
+      "id": 28807082,
+      "pexels_key": "pexels:28807082",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/28807082/pexels-photo-28807082.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Close-up of a baby's hand resting on a plush, grey blanket indoors, embodying newborn care and softness.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 88,
+      "shot_type": "macro_detail",
+      "palette": "cool_white",
+      "reason": "Close-up of baby hand and blanket, top safe zone is clean, no face shown.",
+      "bucket": "sleeping_crib",
+      "added_at": "2026-12-13"
+    },
+    {
       "pexels_key": "pexels:7282933",
       "url": "https://images.pexels.com/photos/7282933/pexels-photo-7282933.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "photographer": "Sarah  Chai",
@@ -495,9 +510,54 @@
       "reason": "Asian mom and toddler on bed, fully clothed, clean props, top zone clear of faces.",
       "bucket": "evening_colic",
       "added_at": "2026-12-10"
+    },
+    {
+      "id": 30149961,
+      "pexels_key": "pexels:30149961",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/30149961/pexels-photo-30149961.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A mother lovingly holds her baby with yellow pants indoors with warm lighting.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 87,
+      "shot_type": "macro_detail",
+      "palette": "evening_lamp",
+      "reason": "Approved: No visible face on adult, baby's face is hidden, fully clothed with cute socks a",
+      "bucket": "evening_colic",
+      "added_at": "2026-12-13"
     }
   ],
   "tummy_massage_care": [
+    {
+      "id": 6598671,
+      "pexels_key": "pexels:6598671",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/6598671/pexels-photo-6598671.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A serene scene of an Asian woman in a cardigan pouring tea while sitting indoors, capturing a peaceful moment.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 94,
+      "shot_type": "wide_room",
+      "palette": "cool_white",
+      "reason": "Meets all criteria: zero men, East Asian mother pouring water, clean props, fully clothed ",
+      "bucket": "tummy_massage_care",
+      "added_at": "2026-12-13"
+    },
+    {
+      "id": 19958539,
+      "pexels_key": "pexels:19958539",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/19958539/pexels-photo-19958539.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A smiling child in a white dress sitting comfortably on a sofa indoors.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "portrait_lower",
+      "palette": "gray_modern",
+      "reason": "Excellent match: zero men, East Asian child fully clothed with sneakers and white dress, c",
+      "bucket": "tummy_massage_care",
+      "added_at": "2026-12-13"
+    },
     {
       "id": 26860747,
       "pexels_key": "pexels:26860747",
@@ -679,6 +739,36 @@
       "added_at": "2026-12-10"
     },
     {
+      "id": 6134649,
+      "pexels_key": "pexels:6134649",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/6134649/pexels-photo-6134649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "An adorable baby lying on a green blanket, smiling beside a plush toy on a cozy bed.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 92,
+      "shot_type": "overhead_flatlay",
+      "palette": "sage_linen",
+      "reason": "Baby face and eyes are well below the 36% red line. Fully clothed infant with zero men, cl",
+      "bucket": "baby_play_smile",
+      "added_at": "2026-12-13"
+    },
+    {
+      "id": 34315511,
+      "pexels_key": "pexels:34315511",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/34315511/pexels-photo-34315511.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Baby sitting on blanket outdoors, holding a red apple during fall picnic.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 92,
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "reason": "Great outdoor shot with fully clothed baby, zero men, safe top zone, and high cultural/emo",
+      "bucket": "baby_play_smile",
+      "added_at": "2026-12-13"
+    },
+    {
       "pexels_key": "pexels:36778161",
       "url": "https://images.pexels.com/photos/36778161/pexels-photo-36778161.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "photographer": "Alex Vo",
@@ -858,6 +948,21 @@
   ],
   "outdoor_park": [
     {
+      "id": 30918380,
+      "pexels_key": "pexels:30918380",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/30918380/pexels-photo-30918380.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Mother in floral dress kisses baby boy in red outfit, outdoor setting.",
+      "top_clean": true,
+      "score": 10,
+      "ai_judge_score": 95,
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "reason": "Passed all strict gates: zero men, Asian mom and baby, fully clothed child, clean props, t",
+      "bucket": "outdoor_park",
+      "added_at": "2026-12-13"
+    },
+    {
       "id": 17264673,
       "pexels_key": "pexels:17264673",
       "source": "pexels",
@@ -885,6 +990,21 @@
       "palette": "green_outdoor",
       "source": "pexels",
       "ai_judge_score": 93
+    },
+    {
+      "id": 35216641,
+      "pexels_key": "pexels:35216641",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/35216641/pexels-photo-35216641.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A mother with her child in matching red sweaters stands near an ornate fence on a sunny day.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "reason": "Passed all strict gates: zero men, fully clothed child, clean background, and top safe zon",
+      "bucket": "outdoor_park",
+      "added_at": "2026-12-13"
     },
     {
       "pexels_key": "pexels:26620000",
@@ -1228,6 +1348,21 @@
       "added_at": "2026-12-04"
     },
     {
+      "id": 8205911,
+      "pexels_key": "pexels:8205911",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/8205911/pexels-photo-8205911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Charming interior scene featuring a stuffed toy and floral curtain in a cozy room setting.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 90,
+      "shot_type": "overhead_flatlay",
+      "palette": "warm_daylight",
+      "reason": "Pure nursery flatlay with plush toy and lamp, zero humans, completely safe and clean props",
+      "bucket": "nursery_flatlay",
+      "added_at": "2026-12-13"
+    },
+    {
       "id": 12603180,
       "pexels_key": "pexels:12603180",
       "url": "https://images.pexels.com/photos/12603180/pexels-photo-12603180.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -1254,6 +1389,21 @@
       "palette": "warm_daylight",
       "source": "pexels",
       "ai_judge_score": 86
+    },
+    {
+      "id": 35684568,
+      "pexels_key": "pexels:35684568",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/35684568/pexels-photo-35684568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Cute teddy bears in maroon shirts hanging in a festive display at a Pleiku toy shop.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 86,
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "reason": "Hanging teddy bear mobile props with zero humans, completely clean and safe.",
+      "bucket": "nursery_flatlay",
+      "added_at": "2026-12-13"
     },
     {
       "id": 32794993,
