@@ -32,6 +32,21 @@
   ],
   "sleeping_crib": [
     {
+      "id": 33459586,
+      "pexels_key": "pexels:33459586",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/33459586/pexels-photo-33459586.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Adorable baby in a cozy setting with soft teddy bears, ideal for nursery decor.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "reason": "Cute newborn baby in knitwear with teddy bears, zero men, fully clothed, excellent lightin",
+      "bucket": "sleeping_crib",
+      "added_at": "2026-12-20"
+    },
+    {
       "id": 11116576,
       "pexels_key": "pexels:11116576",
       "url": "https://images.pexels.com/photos/11116576/pexels-photo-11116576.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -88,6 +103,21 @@
       "reason": "Baby sleeping safely below red line, clean props, zero men.",
       "bucket": "sleeping_crib",
       "added_at": "2026-12-10"
+    },
+    {
+      "id": 38417161,
+      "pexels_key": "pexels:38417161",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/38417161/pexels-photo-38417161.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Adorable newborn sleeping wrapped in a soft teal blanket with plush toy.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 89,
+      "shot_type": "macro_detail",
+      "palette": "pastel_mint",
+      "reason": "Swaddled baby in mint green fabric, sleeping peacefully, zero men, fully clothed/swaddled ",
+      "bucket": "sleeping_crib",
+      "added_at": "2026-12-20"
     },
     {
       "id": 28807082,
@@ -225,6 +255,21 @@
       "reason": "Tiny baby booties hanging amidst outdoor tall grass. Zero faces, completely clear above re",
       "bucket": "baby_feet_hands",
       "added_at": "2026-12-10"
+    },
+    {
+      "id": 34402768,
+      "pexels_key": "pexels:34402768",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/34402768/pexels-photo-34402768.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Two adorable teddy bears in plaid clothing sitting on a cozy blanket in a warm setting.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 90,
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "reason": "Clean stuffed animal props with no human faces, keeping the top safe zone clear and fully ",
+      "bucket": "baby_feet_hands",
+      "added_at": "2026-12-20"
     },
     {
       "pexels_key": "pexels:6512672",
@@ -464,6 +509,21 @@
       "reason": "Asian mom holding a fully clothed child, clean background, face is well below the red 36% ",
       "bucket": "mom_burp_soothe",
       "added_at": "2026-12-10"
+    },
+    {
+      "id": 32089597,
+      "pexels_key": "pexels:32089597",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/32089597/pexels-photo-32089597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A mother in a pink gown holds her baby in a peaceful forest setting.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 91,
+      "shot_type": "outdoor_candid",
+      "palette": "soft_pink",
+      "reason": "Mother in pink dress outdoors with baby. Completely clear top safe zone, fully clothed, As",
+      "bucket": "mom_burp_soothe",
+      "added_at": "2026-12-20"
     }
   ],
   "evening_colic": [
@@ -497,6 +557,21 @@
       "added_at": "2026-12-06"
     },
     {
+      "id": 25859139,
+      "pexels_key": "pexels:25859139",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/25859139/pexels-photo-25859139.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A mother lovingly kisses her baby girl held closely in a cozy indoor setting.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 92,
+      "shot_type": "portrait_lower",
+      "palette": "cool_white",
+      "reason": "Perfect fit: Asian mother holding baby securely, fully clothed, clean top space for Q&A st",
+      "bucket": "evening_colic",
+      "added_at": "2026-12-20"
+    },
+    {
       "pexels_key": "pexels:7677593",
       "url": "https://images.pexels.com/photos/7677593/pexels-photo-7677593.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "photographer": "PNW Production",
@@ -510,6 +585,21 @@
       "reason": "Asian mom and toddler on bed, fully clothed, clean props, top zone clear of faces.",
       "bucket": "evening_colic",
       "added_at": "2026-12-10"
+    },
+    {
+      "id": 39557078,
+      "pexels_key": "pexels:39557078",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/39557078/pexels-photo-39557078.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A mother reads a colorful storybook to her baby in a warmly decorated nursery corner.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 88,
+      "shot_type": "over_shoulder",
+      "palette": "warm_daylight",
+      "reason": "Asian mother with baby in nursery room, top area clean, fully clothed safe presentation.",
+      "bucket": "evening_colic",
+      "added_at": "2026-12-20"
     },
     {
       "id": 30149961,
@@ -602,9 +692,39 @@
       "reason": "Asian baby face below the red line, cute props, fits all strict cultural and safety requir",
       "bucket": "tummy_massage_care",
       "added_at": "2026-12-06"
+    },
+    {
+      "id": 38564957,
+      "pexels_key": "pexels:38564957",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/38564957/pexels-photo-38564957.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A smiling mother holding her child indoors, showcasing vibrant cultural attire.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 86,
+      "shot_type": "portrait_lower",
+      "palette": "sage_linen",
+      "reason": "East Asian mother and fully clothed baby, cultural fit is high and child safety gate is sa",
+      "bucket": "tummy_massage_care",
+      "added_at": "2026-12-20"
     }
   ],
   "baby_play_smile": [
+    {
+      "id": 18112840,
+      "pexels_key": "pexels:18112840",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/18112840/pexels-photo-18112840.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Adorable baby girl wearing a lace bonnet and tutu dress, sitting with teddy bears in a cozy studio setting.",
+      "top_clean": true,
+      "score": 10,
+      "ai_judge_score": 98,
+      "shot_type": "wide_room",
+      "palette": "pastel_mint",
+      "reason": "Perfect framing with East Asian baby entirely below the 36% red line, fully clothed with s",
+      "bucket": "baby_play_smile",
+      "added_at": "2026-12-20"
+    },
     {
       "id": 20430353,
       "pexels_key": "pexels:20430353",
@@ -1111,6 +1231,21 @@
       "ai_judge_score": 87
     },
     {
+      "id": 9824416,
+      "pexels_key": "pexels:9824416",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/9824416/pexels-photo-9824416.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A baby stroller on a path during sunset, casting a shadow on the ground.",
+      "top_clean": true,
+      "score": 8,
+      "ai_judge_score": 84,
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "reason": "Empty stroller outdoors with no people visible, passing the safe zones and child safety fi",
+      "bucket": "outdoor_park",
+      "added_at": "2026-12-20"
+    },
+    {
       "id": 30918379,
       "pexels_key": "pexels:30918379",
       "source": "pexels",
@@ -1363,6 +1498,21 @@
       "added_at": "2026-12-13"
     },
     {
+      "id": 7562599,
+      "pexels_key": "pexels:7562599",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/7562599/pexels-photo-7562599.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A large plush teddy bear sits by a window in a sunlit nursery, creating a cozy atmosphere.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 90,
+      "shot_type": "wide_room",
+      "palette": "cool_white",
+      "reason": "Empty nursery corner with teddy bear. Top safe zone completely empty above red line.",
+      "bucket": "nursery_flatlay",
+      "added_at": "2026-12-20"
+    },
+    {
       "id": 12603180,
       "pexels_key": "pexels:12603180",
       "url": "https://images.pexels.com/photos/12603180/pexels-photo-12603180.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -1375,6 +1525,21 @@
       "palette": "cool_white",
       "source": "pexels",
       "ai_judge_score": 88
+    },
+    {
+      "id": 12114817,
+      "pexels_key": "pexels:12114817",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/12114817/pexels-photo-12114817.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Charming large teddy bear in a cozy room with pastel decor, perfect for a nursery.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 88,
+      "shot_type": "wide_room",
+      "palette": "warm_daylight",
+      "reason": "Large teddy bear setup, top safe zone completely clear above the red line.",
+      "bucket": "nursery_flatlay",
+      "added_at": "2026-12-20"
     },
     {
       "id": 37185810,
