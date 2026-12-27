@@ -16,6 +16,21 @@
       "added_at": "2026-12-10"
     },
     {
+      "id": 10994350,
+      "pexels_key": "pexels:10994350",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/10994350/pexels-photo-10994350.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Close-up of a milk bottle beside a ceramic cup and cutlery on a wooden table.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 87,
+      "shot_type": "overhead_flatlay",
+      "palette": "sage_linen",
+      "reason": "Completely clean above the red 36% line. No visible faces, excellent safe layout with glas",
+      "bucket": "bottle_feeding",
+      "added_at": "2026-12-27"
+    },
+    {
       "id": 17677947,
       "pexels_key": "pexels:17677947",
       "url": "https://images.pexels.com/photos/17677947/pexels-photo-17677947.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -31,6 +46,21 @@
     }
   ],
   "sleeping_crib": [
+    {
+      "id": 34692283,
+      "pexels_key": "pexels:34692283",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/34692283/pexels-photo-34692283.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Peaceful newborn baby dressed in white on a wooden swing with a floral headband.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 94,
+      "shot_type": "overhead_flatlay",
+      "palette": "sage_linen",
+      "reason": "Excellent newborn sleeping crib shot. Fully clothed, clean props, top safe zone completely",
+      "bucket": "sleeping_crib",
+      "added_at": "2026-12-27"
+    },
     {
       "id": 33459586,
       "pexels_key": "pexels:33459586",
@@ -182,6 +212,21 @@
       "added_at": "2026-12-10"
     },
     {
+      "id": 4886924,
+      "pexels_key": "pexels:4886924",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/4886924/pexels-photo-4886924.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Plush elephant toy in a wicker basket with pink blanket indoors.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "wide_room",
+      "palette": "soft_pink",
+      "reason": "Clean nursery basket with plush elephant and pink blanket; top zone is completely clear of",
+      "bucket": "baby_feet_hands",
+      "added_at": "2026-12-27"
+    },
+    {
       "pexels_key": "pexels:26599152",
       "url": "https://images.pexels.com/photos/26599152/pexels-photo-26599152.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "photographer": "Maja Kos",
@@ -270,6 +315,21 @@
       "reason": "Clean stuffed animal props with no human faces, keeping the top safe zone clear and fully ",
       "bucket": "baby_feet_hands",
       "added_at": "2026-12-20"
+    },
+    {
+      "id": 38021023,
+      "pexels_key": "pexels:38021023",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/38021023/pexels-photo-38021023.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Charming outdoor baby setup with clothes and teddy bears in baskets, perfect for a picnic.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 90,
+      "shot_type": "outdoor_candid",
+      "palette": "green_outdoor",
+      "reason": "Baby clothing and teddy bear baskets outdoors on a blanket; safe top zone and clean aesthe",
+      "bucket": "baby_feet_hands",
+      "added_at": "2026-12-27"
     },
     {
       "pexels_key": "pexels:6512672",
@@ -377,6 +437,21 @@
       "reason": "Zero men, East Asian mother and child, fully clothed, clean background, subjects are well ",
       "bucket": "mom_cradle_home",
       "added_at": "2026-12-10"
+    },
+    {
+      "id": 9832719,
+      "pexels_key": "pexels:9832719",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/9832719/pexels-photo-9832719.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A cheerful mother in a cozy living room looks lovingly at her baby in a stroller.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 93,
+      "shot_type": "portrait_lower",
+      "palette": "sage_linen",
+      "reason": "Passed all strict gates: East Asian mother, clean background, beautiful warm lighting, fac",
+      "bucket": "mom_cradle_home",
+      "added_at": "2026-12-27"
     },
     {
       "pexels_key": "pexels:7678126",
@@ -496,6 +571,36 @@
       "added_at": "2026-12-04"
     },
     {
+      "id": 39557076,
+      "pexels_key": "pexels:39557076",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/39557076/pexels-photo-39557076.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Close-up of a mother's hand gently holding her newborn baby's hand, showcasing love and bond.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 94,
+      "shot_type": "macro_detail",
+      "palette": "warm_daylight",
+      "reason": "Macro close-up of hands holding a baby, no faces shown, fully clothed safe baby parts, cle",
+      "bucket": "mom_burp_soothe",
+      "added_at": "2026-12-27"
+    },
+    {
+      "id": 30918370,
+      "pexels_key": "pexels:30918370",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/30918370/pexels-photo-30918370.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A mother joyfully hugs her baby in a sunny urban alley, capturing a heartfelt moment.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 94,
+      "shot_type": "outdoor_candid",
+      "palette": "warm_daylight",
+      "reason": "East Asian mother holding a fully clothed baby outdoors, top zone completely clear above t",
+      "bucket": "mom_burp_soothe",
+      "added_at": "2026-12-27"
+    },
+    {
       "pexels_key": "pexels:10554490",
       "url": "https://images.pexels.com/photos/10554490/pexels-photo-10554490.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "photographer": "Ron Lach",
@@ -527,6 +632,21 @@
     }
   ],
   "evening_colic": [
+    {
+      "id": 7973601,
+      "pexels_key": "pexels:7973601",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/7973601/pexels-photo-7973601.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "A mother tenderly plays with her baby on a bed, showcasing warmth and family love.",
+      "top_clean": true,
+      "score": 10,
+      "ai_judge_score": 96,
+      "shot_type": "portrait_lower",
+      "palette": "evening_lamp",
+      "reason": "East Asian mother and baby on bed, fully clothed, safe zone clear above 36%, perfect cultu",
+      "bucket": "evening_colic",
+      "added_at": "2026-12-27"
+    },
     {
       "id": 20776873,
       "pexels_key": "pexels:20776873",
@@ -887,6 +1007,21 @@
       "reason": "Great outdoor shot with fully clothed baby, zero men, safe top zone, and high cultural/emo",
       "bucket": "baby_play_smile",
       "added_at": "2026-12-13"
+    },
+    {
+      "id": 15026216,
+      "pexels_key": "pexels:15026216",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/15026216/pexels-photo-15026216.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Adorable child in vintage attire sitting happily with a stuffed toy, capturing innocence.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 90,
+      "shot_type": "portrait_lower",
+      "palette": "warm_daylight",
+      "reason": "Baby's face is below the 36% red line, fully clothed, East Asian features, clean props.",
+      "bucket": "baby_play_smile",
+      "added_at": "2026-12-27"
     },
     {
       "pexels_key": "pexels:36778161",
@@ -1307,6 +1442,21 @@
       "added_at": "2026-12-06"
     },
     {
+      "id": 4858394,
+      "pexels_key": "pexels:4858394",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/4858394/pexels-photo-4858394.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Adorable flat lay of baby clothes with tulips on soft fabric.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 94,
+      "shot_type": "overhead_flatlay",
+      "palette": "soft_pink",
+      "reason": "Perfect flatlay of baby clothes, booties, and flowers well below the 36% line, completely ",
+      "bucket": "nursery_flatlay",
+      "added_at": "2026-12-27"
+    },
+    {
       "id": 4964287,
       "pexels_key": "pexels:4964287",
       "url": "https://images.pexels.com/photos/4964287/pexels-photo-4964287.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -1466,6 +1616,21 @@
       "reason": "Clean nursery aesthetic with pink blanket and teddy bear, no faces, completely safe top zo",
       "bucket": "nursery_flatlay",
       "added_at": "2026-12-10"
+    },
+    {
+      "id": 4964279,
+      "pexels_key": "pexels:4964279",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/4964279/pexels-photo-4964279.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Cute plush elephant toy with striped cushions in a cozy setting.",
+      "top_clean": true,
+      "score": 9,
+      "ai_judge_score": 91,
+      "shot_type": "overhead_flatlay",
+      "palette": "pastel_mint",
+      "reason": "Knit elephant toy and pillows cleanly positioned below the 36% line, excellent clean nurse",
+      "bucket": "nursery_flatlay",
+      "added_at": "2026-12-27"
     },
     {
       "id": 4964350,
